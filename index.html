@@ -89,6 +89,42 @@
       border: 0;
     }
 
+    .episode-bar {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 6px 10px 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      border-bottom: 1px solid rgba(42, 48, 60, 0.7);
+    }
+
+    .ep-select {
+      flex: 1;
+      min-width: 0;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 6px 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      outline: none;
+      text-overflow: ellipsis;
+    }
+
+    .ep-btn {
+      padding: 5px 9px;
+      font-size: 0.78rem;
+      border-radius: 9px;
+      flex: 0 0 auto;
+    }
+
+    .ep-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
     .controls-bar {
       max-width: 960px;
       margin: 0 auto;
@@ -349,6 +385,12 @@
 </head>
 <body>
   <div class="top-dock">
+    <div class="episode-bar" id="episodeBar" style="display:none;">
+      <button class="btn ep-btn" id="prevEpBtn" title="이전 회차">◀ 이전화</button>
+      <select class="ep-select" id="epSelect" title="회차 선택"></select>
+      <button class="btn ep-btn" id="nextEpBtn" title="다음 회차">다음화 ▶</button>
+    </div>
+
     <div class="video-wrap">
       <div id="player"></div>
     </div>
@@ -400,7 +442,11 @@
   <script>
     const DEFAULT_VIDEO_ID = 'CzHJK4Qsrow';
     const params = new URLSearchParams(location.search);
-    const NOTES_URL = params.get('notes') || 'notes.json';
+    const STORAGE_KEY_LAST_EP = 'tb_last_ep';
+
+    let episodes = [];
+    let currentEp = null;
+    let notesUrl = params.get('notes') || 'notes.json';
     let videoId = params.get('v') || DEFAULT_VIDEO_ID;
 
     let notes = [];
@@ -414,9 +460,9 @@
     let syncTimer = null;
     let lastScrolledIdx = -1;
 
-    const STORAGE_KEY_BOOKMARKS = `tb_bookmarks_${NOTES_URL}`;
-    const STORAGE_KEY_LAST_TIME = `tb_last_time_${NOTES_URL}`;
-    let bookmarks = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY_BOOKMARKS) || '[]'));
+    function getBookmarkKey() { return `tb_bookmarks_${notesUrl}`; }
+    function getLastTimeKey() { return `tb_last_time_${notesUrl}`; }
+    let bookmarks = new Set(JSON.parse(localStorage.getItem(getBookmarkKey()) || '[]'));
 
     const el = (id) => document.getElementById(id);
 
@@ -437,16 +483,84 @@
         .replace(/"/g, '&quot;');
     }
 
-    async function loadNotes() {
+    async function loadEpisodesManifest() {
+      if (params.get('notes')) {
+        await loadNotes(notesUrl);
+        return;
+      }
       try {
-        const res = await fetch(NOTES_URL, { cache: 'no-store' });
+        const res = await fetch('episodes.json', { cache: 'no-store' });
+        if (!res.ok) throw new Error('no manifest');
+        const data = await res.json();
+        if (data && Array.isArray(data.episodes) && data.episodes.length > 0) {
+          episodes = data.episodes;
+          const requestedEp = Number(params.get('ep') || localStorage.getItem(STORAGE_KEY_LAST_EP) || episodes[0].ep);
+          const found = episodes.find((e) => e.ep === requestedEp) || episodes[0];
+          renderEpisodeBar(found.ep);
+          await selectEpisode(found.ep, false);
+          return;
+        }
+      } catch (_) {
+        // Fallback to single notes.json
+      }
+      await loadNotes(notesUrl);
+    }
+
+    function renderEpisodeBar(selectedEp) {
+      const bar = el('episodeBar');
+      const sel = el('epSelect');
+      if (!episodes.length) {
+        bar.style.display = 'none';
+        return;
+      }
+      bar.style.display = 'flex';
+      sel.innerHTML = episodes.map((ep) =>
+        `<option value="${ep.ep}" ${ep.ep === selectedEp ? 'selected' : ''}>EP${ep.ep} · ${escapeHtml(ep.title.replace(/^제\d+화:\s*/, ''))}</option>`
+      ).join('');
+      const idx = episodes.findIndex((e) => e.ep === selectedEp);
+      el('prevEpBtn').disabled = idx <= 0;
+      el('nextEpBtn').disabled = idx < 0 || idx >= episodes.length - 1;
+    }
+
+    async function selectEpisode(epNum, switchVideo = true) {
+      const ep = episodes.find((e) => e.ep === Number(epNum));
+      if (!ep) return;
+      currentEp = ep;
+      notesUrl = ep.notes;
+      videoId = ep.video_id;
+      localStorage.setItem(STORAGE_KEY_LAST_EP, String(ep.ep));
+      bookmarks = new Set(JSON.parse(localStorage.getItem(getBookmarkKey()) || '[]'));
+      activeIdx = -1;
+      lastScrolledIdx = -1;
+      loopLine = false;
+      el('loopBtn').classList.remove('loop-on');
+
+      const u = new URL(location.href);
+      u.searchParams.set('ep', String(ep.ep));
+      history.replaceState(null, '', u.toString());
+
+      renderEpisodeBar(ep.ep);
+      const scroller = el('notesScroller');
+      if (scroller) scroller.scrollTop = 0;
+
+      if (switchVideo && playerReady && player && typeof player.loadVideoById === 'function') {
+        const savedTime = Number(localStorage.getItem(getLastTimeKey()) || 0);
+        player.loadVideoById({ videoId: ep.video_id, startSeconds: savedTime > 5 ? savedTime : 0 });
+      }
+      await loadNotes(ep.notes);
+    }
+
+    async function loadNotes(url = notesUrl) {
+      try {
+        el('notesList').innerHTML = `<div class="status-banner">해설 데이터를 불러오는 중입니다...</div>`;
+        const res = await fetch(url, { cache: 'no-store' });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         if (Array.isArray(data)) {
           notes = data;
         } else if (data && Array.isArray(data.items)) {
           notes = data.items;
-          if (data.meta && data.meta.video_id) videoId = data.meta.video_id;
+          if (!currentEp && data.meta && data.meta.video_id) videoId = data.meta.video_id;
           if (data.meta && data.meta.title) document.title = data.meta.title;
         } else {
           throw new Error('지원하지 않는 notes.json 형식입니다.');
@@ -454,7 +568,7 @@
         renderList();
       } catch (err) {
         el('notesList').innerHTML = `<div class="status-banner">
-          해설 파일(<code>${escapeHtml(NOTES_URL)}</code>)을 불러오지 못했습니다.<br/>
+          해설 파일(<code>${escapeHtml(url)}</code>)을 불러오지 못했습니다.<br/>
           ${escapeHtml(err.message)}<br/><br/>
           로컬 파일(<code>file://</code>)이 아닌 HTTP 서버(예: <code>python -m http.server 8000</code>)로 열어주세요.
         </div>`;
@@ -528,7 +642,7 @@
           starBtn.classList.add('starred');
           starBtn.textContent = '★';
         }
-        localStorage.setItem(STORAGE_KEY_BOOKMARKS, JSON.stringify([...bookmarks]));
+        localStorage.setItem(getBookmarkKey(), JSON.stringify([...bookmarks]));
         if (bookmarkedOnly) renderList();
         return;
       }
@@ -596,7 +710,7 @@
 
       // Save playback progress periodically
       if (Math.floor(t) % 5 === 0 && t > 2) {
-        localStorage.setItem(STORAGE_KEY_LAST_TIME, String(Math.floor(t)));
+        localStorage.setItem(getLastTimeKey(), String(Math.floor(t)));
       }
 
       if (loopLine && activeIdx >= 0 && notes[activeIdx]) {
@@ -615,7 +729,7 @@
 
     // YouTube IFrame API
     window.onYouTubeIframeAPIReady = function () {
-      const savedTime = Number(localStorage.getItem(STORAGE_KEY_LAST_TIME) || 0);
+      const savedTime = Number(localStorage.getItem(getLastTimeKey()) || 0);
       player = new YT.Player('player', {
         videoId,
         playerVars: {
@@ -729,11 +843,26 @@
       else if (e.key === 'l' || e.key === 'L') { el('loopBtn').click(); }
     });
 
+    // Episode controls
+    el('epSelect').addEventListener('change', (e) => selectEpisode(Number(e.target.value), true));
+    el('prevEpBtn').addEventListener('click', () => {
+      if (!currentEp) return;
+      const idx = episodes.findIndex((e) => e.ep === currentEp.ep);
+      if (idx > 0) selectEpisode(episodes[idx - 1].ep, true);
+    });
+    el('nextEpBtn').addEventListener('click', () => {
+      if (!currentEp) return;
+      const idx = episodes.findIndex((e) => e.ep === currentEp.ep);
+      if (idx >= 0 && idx < episodes.length - 1) selectEpisode(episodes[idx + 1].ep, true);
+    });
+
     // Boot
-    loadNotes();
-    const tag = document.createElement('script');
-    tag.src = 'https://www.youtube.com/iframe_api';
-    document.head.appendChild(tag);
+    (async () => {
+      await loadEpisodesManifest();
+      const tag = document.createElement('script');
+      tag.src = 'https://www.youtube.com/iframe_api';
+      document.head.appendChild(tag);
+    })();
   </script>
 </body>
 </html>

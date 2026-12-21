@@ -3,10 +3,13 @@
 *.mp3
 *.webm
 *.srt
+audio/
+batches/
+batches_v2/
 gemini_file.json
+playlist.json
 raw_zh.json
 raw_zh.xml
 raw_zh_json3.json
-batches/
 __pycache__/
 *.pyc
