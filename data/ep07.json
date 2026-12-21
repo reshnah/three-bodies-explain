@@ -1,0 +1,1334 @@
+{
+  "meta": {
+    "ep": 7,
+    "video_id": "aUkpOliFoOk",
+    "title": "《三体》 제7화: 삼체 게임에 접속한 왕먀오",
+    "short_title": "제7화: 삼체 게임에 접속한 왕먀오",
+    "duration": 2589,
+    "level": "TSC 3급 초급",
+    "total_lines": 165,
+    "generated_at": "2026-12-21 14:20:45"
+  },
+  "items": [
+    {
+      "start": 43.24,
+      "end": 45.8,
+      "zh": "汪教授，看明白我的魔术了吗？",
+      "pinyin": "Wāng jiàoshòu, kàn míngbái wǒ de móshù le ma?",
+      "ko": "왕 교수님, 제 마술을 이해하셨나요?",
+      "note": "단어: 魔术(móshù, 마술)\n문법: ~了吗? (의문문)\n회화: 看明白了吗? (이해했나요?)"
+    },
+    {
+      "start": 46.32,
+      "end": 47.8,
+      "zh": "我认为这就是一个装置。",
+      "pinyin": "Wǒ rènwéi zhè jiùshì yīgè zhuāngzhì.",
+      "ko": "저는 이것이 하나의 장치라고 생각합니다.",
+      "note": "단어: 装置(zhuāngzhì, 장치)\n문법: 就是 (바로 ~이다)\n회화: 这就是~ (이것이 바로 ~입니다)"
+    },
+    {
+      "start": 49.44,
+      "end": 50.44,
+      "zh": "那你说说看。",
+      "pinyin": "Nà nǐ shuō shuō kàn.",
+      "ko": "그럼 한번 말해보세요.",
+      "note": "문법: 동사+동사 (시도해보다)\n회화: 试试看 (한번 해보세요)"
+    },
+    {
+      "start": 51.28,
+      "end": 57.88,
+      "zh": "你们可以在距离地面15万公里以外的太空，架设一块宽度超过30万公里的屏幕。",
+      "pinyin": "Nǐmen kěyǐ zài jùlí dìmiàn 15 wàn gōnglǐ yǐwài de tàikōng, jiàshè yīkuài kuāndù chāoguò 30 wàn gōnglǐ de píngmù.",
+      "ko": "당신들은 지면에서 15만 km 떨어진 우주에 너비가 30만 km가 넘는 스크린을 설치할 수 있습니다.",
+      "note": "단어: 距离(jùlí, 거리), 屏幕(píngmù, 스크린)\n문법: 超过 (~을 넘다/초과하다)"
+    },
+    {
+      "start": 60.72,
+      "end": 63.28,
+      "zh": "然后把你们想要展示的宇宙闪烁，投射到这个屏幕上，我就能看到了。",
+      "pinyin": "Ránhòu bǎ nǐmen xiǎng yào zhǎnshì de yǔzhòu shǎnshuò, tóushè dào zhège píngmù shàng, wǒ jiù néng kàn dào le.",
+      "ko": "그러고 나서 당신들이 보여주고 싶은 우주의 깜빡임을 이 스크린에 투사하면, 저는 볼 수 있겠죠.",
+      "note": "문법: 把 + 목적어 + 동사 (목적어를 ~하다)\n회화: 我能看到 (저는 볼 수 있어요)"
+    },
+    {
+      "start": 66.76,
+      "end": 67.48,
+      "zh": "有意思。",
+      "pinyin": "Yǒu yìsi.",
+      "ko": "재미있네요.",
+      "note": "회화: 有意思 (재미있다/흥미롭다)"
+    },
+    {
+      "start": 68.24,
+      "end": 77.4,
+      "zh": "同样，你们在贴近我瞳孔十分近的位置，架设一块尺度不超过2毫米的屏幕，一样可以把倒计时投射在我的眼前。",
+      "pinyin": "Tóngyàng, nǐmen zài tiējìn wǒ tóngkǒng shífēn jìn de wèizhì, jiàshè yīkuài chǐdù bù chāoguò 2 háomǐ de píngmù, yīyàng kěyǐ bǎ dàojìshí tóushè zài wǒ de yǎnqián.",
+      "ko": "마찬가지로, 당신들이 제 동공 아주 가까운 위치에 2mm가 넘지 않는 스크린을 설치하면, 똑같이 카운트다운을 제 눈앞에 투사할 수 있습니다.",
+      "note": "단어: 瞳孔(tóngkǒng, 동공), 倒计时(dàojìshí, 카운트다운)\n문법: 一样 (똑같이)"
+    },
+    {
+      "start": 78.36,
+      "end": 81.64,
+      "zh": "您不觉得这是伪科学邪说吗？",
+      "pinyin": "Nín bù juéde zhè shì wěikēxué xiéshuō ma?",
+      "ko": "이게 사이비 과학 사설이라고 생각하지 않으시나요?",
+      "note": "단어: 伪科学(wěikēxué, 사이비 과학), 邪说(xiéshuō, 사설/사악한 말)\n문법: ~吗? (의문문)"
+    },
+    {
+      "start": 83.52,
+      "end": 88.88,
+      "zh": "一切超出科学认知范围的事情，一开始的时候，我都被说成是伪科学邪说。",
+      "pinyin": "Yīqiè chāochū kēxué rènzhī fànwéi de shìqíng, yī kāishǐ de shíhòu, wǒ dōu bèi shuō chéng shì wěikēxué xiéshuō.",
+      "ko": "과학적 인지 범위를 벗어나는 모든 일은, 처음에는 다 사이비 과학 사설이라고 불렸죠.",
+      "note": "단어: 认知(rènzhī, 인지), 范围(fànwéi, 범위)\n문법: 被 (피동문: ~당하다)"
+    },
+    {
+      "start": 106.36,
+      "end": 111.64,
+      "zh": "你做了这么多事情，就是想让我认为我自己是一只火鸡。",
+      "pinyin": "Nǐ zuò le zhème duō shìqíng, jiùshì xiǎng ràng wǒ rènwéi wǒ zìjǐ shì yī zhī huǒjī.",
+      "ko": "당신은 이렇게 많은 일을 한 게, 저를 스스로 칠면조라고 생각하게 만들고 싶어서였군요.",
+      "note": "단어: 火鸡(huǒjī, 칠면조)\n문법: 就是想 (~하고 싶을 뿐이다)\n회화: 做了这么多 (이렇게 많이 했다)"
+    },
+    {
+      "start": 112.12,
+      "end": 117.72,
+      "zh": "好啊，那我这个火鸡科学家，现在很想知道，我到底在哪个农场里？我的农场主是谁？",
+      "pinyin": "Hǎo a, nà wǒ zhège huǒjī kēxuéjiā, xiànzài hěn xiǎng zhīdào, wǒ dàodǐ zài nǎge nóngchǎng lǐ? Wǒ de nóngchǎngzhǔ shì shéi?",
+      "ko": "좋아요, 그럼 이 칠면조 과학자는 이제 정말 알고 싶네요. 제가 도대체 어느 농장에 있는지, 제 농장 주인은 누구인지요.",
+      "note": "단어: 科学家(kēxuéjiā, 과학자), 农场(nóngchǎng, 농장)\n문법: 到底 (도대체)"
+    },
+    {
+      "start": 120.52,
+      "end": 122.88,
+      "zh": "你能知道这一切吗？",
+      "pinyin": "Nǐ néng zhīdào zhè yīqiè ma?",
+      "ko": "이 모든 걸 알 수 있나요?",
+      "note": "단어: 一切(yīqiè, 모든 것)\n문법: 能 (할 수 있다)"
+    },
+    {
+      "start": 125.16,
+      "end": 126.52,
+      "zh": "你有资格加入我们。",
+      "pinyin": "Nǐ yǒu zīgé jiārù wǒmen.",
+      "ko": "당신은 우리와 함께할 자격이 있습니다.",
+      "note": "단어: 资格(zīgé, 자격), 加入(jiārù, 가입하다/참여하다)"
+    },
+    {
+      "start": 213.28,
+      "end": 213.68,
+      "zh": "哦？",
+      "pinyin": "ó?",
+      "ko": "그래?",
+      "note": "회화: 상대방의 말에 가볍게 호응할 때 쓰는 감탄사예요."
+    },
+    {
+      "start": 213.68,
+      "end": 214.24,
+      "zh": "是吗？",
+      "pinyin": "shì ma?",
+      "ko": "그래?",
+      "note": "문법: ~吗?: 의문문을 만드는 기초 표현"
+    },
+    {
+      "start": 215.36,
+      "end": 216.76,
+      "zh": "我要去朝歌",
+      "pinyin": "wǒ yào qù zhāogē",
+      "ko": "난 조가(朝歌)로 갈 거야",
+      "note": "문법: 要 + 동사: ~하려고 하다, ~할 것이다"
+    },
+    {
+      "start": 216.76,
+      "end": 219.0,
+      "zh": "给大王献上精确的历法。",
+      "pinyin": "gěi dàwáng xiànshàng jīngquè de lìfǎ.",
+      "ko": "대왕께 정확한 역법을 바치러.",
+      "note": "단어: 献上(xiànshàng, 바치다), 精确(jīngquè, 정확하다), 历法(lìfǎ, 역법)"
+    },
+    {
+      "start": 219.0,
+      "end": 221.84,
+      "zh": "我们还要多久才能到朝歌？",
+      "pinyin": "wǒmen hái yào duōjiǔ cái néng dào zhāogē?",
+      "ko": "조가에 도착하려면 얼마나 더 가야 해?",
+      "note": "문법: 多久: 얼마나 오래\n회화: 소요 시간을 물어볼 때 자주 쓰는 유용한 문장이에요."
+    },
+    {
+      "start": 221.84,
+      "end": 224.2,
+      "zh": "快了，马上就到了。",
+      "pinyin": "kuài le, mǎshàng jiù dào le.",
+      "ko": "다 됐어, 곧 도착해.",
+      "note": "단어: 马上(mǎshàng, 곧, 즉시)\n문법: 快~了: 곧 ~하다\n회화: 일상에서 '곧 끝난다'고 할 때 자주 써요."
+    },
+    {
+      "start": 227.84,
+      "end": 229.04,
+      "zh": "你听到什么声音了吗？",
+      "pinyin": "nǐ tīngdào shénme shēngyīn le ma?",
+      "ko": "무슨 소리 못 들었어?",
+      "note": "문법: 听到(tīngdào, 듣다) + le: 결과를 나타냄\n회화: 상대방에게 확인을 구할 때 자주 쓰는 표현이에요."
+    },
+    {
+      "start": 229.04,
+      "end": 230.12,
+      "zh": "那是钟摆的声音。",
+      "pinyin": "nà shì zhōngbǎi de shēngyīn.",
+      "ko": "저건 시계추 소리야.",
+      "note": "단어: 钟摆(zhōngbǎi, 시계추)"
+    },
+    {
+      "start": 230.12,
+      "end": 231.0,
+      "zh": "到了。",
+      "pinyin": "dào le.",
+      "ko": "도착했어.",
+      "note": "회화: 목적지에 도착했을 때 쓰는 간단한 표현이에요."
+    },
+    {
+      "start": 233.8,
+      "end": 234.68,
+      "zh": "有意思。",
+      "pinyin": "yǒuyìsi.",
+      "ko": "재미있네.",
+      "note": "회화: 흥미로운 상황에서 가볍게 쓰는 표현이에요."
+    },
+    {
+      "start": 237.92,
+      "end": 239.52,
+      "zh": "同样，",
+      "pinyin": "tóngyàng,",
+      "ko": "마찬가지로,",
+      "note": "단어: 同样(tóngyàng, 마찬가지로)"
+    },
+    {
+      "start": 239.52,
+      "end": 242.12,
+      "zh": "你们在贴近我瞳孔十分近的位置，",
+      "pinyin": "nǐmen zài tiējìn wǒ tóngkǒng shífēn jìn de wèizhì,",
+      "ko": "너희는 내 동공에 아주 가까운 위치에,",
+      "note": "단어: 贴近(tiējìn, 바짝 붙다), 瞳孔(tóngkǒng, 동공), 十分(shífēn, 매우)"
+    },
+    {
+      "start": 242.12,
+      "end": 245.48,
+      "zh": "设置一块尺度不超过两毫米的屏幕。",
+      "pinyin": "shèzhì yī kuài chǐdù bù chāoguò liǎng háomǐ de píngmù.",
+      "ko": "크기가 2mm를 넘지 않는 스크린을 설치하고 있어.",
+      "note": "단어: 设置(shèzhì, 설치하다), 尺度(chǐdù, 크기, 척도), 毫米(háomǐ, 밀리미터)\n문법: 不超过: ~를 넘지 않다"
+    },
+    {
+      "start": 245.48,
+      "end": 248.72,
+      "zh": "一样，可以把倒计时投射在我的眼前。",
+      "pinyin": "yīyàng, kěyǐ bǎ dàojìshí tóushè zài wǒ de yǎnqián.",
+      "ko": "마찬가지로 카운트다운을 내 눈앞에 투사할 수 있지.",
+      "note": "단어: 倒计时(dàojìshí, 카운트다운), 投射(tóushè, 투사하다)\n문법: 把 + 목적어 + 동사: 목적어를 ~하다"
+    },
+    {
+      "start": 248.72,
+      "end": 252.08,
+      "zh": "这种说法，",
+      "pinyin": "zhè zhǒng shuōfǎ,",
+      "ko": "이런 말은,",
+      "note": "단어: 说法(shuōfǎ, 말, 주장)"
+    },
+    {
+      "start": 252.08,
+      "end": 255.12,
+      "zh": "您不觉得是唯心险说吗？",
+      "pinyin": "nín bù juéde shì wéixīn xiǎnshuō ma?",
+      "ko": "유심론적 궤변이라고 생각하지 않으십니까?",
+      "note": "단어: 唯心(wéixīn, 유심론), 险说(xiǎnshuō, 궤변, 억지 주장)\n문법: 觉得: 생각하다, 느끼다"
+    },
+    {
+      "start": 256.44,
+      "end": 260.6,
+      "zh": "一切超出科学认知范围的事情，",
+      "pinyin": "yīqiè chāochū kēxué rènzhī fànwéi de shìqíng,",
+      "ko": "과학적 인지 범위를 벗어난 모든 일들은,",
+      "note": "단어: 超出(chāochū, 초과하다), 认知(rènzhī, 인지), 范围(fànwéi, 범위)\n문법: 一切~的: 모든 ~한 것"
+    },
+    {
+      "start": 260.6,
+      "end": 264.44,
+      "zh": "一开始的时候，我都被说成是拜理邪说。",
+      "pinyin": "yī kāishǐ de shíhòu, wǒ dōu bèi shuō chéng shì bài lǐ xiéshuō.",
+      "ko": "처음에는 모두 이단적인 사소로 치부되었지.",
+      "note": "단어: 一开始(yī kāishǐ, 애초에, 처음), 邪说(xiéshuō, 사설, 邪说)\n문법: 一开始的时候: 처음 시작할 때"
+    },
+    {
+      "start": 264.44,
+      "end": 269.84,
+      "zh": "这就好像我现在进入一个连经验都没有的原始部落，",
+      "pinyin": "zhè jiù hǎoxiàng wǒ xiànzài jìnrù yī gè lián jīngyàn dōu méiyǒu de yuánshǐ bùluò,",
+      "ko": "이건 마치 내가 경험조차 없는 원시 부족에 들어온 것 같아,",
+      "note": "단어: 经验(jīngyàn, 경험), 原始(yuánshǐ, 원시적), 部落(bùluò, 부족)\n문법: 就像~一样: ~와 똑같다, 마치 ~같다"
+    },
+    {
+      "start": 269.84,
+      "end": 272.92,
+      "zh": "我在那里给大家放一场露天电影。",
+      "pinyin": "wǒ zài nàlǐ gěi dàjiā fàng yī chǎng lùtiān diànyǐng.",
+      "ko": "거기서 사람들에게 야외 영화를 틀어주는 거지.",
+      "note": "단어: 露天(lùtiān, 야외), 电影(diànyǐng, 영화)\n문법: 给 + 대상 + 동사: ~에게 ~을 해주다"
+    },
+    {
+      "start": 272.92,
+      "end": 281.08,
+      "zh": "所有人看到这场露天电影之后，他们的反应会和我一样的震惊。",
+      "pinyin": "suǒyǒu rén kàn dào zhè chǎng lùtiān diànyǐng zhīhòu, tāmen de fǎnyīng huì hé wǒ yīyàng de zhènjīng.",
+      "ko": "모든 사람이 이 야외 영화를 본 후의 반응은 나와 똑같이 충격적일 거야.",
+      "note": "단어: 反应(fǎnyīng, 반응), 震惊(zhènjīng, 충격을 받다)\n문법: 之后: ~후에 / 和...一样: …와 똑같이"
+    },
+    {
+      "start": 282.8,
+      "end": 285.56,
+      "zh": "你是说，此刻你生活在原始部落？",
+      "pinyin": "nǐ shì shuō, cǐkè nǐ shēnghuó zài yuánshǐ bùluò?",
+      "ko": "네 말은, 지금 원시 부족에서 살고 있다는 거야?",
+      "note": "단어: 此刻(cǐkè, 지금, 이 순간), 生活(shēnghuó, 살다)\n문법: 你是说~: 네 말은 ~라는 뜻이구나"
+    },
+    {
+      "start": 286.92,
+      "end": 288.76,
+      "zh": "你们做了这么多事情，",
+      "pinyin": "nǐmen zuò le zhème duō shìqíng,",
+      "ko": "너희가 이렇게 많은 일을 한 건,",
+      "note": "단어: 事情(shìqíng, 일)\n문법: 这么多: 이렇게 많이"
+    },
+    {
+      "start": 288.76,
+      "end": 293.4,
+      "zh": "无非就是想让我认为我自己是一只火箭。",
+      "pinyin": "wúfēi jiù shì xiǎng ràng wǒ rènwéi wǒ zìjǐ shì yī zhī huǒjiàn.",
+      "ko": "내가 나 자신을 로켓이라고 믿게 하려는 것뿐이잖아.",
+      "note": "단어: 无非(wúfēi, 다름 아닌, ~뿐이다), 认为(rènwéi, 여기다, 생각하다), 火箭(huǒjiàn, 로켓)\n문법: 无非就是: 다름 아닌 ~일 뿐이다"
+    },
+    {
+      "start": 295.48,
+      "end": 297.08,
+      "zh": "好啊。",
+      "pinyin": "hǎo a.",
+      "ko": "좋아.",
+      "note": "회화: 상대방의 제안이나 말에 동의할 때 쓰는 가벼운 표현이에요."
+    },
+    {
+      "start": 297.08,
+      "end": 302.24,
+      "zh": "那我这个火箭科学家现在很想知道，我到底在哪一个农场里？",
+      "pinyin": "nà wǒ zhège huǒjiàn kēxuéjiā xiànzài hěn xiǎng zhīdào, wǒ dàodǐ zài nǎ yī gè nóngchǎng lǐ?",
+      "ko": "그럼 이 로켓 과학자인 난 지금 너무 알고 싶어, 내가 대체 어느 농장에 있는 거지?",
+      "note": "단어: 科学家(kēxuéjiā, 과학자), 到底(dàodǐ, 대체), 农场(nóngchǎng, 농장)\n문법: 很想 + 동사: 매우 ~하고 싶다"
+    },
+    {
+      "start": 302.24,
+      "end": 304.04,
+      "zh": "我的农场主是谁？",
+      "pinyin": "wǒ de nóngchǎngzhǔ shì shuí?",
+      "ko": "내 농장주는 누구지?",
+      "note": "단어: 农场主(nóngchǎngzhǔ, 농장주)"
+    },
+    {
+      "start": 305.68,
+      "end": 308.28,
+      "zh": "加入你们科学边界我能知道这一切吗？",
+      "pinyin": "jiārù nǐmen kēxué biānjiè wǒ néng zhīdào zhè yīqiè ma?",
+      "ko": "너희 '과학 경계'에 가입하면 이 모든 걸 알 수 있나?",
+      "note": "단어: 加入(jiārù, 가입하다), 科学边界(kēxué biānjiè, 과학 경계), 一切(yīqiè, 모든 것)\n문법: 能 + 동사: ~할 수 있다"
+    },
+    {
+      "start": 310.88,
+      "end": 312.44,
+      "zh": "你有资格加入吗？",
+      "pinyin": "nǐ yǒu zīgé jiārù ma?",
+      "ko": "네가 가입할 자격이 되나?",
+      "note": "단어: 资格(zīgé, 자격)"
+    },
+    {
+      "start": 323.56,
+      "end": 325.2,
+      "zh": "喂？",
+      "pinyin": "wèi?",
+      "ko": "여보세요?",
+      "note": "회화: 전화 통화할 때 첫 마디로 쓰는 필수 표현이에요."
+    },
+    {
+      "start": 327.84,
+      "end": 329.12,
+      "zh": "喂？",
+      "pinyin": "wèi?",
+      "ko": "여보세요?",
+      "note": "회화: 전화 통화할 때 쓰는 표현이에요."
+    },
+    {
+      "start": 333.6,
+      "end": 334.8,
+      "zh": "八秒钟起了纳米丝。",
+      "pinyin": "bā miǎo zhōng qǐ le nàmǐ sī.",
+      "ko": "8초 만에 나미실이 작동했어.",
+      "note": "단어: 秒钟(miǎozhōng, 초), 纳米(nàmǐ, 나노), 丝(sī, 실)"
+    },
+    {
+      "start": 336.12,
+      "end": 336.96,
+      "zh": "你失败了。",
+      "pinyin": "nǐ shībài le.",
+      "ko": "너는 실패했어.",
+      "note": "단어: 失败(shībài, 실패하다)"
+    },
+    {
+      "start": 339.84,
+      "end": 340.64,
+      "zh": "他加入了我们。",
+      "pinyin": "tā jiārù le wǒmen.",
+      "ko": "그가 우리에게 합류했어.",
+      "note": "단어: 加入(jiārù, 가입하다, 합류하다)"
+    },
+    {
+      "start": 343.84,
+      "end": 346.52,
+      "zh": "那他的实验也没有停止。",
+      "pinyin": "nà tā de shíyàn yě méiyǒu tíngzhǐ.",
+      "ko": "그렇다면 그의 실험도 멈추지 않겠네.",
+      "note": "단어: 实验(shíyàn, 실험), 停止(tíngzhǐ, 멈추다)\n문법: 也没有: ~도 아니다, ~도 않다"
+    },
+    {
+      "start": 348.64,
+      "end": 351.48,
+      "zh": "我失败与否，不是你决定的。",
+      "pinyin": "wǒ shībài yǔ fǒu, bù shì nǐ juédìng de.",
+      "ko": "내 실패 여부는 네가 결정하는 게 아니야.",
+      "note": "단어: 失败(shībài, 실패), 决定(juédìng, 결정하다)\n문법: ~与否: ~인지 아닌지 / 不是~而是~: ~가 아니라 ~이다"
+    },
+    {
+      "start": 352.76,
+      "end": 353.4,
+      "zh": "怎么？",
+      "pinyin": "zěnme?",
+      "ko": "왜?",
+      "note": "회화: 상대방에게 이유나 상황을 물어볼 때 자주 쓰는 표현이에요."
+    },
+    {
+      "start": 355.24,
+      "end": 356.68,
+      "zh": "你想和他了解主的事情？",
+      "pinyin": "nǐ xiǎng hé tā liǎojiě zhǔ de shìqíng?",
+      "ko": "그와 함께 '주(主)'에 대해 알고 싶은 거야?",
+      "note": "단어: 了解(liǎojiě, 이해하다, 알아보다)\n문법: 想 + 동사: ~하고 싶다"
+    },
+    {
+      "start": 357.76,
+      "end": 359.32,
+      "zh": "我们都是从这一步开始的。",
+      "pinyin": "wǒmen dōu shì cóng zhè yī bù kāishǐ de.",
+      "ko": "우리 모두 이 단계부터 시작했어.",
+      "note": "문법: 从~开始: ~부터 시작하다"
+    },
+    {
+      "start": 363.36,
+      "end": 364.76,
+      "zh": "你总是不愿做这些没有意义的事。",
+      "pinyin": "nǐ zǒng shì bú yuàn zuò zhèxiē méiyǒu yìyì de shì.",
+      "ko": "너는 늘 의미 없는 일은 하려 하지 않지.",
+      "note": "단어: 意义(y yìyì, 의미)\n문법: 总是: 늘, 항상 / 不愿: 원하지 않는다"
+    },
+    {
+      "start": 366.12,
+      "end": 369.72,
+      "zh": "我做的事情比你做的更有意义。",
+      "pinyin": "wǒ zuò de shìqíng bǐ nǐ zuò de gèng yǒu yìyì.",
+      "ko": "내가 하는 일이 네가 하는 것보다 훨씬 더 의미가 있어.",
+      "note": "문법: A 比 B + 형용사 + gèng: A가 B보다 더 ~하다"
+    },
+    {
+      "start": 371.32,
+      "end": 374.48,
+      "zh": "希望主可以认可你的意义。",
+      "pinyin": "xīwàng zhǔ kěyǐ rènkě nǐ de yìyì.",
+      "ko": "주께서 너의 의미를 인정해 주시기를 바란다.",
+      "note": "단어: 希望(xīwàng, 바라다), 认可(rènkě, 인정하다)\n문법: 希望 + 주어 + 동사: ~가 ~하기를 바라다"
+    },
+    {
+      "start": 630.64,
+      "end": 632.68,
+      "zh": "在倒计时结束的时候。",
+      "pinyin": "zài dào jì shí jié shù de shí hòu.",
+      "ko": "카운트다운이 끝날 때.",
+      "note": "단어: 倒计时(dàojìshí, 카운트다운), 结束(jiéshù, 끝나다)\n문법: ~的时候(~할 때)"
+    },
+    {
+      "start": 632.68,
+      "end": 634.68,
+      "zh": "火鸡会感到好奇。",
+      "pinyin": "huǒ jī huì gǎn dào hào qí.",
+      "ko": "칠면조는 호기심을 느낄 거예요.",
+      "note": "단어: 火鸡(huǒjī, 칠면조), 好奇(hàoqí, 호기심)"
+    },
+    {
+      "start": 636.64,
+      "end": 638.64,
+      "zh": "你所看到的是奇迹。",
+      "pinyin": "nǐ suǒ kàn dào de shì qí jì.",
+      "ko": "당신이 본 것은 기적입니다.",
+      "note": "단어: 奇迹(qíjì, 기적)\n문법: 所 + 동사 (동사한 것)"
+    },
+    {
+      "start": 639.76,
+      "end": 642.68,
+      "zh": "但并不是每个人都能接受奇迹背后的真相。",
+      "pinyin": "dàn bìng bú shì měi gè rén dōu néng jiē shòu qí jì bèi hòu de zhēn xiàng.",
+      "ko": "하지만 모든 사람이 기적 뒤의 진실을 받아들일 수 있는 건 아니에요.",
+      "note": "단어: 接受(jiēshòu, 받아들이다), 真相(zhēnxiàng, 진상/진실)\n문법: 并不是(결코 ~가 아니다)"
+    },
+    {
+      "start": 648.44,
+      "end": 653.24,
+      "zh": "如果你愿意，你可以去农场的世界看一看。",
+      "pinyin": "rú guǒ nǐ yuàn yì, nǐ kě yǐ qù nóng chǎng de shì jiè kàn yī kàn.",
+      "ko": "원하신다면 농장 세계에 가서 한번 보세요.",
+      "note": "단어: 愿意(yuànyì, 원하다), 农场(nóngchǎng, 농장)\n문법: 看一看(한번 보다, 동사 중첩으로 가벼운 느낌)"
+    },
+    {
+      "start": 668.56,
+      "end": 672.92,
+      "zh": "相比于传统媒体，新媒体利用数字技术、网络技术、移动技术。",
+      "pinyin": "xiāng bǐ yú chuán tǒng méi tǐ, xīn méi tǐ lì yòng shù zì jì shù, wǎng luò jì shù, yí dòng jì shù.",
+      "ko": "전통 매체와 비교하면, 뉴미디어는 디지털 기술, 네트워크 기술, 모바일 기술을 이용합니다.",
+      "note": "단어: 传统(chuántǒng, 전통), 利用(lìyòng, 이용하다)\n문법: 相比于(A와 비교하면)"
+    },
+    {
+      "start": 675.32,
+      "end": 682.12,
+      "zh": "通过互联网、无线通信网络、卫星等渠道，以及电脑、手机、数字电视等终端。",
+      "pinyin": "tōng guò hù lián wǎng, wú xiàn tōng xìn wǎng luò, wèi xīng děng qú dào, yǐ jí diàn nǎo, shǒu jī, shù zì diàn shì děng zhōng duān.",
+      "ko": "인터넷, 무선 통신망, 위성 등의 경로와 컴퓨터, 휴대폰, 디지털 TV 등의 단말기를 통해서요.",
+      "note": "단어: 渠道(qúdào, 경로), 终端(zhōngduān, 단말기)\n문법: 通过(통해서)"
+    },
+    {
+      "start": 683.68,
+      "end": 684.92,
+      "zh": "坐下。",
+      "pinyin": "zuò xià.",
+      "ko": "앉으세요.",
+      "note": "단어: 坐(zuò, 앉다)\n회화: 坐下는 명령조지만, 뒤에 请을 붙여 请坐下라고 하면 정중합니다."
+    },
+    {
+      "start": 684.92,
+      "end": 686.2,
+      "zh": "是刚开始吗？",
+      "pinyin": "shì gāng kāi shǐ ma?",
+      "ko": "이제 막 시작한 건가요?",
+      "note": "단어: 刚(gāng, 방금/이제 막)\n문법: ~吗? (의문문)"
+    },
+    {
+      "start": 686.2,
+      "end": 687.2,
+      "zh": "是。",
+      "pinyin": "shì.",
+      "ko": "네.",
+      "note": "회화: 가장 기본적인 긍정 대답입니다."
+    },
+    {
+      "start": 688.56,
+      "end": 691.84,
+      "zh": "据统计，到2006年12月，我国网民数量已达到1.82亿。",
+      "pinyin": "jù tǒng jì, dào 2006 nián 12 yuè, wǒ guó wǎng mín shù liàng yǐ dá dào 1.82 yì.",
+      "ko": "통계에 따르면 2006년 12월까지 우리나라 네티즌 수는 이미 1억 8천 2백만 명에 달했습니다.",
+      "note": "단어: 统计(tǒngjì, 통계), 达到(dádào, 도달하다)\n문법: 已(이미)"
+    },
+    {
+      "start": 695.4,
+      "end": 699.04,
+      "zh": "未来，很可能达到5亿，甚至10亿。",
+      "pinyin": "wèi lái, hěn kě néng dá dào 5 yì, shèn zhì 10 yì.",
+      "ko": "미래에는 5억, 심지어 10억에 달할 가능성이 큽니다.",
+      "note": "단어: 未来(wèilái, 미래), 甚至(shènzhì, 심지어)\n문법: 很可能(가능성이 크다)"
+    },
+    {
+      "start": 700.68,
+      "end": 702.48,
+      "zh": "judging by the characteristics of new media,",
+      "pinyin": "judging by the characteristics of new media,",
+      "ko": "뉴미디어의 특징으로 볼 때,",
+      "note": "단어: 特征(tèzhēng, 특징)\n문법: ~로 볼 때 (~로 판단하면)"
+    },
+    {
+      "start": 702.48,
+      "end": 705.24,
+      "zh": "它对我们日常生活的影响体现在...",
+      "pinyin": "tā duì wǒ men rì cháng shēng huó de yǐng xiǎng tǐ xiàn zài...",
+      "ko": "우리 일상생활에 미치는 영향은 다음과 같습니다...",
+      "note": "단어: 日常(rìcháng, 일상), 影响(yǐngxiǎng, 영향)\n문법: 对~的影响 (~에 대한 영향)"
+    },
+    {
+      "start": 710.6,
+      "end": 711.4,
+      "zh": "等一下。",
+      "pinyin": "děng yī xià.",
+      "ko": "잠시만요.",
+      "note": "회화: 상대방을 멈추게 할 때 쓰는 필수 표현입니다."
+    },
+    {
+      "start": 711.92,
+      "end": 713.6,
+      "zh": "先生，请等一下。",
+      "pinyin": "xiān shēng, qǐng děng yī xià.",
+      "ko": "선생님, 잠시만 기다려 주세요.",
+      "note": "단어: 先生(xiānsheng, 선생님/남성 존칭)\n문법: 请 + 동사 (정중한 부탁)"
+    },
+    {
+      "start": 714.08,
+      "end": 715.12,
+      "zh": "你丢东西了。",
+      "pinyin": "nǐ diū dōng xī le.",
+      "ko": "물건을 떨어뜨리셨어요.",
+      "note": "단어: 丢(diū, 잃어버리다/떨어뜨리다)\n문법: ~了 (상태 변화)"
+    },
+    {
+      "start": 716.12,
+      "end": 716.84,
+      "zh": "你好。",
+      "pinyin": "nǐ hǎo.",
+      "ko": "안녕하세요.",
+      "note": "회화: 가장 기본적인 인사말입니다."
+    },
+    {
+      "start": 717.64,
+      "end": 718.52,
+      "zh": "是您的吗？",
+      "pinyin": "shì nín de ma?",
+      "ko": "당신 것인가요?",
+      "note": "단어: 您(nín, 당신-높임말)\n문법: ~的 (소유격)"
+    },
+    {
+      "start": 726.08,
+      "end": 726.68,
+      "zh": "谢谢。",
+      "pinyin": "xiè xiè.",
+      "ko": "감사합니다.",
+      "note": "회화: 고마움을 표현할 때 씁니다."
+    },
+    {
+      "start": 727.08,
+      "end": 728.56,
+      "zh": "我叫慕星。",
+      "pinyin": "wǒ jiào mù xīng.",
+      "ko": "제 이름은 무성입니다.",
+      "note": "문법: 我叫 + 이름 (자기소개)"
+    },
+    {
+      "start": 728.76,
+      "end": 729.96,
+      "zh": "是一名独立的媒体人。",
+      "pinyin": "shì yī míng dú lì de méi tǐ rén.",
+      "ko": "독립 미디어 종사자입니다.",
+      "note": "단어: 独立(dúlì, 독립), 媒体人(méitǐrén, 미디어 종사자)"
+    },
+    {
+      "start": 730.12,
+      "end": 731.0,
+      "zh": "请问您是？",
+      "pinyin": "qǐng wèn nín shì?",
+      "ko": "실례지만 누구신가요?",
+      "note": "문법: 请问(실례지만/질문 좀 하겠습니다)\n회화: 상대방의 신분을 정중히 물을 때 씁니다."
+    },
+    {
+      "start": 731.92,
+      "end": 732.64,
+      "zh": "潘寒。",
+      "pinyin": "pān hán.",
+      "ko": "판한입니다.",
+      "note": "단어: 이름입니다."
+    },
+    {
+      "start": 734.28,
+      "end": 735.36,
+      "zh": "还真是你啊。",
+      "pinyin": "hái zhēn shì nǐ a.",
+      "ko": "정말 당신이군요.",
+      "note": "문법: 还真是(정말 ~이구나)"
+    },
+    {
+      "start": 735.6,
+      "end": 737.56,
+      "zh": "著名的生物学家和环保主义者。",
+      "pinyin": "zhù míng de shēng wù xué jiā hé huán bǎo zhǔ yì zhě.",
+      "ko": "유명한 생물학자이자 환경주의자시죠.",
+      "note": "단어: 著名(zhùmíng, 유명한), 生物学家(shēngwùxuéjiā, 생물학자)"
+    },
+    {
+      "start": 738.0,
+      "end": 740.36,
+      "zh": "您创建了中国第一个实验社区，牧星。",
+      "pinyin": "nín chuàng jiàn le zhōng guó dì yī gè shí yàn shè qū, mù xīng.",
+      "ko": "중국 최초의 실험 커뮤니티인 '무성'을 만드셨잖아요.",
+      "note": "단어: 创建(chuàngjiàn, 창립하다), 实验(shíyàn, 실험)"
+    },
+    {
+      "start": 741.76,
+      "end": 743.4,
+      "zh": "能跟我谈谈吗？",
+      "pinyin": "néng gēn wǒ tán tán ma?",
+      "ko": "저랑 이야기 좀 나눌 수 있을까요?",
+      "note": "문법: 跟 + 사람 + 이야기하다\n회화: tán tán(이야기 좀 하다)처럼 동사를 중첩하면 부드러운 표현이 됩니다."
+    },
+    {
+      "start": 745.56,
+      "end": 746.08,
+      "zh": "好。",
+      "pinyin": "hǎo.",
+      "ko": "좋아요.",
+      "note": "회화: 동의할 때 쓰는 가장 쉬운 표현입니다."
+    },
+    {
+      "start": 746.16,
+      "end": 746.76,
+      "zh": "谢谢。",
+      "pinyin": "xiè xiè.",
+      "ko": "감사합니다.",
+      "note": "회화: 고마움을 표현할 때 씁니다."
+    },
+    {
+      "start": 747.76,
+      "end": 751.6,
+      "zh": "是有什么区别吗？",
+      "pinyin": "shì yǒu shén me qū bié ma?",
+      "ko": "무슨 차이가 있나요?",
+      "note": "단어: 区别(qūbié, 차이)\n문법: 有什么(무슨 ~가 있나요?)"
+    },
+    {
+      "start": 752.96,
+      "end": 757.12,
+      "zh": "The primary difference is that Pastoral China isn't located in the wilderness, but in the midst of a large city.",
+      "pinyin": "The primary difference is that Pastoral China isn't located in the wilderness, but in the midst of a large city.",
+      "ko": "가장 큰 차이는 '무성'은 황야가 아니라 대도시 한복판에 있다는 점입니다.",
+      "note": "단어: 区别(qūbié, 차이), 城市(chéngshì, 도시)"
+    },
+    {
+      "start": 758.64,
+      "end": 760.24,
+      "zh": "你的资金来源是...",
+      "pinyin": "nǐ de zī jīn lái yuán shì...",
+      "ko": "자금 출처는...",
+      "note": "단어: 资金(zījīn, 자금), 来源(láiyuán, 출처)"
+    },
+    {
+      "start": 760.4,
+      "end": 761.48,
+      "zh": "我们没有财产。",
+      "pinyin": "wǒ men méi yǒu cái chǎn.",
+      "ko": "우리는 재산이 없습니다.",
+      "note": "단어: 财产(cáichǎn, 재산)\n문법: 没有(없다)"
+    },
+    {
+      "start": 761.68,
+      "end": 765.08,
+      "zh": "这是一个把城市垃圾变成日常用品的实验。",
+      "pinyin": "zhè shì yī gè bǎ chéng shì lā jī biàn chéng rì cháng yòng pǐn de shí yàn.",
+      "ko": "도시 쓰레기를 일상용품으로 바꾸는 실험입니다.",
+      "note": "단어: 垃圾(lājī, 쓰레기), 日常用品(rìchángyòngpǐn, 일상용품)\n문법: 把 + 목적어 + 동사 (~를 ~하다)"
+    },
+    {
+      "start": 765.36,
+      "end": 768.92,
+      "zh": "为什么你一直没有联系媒体去推广中国田园计划呢？",
+      "pinyin": "wèi shén me nǐ yī zhí méi yǒu lián xì méi tǐ qù tuī guǎng zhōng guó tián yuán jì huà ne?",
+      "ko": "왜 계속 언론에 연락해서 '중국 전원 계획'을 홍보하지 않으셨나요?",
+      "note": "단어: 联系(liánxì, 연락하다), 推广(tuīguǎng, 홍보하다)\n문법: 为什么(왜)"
+    },
+    {
+      "start": 770.08,
+      "end": 772.4,
+      "zh": "环保是公益，不是作秀。",
+      "pinyin": "huán bǎo shì gōng yì, bú shì zuò xiù.",
+      "ko": "환경 보호는 공익이지, 쇼가 아닙니다.",
+      "note": "단어: 环保(huánbǎo, 환경보호), 公益(gōngyì, 공익), 作秀(zuòxiù, 쇼/보여주기식)"
+    },
+    {
+      "start": 772.4,
+      "end": 773.32,
+      "zh": "Miss Mu,",
+      "pinyin": "Miss Mu,",
+      "ko": "무성 씨,",
+      "note": "회화: 상대방을 부를 때 씁니다."
+    },
+    {
+      "start": 774.0,
+      "end": 775.16,
+      "zh": "do you listen to the weather forecast?",
+      "pinyin": "do you listen to the weather forecast?",
+      "ko": "일기예보 들으시나요?",
+      "note": "단어: 天气预报(tiānqìyùbào, 일기예보)"
+    },
+    {
+      "start": 777.32,
+      "end": 778.12,
+      "zh": "是的。",
+      "pinyin": "shì de.",
+      "ko": "네.",
+      "note": "회화: 긍정의 대답입니다."
+    },
+    {
+      "start": 778.12,
+      "end": 783.44,
+      "zh": "Do you know when the air pollution index was added into the playlist?",
+      "pinyin": "Do you know when the air pollution index was added into the playlist?",
+      "ko": "대기 오염 지수가 언제부터 방송에 추가되었는지 아시나요?",
+      "note": "단어: 空气污染(kōngqìwūrǎn, 대기오염), 指数(zhǐshù, 지수)"
+    },
+    {
+      "start": 784.2,
+      "end": 785.68,
+      "zh": "当它开始影响人们生活的时候。",
+      "pinyin": "dāng tā kāi shǐ yǐng xiǎng rén men shēng huó de shí hòu.",
+      "ko": "사람들의 삶에 영향을 주기 시작했을 때부터요.",
+      "note": "문법: 当~的时候 (~할 때)"
+    },
+    {
+      "start": 788.72,
+      "end": 791.96,
+      "zh": "Are you suggesting that the press is only needed when environmental problems begin to affect human's survival?",
+      "pinyin": "Are you suggesting that the press is only needed when environmental problems begin to affect human's survival?",
+      "ko": "환경 문제가 인간의 생존에 영향을 미치기 시작할 때만 언론이 필요하다는 건가요?",
+      "note": "단어: 建议(jiànyì, 제안하다), 生存(shēngcún, 생존)"
+    },
+    {
+      "start": 796.44,
+      "end": 797.6,
+      "zh": "I'm in a hurry, Miss Mu.",
+      "pinyin": "I'm in a hurry, Miss Mu.",
+      "ko": "바빠서요, 무성 씨.",
+      "note": "회화: 바쁠 때 쓰는 표현입니다."
+    },
+    {
+      "start": 797.6,
+      "end": 798.52,
+      "zh": "Let's talk next time.",
+      "pinyin": "Let's talk next time.",
+      "ko": "다음에 이야기해요.",
+      "note": "회화: 다음에 다시 만날 것을 기약할 때 씁니다."
+    },
+    {
+      "start": 798.52,
+      "end": 799.56,
+      "zh": "Mr. Pan,",
+      "pinyin": "Mr. Pan,",
+      "ko": "판한 씨,",
+      "note": "회화: 상대방을 부를 때 씁니다."
+    },
+    {
+      "start": 799.56,
+      "end": 800.4,
+      "zh": "sorry to bother you.",
+      "pinyin": "sorry to bother you.",
+      "ko": "죄송해요, 방해해서.",
+      "note": "회화: 미안함을 표현할 때 씁니다."
+    },
+    {
+      "start": 801.36,
+      "end": 804.72,
+      "zh": "But if I didn't find the information and returned it to you, they would have been lost.",
+      "pinyin": "But if I didn't find the information and returned it to you, they would have been lost.",
+      "ko": "하지만 제가 정보를 찾아서 돌려드리지 않았으면 잃어버렸을 거예요.",
+      "note": "문법: 如果~的话 (만약 ~라면)"
+    },
+    {
+      "start": 806.04,
+      "end": 807.68,
+      "zh": "Can I borrow it?",
+      "pinyin": "Can I borrow it?",
+      "ko": "빌릴 수 있을까요?",
+      "note": "단어: 借(jiè, 빌리다)"
+    },
+    {
+      "start": 807.68,
+      "end": 809.04,
+      "zh": "I'll return it to you after I read it.",
+      "pinyin": "I'll return it to you after I read it.",
+      "ko": "읽고 나서 돌려드릴게요.",
+      "note": "문법: ~之后 (후에)"
+    },
+    {
+      "start": 810.88,
+      "end": 811.72,
+      "zh": "Give me your number.",
+      "pinyin": "Give me your number.",
+      "ko": "번호 좀 알려주세요.",
+      "note": "단어: 号码(hàomǎ, 번호)"
+    },
+    {
+      "start": 815.32,
+      "end": 815.96,
+      "zh": "Thanks.",
+      "pinyin": "Thanks.",
+      "ko": "감사합니다.",
+      "note": "회화: 고마움을 표현할 때 씁니다."
+    },
+    {
+      "start": 816.36,
+      "end": 817.04,
+      "zh": "Don't lose it.",
+      "pinyin": "Don't lose it.",
+      "ko": "잃어버리지 마세요.",
+      "note": "문법: 别 + 동사 (하지 마세요)"
+    },
+    {
+      "start": 817.16,
+      "end": 817.84,
+      "zh": "Sure.",
+      "pinyin": "Sure.",
+      "ko": "네.",
+      "note": "회화: 긍정의 대답입니다."
+    },
+    {
+      "start": 1029.44,
+      "end": 1030.56,
+      "zh": "能摘了吗？",
+      "pinyin": "Néng zhāi le ma?",
+      "ko": "벗어도 될까?",
+      "note": "단어: 摘(zhāi, 벗다/따다)\n문법: 能+동사+吗? (~할 수 있니?)"
+    },
+    {
+      "start": 1031.08,
+      "end": 1032.28,
+      "zh": "倒计时。",
+      "pinyin": "Dàojìshí.",
+      "ko": "카운트다운.",
+      "note": "단어: 倒计时(dàojìshí, 카운트다운)"
+    },
+    {
+      "start": 1032.6,
+      "end": 1033.48,
+      "zh": "带电吗？",
+      "pinyin": "Dài diàn ma?",
+      "ko": "전기가 통하니?",
+      "note": "단어: 带电(dài diàn, 전기가 흐르다/충전되다)"
+    },
+    {
+      "start": 1033.92,
+      "end": 1035.76,
+      "zh": "摘了吧，别戴了。",
+      "pinyin": "Zhāi le ba, bié dài le.",
+      "ko": "벗어, 더 이상 차지 마.",
+      "note": "문법: 别+동사 (하지 마라)\n회화: 别戴了 (이제 그만 차/써)"
+    },
+    {
+      "start": 1037.92,
+      "end": 1038.64,
+      "zh": "不行。",
+      "pinyin": "Bùxíng.",
+      "ko": "안 돼.",
+      "note": "단어: 不行(bùxíng, 안 돼/불가능해)"
+    },
+    {
+      "start": 1038.8,
+      "end": 1040.12,
+      "zh": "我们说好要同生共死的。",
+      "pinyin": "Wǒmen shuōhǎo yào tóngshēnggòngsǐ de.",
+      "ko": "우리 생사를 같이하기로 했잖아.",
+      "note": "단어: 同生共死(tóngshēnggòngsǐ, 생사를 같이하다)\n문법: 说好(shuōhǎo, ~하기로 약속하다)"
+    },
+    {
+      "start": 1040.44,
+      "end": 1041.08,
+      "zh": "行，那就这样。",
+      "pinyin": "Xíng, nà jiù zhèyàng.",
+      "ko": "알았어, 그럼 그렇게 해.",
+      "note": "회화: 那就这样 (그럼 그렇게 하자)"
+    },
+    {
+      "start": 1041.44,
+      "end": 1042.12,
+      "zh": "准备。",
+      "pinyin": "Zhǔnbèi.",
+      "ko": "준비.",
+      "note": "단어: 准备(zhǔnbèi, 준비하다)"
+    },
+    {
+      "start": 1042.52,
+      "end": 1043.2,
+      "zh": "好。",
+      "pinyin": "Hǎo.",
+      "ko": "좋아.",
+      "note": "회화: 好 (좋아/알겠어)"
+    },
+    {
+      "start": 1043.32,
+      "end": 1044.92,
+      "zh": "进去的时候小心点。",
+      "pinyin": "Jìnqù de shíhòu xiǎoxīn diǎn.",
+      "ko": "들어갈 때 조심해.",
+      "note": "문법: ~的时候 (~할 때)\n단어: 小心(xiǎoxīn, 조심하다)"
+    },
+    {
+      "start": 1045.56,
+      "end": 1046.32,
+      "zh": "放心吧。",
+      "pinyin": "Fàngxīn ba.",
+      "ko": "걱정 마.",
+      "note": "단어: 放心(fàngxīn, 안심하다)"
+    },
+    {
+      "start": 1046.84,
+      "end": 1048.08,
+      "zh": "当了这么多年警察，",
+      "pinyin": "Dāng le zhème duō nián jǐngchá,",
+      "ko": "경찰로 이렇게 오랫동안 일하면서,",
+      "note": "단어: 警察(jǐngchá, 경찰)\n문법: 这么多年 (이렇게 오랫동안)"
+    },
+    {
+      "start": 1048.08,
+      "end": 1049.88,
+      "zh": "我亲手抓过29个罪犯，",
+      "pinyin": "Wǒ qīnshǒu zhuā guò 29 gè zuìfàn,",
+      "ko": "내 손으로 범죄자 29명을 잡았고,",
+      "note": "단어: 亲手(qīnshǒu, 직접/내 손으로), 罪犯(zuìfàn, 범죄자)\n문법: ~过 (경험을 나타냄)"
+    },
+    {
+      "start": 1050.6,
+      "end": 1051.96,
+      "zh": "打倒过17个，",
+      "pinyin": "Dǎdǎo guò 17 gè,",
+      "ko": "17명을 때려눕혔고,",
+      "note": "단어: 打倒(dǎdǎo, 때려눕히다)"
+    },
+    {
+      "start": 1052.08,
+      "end": 1053.84,
+      "zh": "还开枪打死过16个。",
+      "pinyin": "Hái kāiqiāng dǎsǐ guò 16 gè.",
+      "ko": "총으로 16명을 쐈어.",
+      "note": "단어: 开枪(kāiqiāng, 총을 쏘다), 打死(dǎsǐ, 때려죽이다)"
+    },
+    {
+      "start": 1053.84,
+      "end": 1054.44,
+      "zh": "行了。",
+      "pinyin": "Xíng le.",
+      "ko": "됐어.",
+      "note": "회화: 行了 (그만해/됐어)"
+    },
+    {
+      "start": 1054.96,
+      "end": 1056.88,
+      "zh": "进游戏里别乱打人。",
+      "pinyin": "Jìn yóuxì lǐ bié luàn dǎ rén.",
+      "ko": "게임 들어가서 함부로 사람 때리지 마.",
+      "note": "단어: 乱(luàn, 함부로/어지럽게)\n문법: 别+동사 (하지 마라)"
+    },
+    {
+      "start": 1057.36,
+      "end": 1058.2,
+      "zh": "怎么会？",
+      "pinyin": "Zěnme huì?",
+      "ko": "그럴 리가?",
+      "note": "회화: 怎么会 (어떻게 그럴 수 있어?)"
+    },
+    {
+      "start": 1058.52,
+      "end": 1059.68,
+      "zh": "我连里面什么样都不知道。",
+      "pinyin": "Wǒ lián lǐmiàn shénme yàng dōu bù zhīdào.",
+      "ko": "안이 어떤지도 모르는데.",
+      "note": "문법: 连~都~ (~조차도 ~하다)"
+    },
+    {
+      "start": 1060.12,
+      "end": 1062.0,
+      "zh": "说不定我们都是火鸡，",
+      "pinyin": "Shuōbudìng wǒmen dōu shì huǒjī,",
+      "ko": "어쩌면 우린 다 칠면조일지도 몰라,",
+      "note": "단어: 说不定(shuōbudìng, 어쩌면/혹시), 火鸡(huǒjī, 칠면조)"
+    },
+    {
+      "start": 1062.0,
+      "end": 1064.8,
+      "zh": "只能互相啄食。",
+      "pinyin": "Zhǐ néng hùxiāng zhuóshí.",
+      "ko": "서로 쪼아 먹기만 할 뿐.",
+      "note": "단어: 互相(hùxiāng, 서로), 啄食(zhuóshí, 쪼아 먹다)"
+    },
+    {
+      "start": 1064.8,
+      "end": 1066.0,
+      "zh": "申玉菲说，",
+      "pinyin": "Shēn Yùfēi shuō,",
+      "ko": "선옥비가 말하길,",
+      "note": "단어: 申玉菲(인물 이름)"
+    },
+    {
+      "start": 1066.2,
+      "end": 1067.48,
+      "zh": "这是射手",
+      "pinyin": "Zhè shì shèshǒu",
+      "ko": "이건 사수",
+      "note": "단어: 射手(shèshǒu, 사수)"
+    },
+    {
+      "start": 1067.48,
+      "end": 1068.48,
+      "zh": "和农场主的世界。",
+      "pinyin": "hé nóngchǎngzhǔ de shìjiè.",
+      "ko": "와 농장주의 세계래.",
+      "note": "단어: 农场主(nóngchǎngzhǔ, 농장주)"
+    },
+    {
+      "start": 1069.28,
+      "end": 1070.44,
+      "zh": "走吧。",
+      "pinyin": "Zǒu ba.",
+      "ko": "가자.",
+      "note": "문법: ~吧 (제안/권유)"
+    },
+    {
+      "start": 1594.4,
+      "end": 1595.52,
+      "zh": "已经两天了。",
+      "pinyin": "yǐjīng liǎng tiān le.",
+      "ko": "벌써 이틀째야.",
+      "note": "단어: 已经(yǐjīng, 이미), 两天(liǎng tiān, 이틀)\n문법: ~了(상태 변화나 완료를 나타냄)"
+    },
+    {
+      "start": 1598.12,
+      "end": 1601.4,
+      "zh": "这两天，太阳一次都没升起来过。",
+      "pinyin": "zhè liǎng tiān, tàiyáng yīcì dōu méi shēng qǐlái guò.",
+      "ko": "이틀 동안, 태양이 한 번도 떠오르지 않았어.",
+      "note": "단어: 太阳(tàiyáng, 태양), 升(shēng, 떠오르다)\n문법: 一次都没~(한 번도 ~하지 않았다)"
+    },
+    {
+      "start": 1601.4,
+      "end": 1604.88,
+      "zh": "地平线上连一点晨曦都没有。",
+      "pinyin": "dìpíngxiàn shàng lián yīdiǎn chénxī dōu méiyǒu.",
+      "ko": "지평선 위로 새벽빛조차 전혀 없어.",
+      "note": "단어: 地平线(dìpíngxiàn, 지평선), 晨曦(chénxī, 새벽빛)\n문법: 连~都~(심지어 ~조차도 ~하다)"
+    },
+    {
+      "start": 1604.88,
+      "end": 1607.2,
+      "zh": "看来太阳再也不会升起来了。",
+      "pinyin": "kànlái tàiyáng zài yě bù huì shēng qǐlái le.",
+      "ko": "태양이 다시는 떠오르지 않을 것 같아.",
+      "note": "단어: 看来(kànlái, 보아하니), 再也(zài yě, 다시는)\n문법: 再也不会~(다시는 ~하지 않을 것이다)"
+    },
+    {
+      "start": 1608.88,
+      "end": 1610.48,
+      "zh": "我叫你别装神弄鬼。",
+      "pinyin": "wǒ jiào nǐ bié zhuāngshénnòngguǐ.",
+      "ko": "내가 신비한 척하지 말라고 했지.",
+      "note": "단어: 装神弄鬼(zhuāngshénnòngguǐ, 신비한 척하다/속이다)\n문법: 别 + 동사(하지 마라)"
+    },
+    {
+      "start": 1613.28,
+      "end": 1615.36,
+      "zh": "这是乱纪元！",
+      "pinyin": "zhè shì luàn jìyuán!",
+      "ko": "이건 난기원이야!",
+      "note": "단어: 乱(luàn, 어지럽다), 纪元(jìyuán, 기원)"
+    },
+    {
+      "start": 1618.2,
+      "end": 1619.6,
+      "zh": "那边太阳升起来了！",
+      "pinyin": "nàbiān tàiyáng shēng qǐlái le!",
+      "ko": "저쪽에 태양이 떠올랐어!",
+      "note": "단어: 那边(nàbiān, 저쪽)\n문법: ~起来(동작의 시작)"
+    },
+    {
+      "start": 1620.32,
+      "end": 1621.12,
+      "zh": "看！",
+      "pinyin": "kàn!",
+      "ko": "봐!",
+      "note": "회화: 짧게 상대방의 주의를 끌 때 사용"
+    },
+    {
+      "start": 1621.56,
+      "end": 1623.36,
+      "zh": "看起来跟正常的太阳一样！",
+      "pinyin": "kàn qǐlái gēn zhèngcháng de tàiyáng yīyàng!",
+      "ko": "정상적인 태양처럼 보여!",
+      "note": "문법: 跟 A 一样(A와 똑같다)"
+    },
+    {
+      "start": 1623.68,
+      "end": 1626.44,
+      "zh": "我警告你，别再装神弄鬼了。",
+      "pinyin": "wǒ jǐnggào nǐ, bié zài zhuāngshénnòngguǐ le.",
+      "ko": "경고하는데, 더 이상 신비한 척하지 마.",
+      "note": "단어: 警告(jǐnggào, 경고하다)\n문법: 别再~(다시는 ~하지 마라)"
+    },
+    {
+      "start": 1627.2,
+      "end": 1628.24,
+      "zh": "终于暖和了。",
+      "pinyin": "zhōngyú nuǎnhuo le.",
+      "ko": "드디어 따뜻해졌어.",
+      "note": "단어: 终于(zhōngyú, 드디어), 暖和(nuǎnhuo, 따뜻하다)"
+    },
+    {
+      "start": 1631.88,
+      "end": 1632.64,
+      "zh": "哎呀！",
+      "pinyin": "āiyā!",
+      "ko": "어머!",
+      "note": "회화: 놀라거나 당황했을 때 쓰는 감탄사"
+    },
+    {
+      "start": 1633.0,
+      "end": 1633.96,
+      "zh": "怎么办？",
+      "pinyin": "zěnme bàn?",
+      "ko": "어떡하지?",
+      "note": "문법: 怎么办(어떻게 하지?)"
+    },
+    {
+      "start": 1635.44,
+      "end": 1636.88,
+      "zh": "快找阴凉处！",
+      "pinyin": "kuài zhǎo yīnliáng chù!",
+      "ko": "빨리 그늘을 찾아!",
+      "note": "단어: 阴凉处(yīnliáng chù, 그늘진 곳)"
+    },
+    {
+      "start": 1637.08,
+      "end": 1637.88,
+      "zh": "怎么了？",
+      "pinyin": "zěnme le?",
+      "ko": "왜 그래?",
+      "note": "회화: 상대방에게 무슨 일인지 물을 때"
+    },
+    {
+      "start": 1638.08,
+      "end": 1639.2,
+      "zh": "快走，快走。",
+      "pinyin": "kuài zǒu, kuài zǒu.",
+      "ko": "빨리 가, 빨리 가.",
+      "note": "문법: 중첩(동작을 강조)"
+    },
+    {
+      "start": 1639.24,
+      "end": 1640.2,
+      "zh": "怎么了？",
+      "pinyin": "zěnme le?",
+      "ko": "왜 그래?",
+      "note": "회화: 상대방에게 무슨 일인지 물을 때"
+    },
+    {
+      "start": 1998.58,
+      "end": 2002.68,
+      "zh": "庄稼被毁了，城市重建，文明才刚开始，",
+      "pinyin": "zhuāngjia bèi huǐ le, chéngshì chóngjiàn, wénmíng cái gāng kāishǐ,",
+      "ko": "작물이 망가지고 도시가 재건되며 문명이 막 시작되는데,",
+      "note": "단어: 庄稼(zhuāngjia, 작물), 城市(chéngshì, 도시), 文明(wénmíng, 문명)\n문법: 被(bèi): ~에 의해 (피동 표현)\n회화: '被毁了'는 '망가졌다'는 뜻으로 일상에서 자주 써요."
+    },
+    {
+      "start": 2002.68,
+      "end": 2004.86,
+      "zh": "然后恒纪元结束，",
+      "pinyin": "ránhòu héng jìyuán jiéshù,",
+      "ko": "그러고 나서 항기원이 끝나고,",
+      "note": "단어: 然后(ránhòu, 그러고 나서), 结束(jiéshù, 끝나다)\n문법: 恒纪元: '안정된 시기'를 뜻하는 SF 고유 명사"
+    },
+    {
+      "start": 2004.86,
+      "end": 2007.7,
+      "zh": "极端的冷和热摧毁一切。",
+      "pinyin": "jíduān de lěng hé rè cuīhuǐ yīqiè.",
+      "ko": "극심한 추위와 더위가 모든 걸 파괴하지.",
+      "note": "단어: 极端(jíduān, 극단적), 摧毁(cuīhuǐ, 파괴하다), 一切(yīqiè, 모든 것)\n문법: A和B: A와 B"
+    },
+    {
+      "start": 2007.7,
+      "end": 2008.58,
+      "zh": "恭喜你。",
+      "pinyin": "gōngxǐ nǐ.",
+      "ko": "축하해.",
+      "note": "회화: 축하할 때 쓰는 가장 기본적이고 쉬운 표현이에요."
+    },
+    {
+      "start": 2008.58,
+      "end": 2010.5,
+      "zh": "这就是这个游戏的目标。",
+      "pinyin": "zhè jiù shì zhège yóuxì de mùbiāo.",
+      "ko": "이게 바로 이 게임의 목표야.",
+      "note": "문법: 就是(~바로): ~이다\n회화: '这就是~'는 '이것이 바로 ~이다'라는 강조 표현이에요."
+    },
+    {
+      "start": 2010.5,
+      "end": 2013.32,
+      "zh": "是要用我们的智慧和理性",
+      "pinyin": "shì yào yòng wǒmen de zhìhuì hé lǐxìng",
+      "ko": "우리 지혜와 이성을 사용해서",
+      "note": "단어: 智慧(zhìhuì, 지혜), 理性(lǐxìng, 이성)\n문법: 是要 ~: ~해야 한다"
+    },
+    {
+      "start": 2013.32,
+      "end": 2016.12,
+      "zh": "去解析所有的现象，",
+      "pinyin": "qù jiěxī suǒyǒu de xiànxiàng,",
+      "ko": "모든 현상을 분석하여",
+      "note": "단어: 解析(jiěxī, 분석하다), 现象(xiànxiàng, 현상)\n문법: 所有的: 모든~"
+    },
+    {
+      "start": 2016.12,
+      "end": 2018.16,
+      "zh": "直到我们能知道",
+      "pinyin": "zhídào wǒmen néng zhīdào",
+      "ko": "알아낼 수 있을 때까지",
+      "note": "문법: 直到~: ~할 때까지\n회화: 목표나 기한을 말할 때 자주 써요."
+    },
+    {
+      "start": 2018.16,
+      "end": 2020.92,
+      "zh": "太阳运动的规律。",
+      "pinyin": "tàiyáng yùndòng de guīlǜ.",
+      "ko": "태양 운동의 규칙을.",
+      "note": "단어: 运动(yùndòng, 운동), 规律(guīlǜ, 규칙)"
+    },
+    {
+      "start": 2020.92,
+      "end": 2023.28,
+      "zh": "文明的延续就靠它了。",
+      "pinyin": "wénmíng de yánxù jiù kào tā le.",
+      "ko": "문명의 지속은 여기에 달렸어.",
+      "note": "단어: 延续(yánxù, 지속되다), 靠(kào, 의지하다)\n문법: 就~了: 바로 ~이다 (강조)"
+    },
+    {
+      "start": 2023.28,
+      "end": 2025.28,
+      "zh": "基于我的观察，",
+      "pinyin": "jīyú wǒ de guānchá,",
+      "ko": "내 관찰에 따르면,",
+      "note": "단어: 基于(jīyú, ~에 기반하여), 观察(guānchá, 관찰)"
+    },
+    {
+      "start": 2025.28,
+      "end": 2027.84,
+      "zh": "太阳运动根本没有规律。",
+      "pinyin": "tàiyáng yùndòng gēnběn méiyǒu guīlǜ.",
+      "ko": "태양 운동에는 애초에 규칙이 없어.",
+      "note": "단어: 根本(gēnběn, 애초에, 근본적으로)\n문법: 根本没有: 애초에 없다, 전혀 없다"
+    },
+    {
+      "start": 2027.84,
+      "end": 2029.68,
+      "zh": "那是因为你不了解",
+      "pinyin": "nà shì yīnwèi nǐ bù liǎojiě",
+      "ko": "그건 네가 몰라서 그래,",
+      "note": "문법: 是因为 ~: ~이기 때문이다\n회화: 이유를 설명할 때 쓰는 필수 패턴이에요."
+    },
+    {
+      "start": 2029.68,
+      "end": 2031.18,
+      "zh": "世界的本质。",
+      "pinyin": "shìjiè de běnzhì.",
+      "ko": "세계의 본질을.",
+      "note": "단어: 本质(běnzhì, 본질)"
+    }
+  ]
+}

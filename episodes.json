@@ -8,6 +8,78 @@
       "duration": 2623,
       "notes": "data/ep01.json",
       "total_lines": 347
+    },
+    {
+      "ep": 2,
+      "video_id": "ts5KJafLj5w",
+      "title": "제2화: 뒤집힌 왕먀오의 물리학 상식",
+      "duration": 2653,
+      "notes": "data/ep02.json",
+      "total_lines": 212
+    },
+    {
+      "ep": 3,
+      "video_id": "GBslwuKKAO8",
+      "title": "제3화: 왕먀오 눈앞에 나타난 카운트다운",
+      "duration": 2586,
+      "notes": "data/ep03.json",
+      "total_lines": 215
+    },
+    {
+      "ep": 4,
+      "video_id": "lqdU-PKgJuU",
+      "title": "제4화: 선위페이에게 선전포고한 왕먀오",
+      "duration": 2853,
+      "notes": "data/ep04.json",
+      "total_lines": 137
+    },
+    {
+      "ep": 5,
+      "video_id": "PEei8CucYg4",
+      "title": "제5화: 우주의 깜빡임을 목격한 왕먀오",
+      "duration": 3086,
+      "notes": "data/ep05.json",
+      "total_lines": 212
+    },
+    {
+      "ep": 6,
+      "video_id": "jKYqshHs6GY",
+      "title": "제6화: 카운트다운 사진을 본 창웨이스",
+      "duration": 2567,
+      "notes": "data/ep06.json",
+      "total_lines": 197
+    },
+    {
+      "ep": 7,
+      "video_id": "aUkpOliFoOk",
+      "title": "제7화: 삼체 게임에 접속한 왕먀오",
+      "duration": 2589,
+      "notes": "data/ep07.json",
+      "total_lines": 165
+    },
+    {
+      "ep": 8,
+      "video_id": "oRNjDeLLHCI",
+      "title": "제8화: 난관에 부딪힌 과학자 보호 계획",
+      "duration": 2945,
+      "notes": "data/ep08.json",
+      "total_lines": 179
+    },
+    {
+      "ep": 9,
+      "video_id": "sl3OcifreYQ",
+      "title": "제9화: 후샤오시를 심문하는 창웨이스",
+      "duration": 2614,
+      "notes": "data/ep09.json",
+      "total_lines": 163
+    },
+    {
+      "ep": 10,
+      "video_id": "bcJccnlU3mM",
+      "title": "제10화: 하방지에서 바이무린을 만난 예원제",
+      "duration": 2773,
+      "notes": "data/ep10.json",
+      "total_lines": 251
     }
   ]
 }
