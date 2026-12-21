@@ -35,6 +35,26 @@ KO_TITLES = {
     8: "제8화: 난관에 부딪힌 과학자 보호 계획",
     9: "제9화: 후샤오시를 심문하는 창웨이스",
     10: "제10화: 하방지에서 바이무린을 만난 예원제",
+    11: "제11화: 고통스러운 과거를 회상하는 예원제",
+    12: "제12화: 왕먀오에게 이중 껍질 모델을 소개한 묵자",
+    13: "제13화: 홍안 기지의 과거를 떠올리는 예원제",
+    14: "제14화: 레이즈청에게 다시 기용된 예원제",
+    15: "제15화: 삼체 세계의 기본 구조를 밝힌 왕먀오",
+    16: "제16화: 게임 속 삼연일 기적을 목격한 왕먀오",
+    17: "제17화: 폐쇄된 홍안 기지를 찾은 예원제와 왕먀오",
+    18: "제18화: 홍안 기지의 진짜 목적을 알게 된 예원제",
+    19: "제19화: 에반스와 맞선 예원제",
+    20: "제20화: 삼체 게임에 들어간 왕먀오와 웨이청의 연구",
+    21: "제21화: 삼체 게임 오프라인 모임에 참석한 왕먀오",
+    22: "제22화: 삼체 게임을 강제 중단시킨 창웨이스",
+    23: "제23화: ETO 내 강림파를 숙청하는 예원제",
+    24: "제24화: 태양을 증폭기로 신호를 보낸 예원제",
+    25: "제25화: 체포되어 법정에 선 예원제",
+    26: "제26화: 레이즈청 살해를 자백한 예원제",
+    27: "제27화: 조직 설립 과정을 털어놓은 예원제",
+    28: "제28화: 양둥의 자살 이유를 밝힌 예원제",
+    29: "제29화: 심판의 날 해체를 목격한 왕먀오",
+    30: "제30화: 홍안 기지로 돌아온 예원제",
 }
 
 TSC3_GUIDE = """Target learner: Korean beginner aiming for TSC Level 3 (roughly HSK 2–3).
@@ -149,10 +169,17 @@ def download_audio(vid, out_path):
         return
     url = f"https://youtu.be/{vid}"
     template = os.path.splitext(out_path)[0] + ".%(ext)s"
-    cmd = ["yt-dlp", "-q", "--no-warnings", "-f", "ba[ext=m4a][abr<=96]/ba[ext=m4a]/ba", "-o", template, url]
-    res = subprocess.run(cmd, capture_output=True, text=True)
-    if res.returncode != 0:
-        raise RuntimeError(f"yt-dlp failed for {vid}: {res.stderr[:300]}")
+    last_err = ""
+    for fmt in ["139", "ba[ext=m4a][abr<=96]/ba[ext=m4a]/ba", "139-drc", "249"]:
+        cmd = ["yt-dlp", "-q", "--no-warnings", "-f", fmt, "-o", template, url]
+        res = subprocess.run(cmd, capture_output=True, text=True)
+        if res.returncode == 0 and os.path.exists(out_path) and os.path.getsize(out_path) > 500000:
+            return
+        last_err = res.stderr[:300]
+        # Clean partial file if any
+        if os.path.exists(out_path) and os.path.getsize(out_path) < 500000:
+            os.remove(out_path)
+    raise RuntimeError(f"yt-dlp failed for {vid}: {last_err}")
 
 
 def merge_and_dedup(all_items):
@@ -310,6 +337,24 @@ Rules:
                         "ko": str(it.get("ko", "")).strip(),
                         "note": str(it.get("note", "")).strip(),
                     })
+                if len(items) == 0:
+                    # Retry once on empty output
+                    raw_items, used_model = call_gemini(parts, api_key, max_output_tokens=32768)
+                    for it in raw_items:
+                        if not isinstance(it, dict) or not it.get("zh"):
+                            continue
+                        s = float(it.get("start", start_t))
+                        e = float(it.get("end", s + 2.0))
+                        if e <= s:
+                            e = s + 1.5
+                        items.append({
+                            "start": round(s, 2),
+                            "end": round(e, 2),
+                            "zh": str(it.get("zh", "")).strip(),
+                            "pinyin": str(it.get("pinyin", "")).strip(),
+                            "ko": str(it.get("ko", "")).strip(),
+                            "note": str(it.get("note", "")).strip(),
+                        })
                 with open(cfile, "w", encoding="utf-8") as f:
                     json.dump(items, f, ensure_ascii=False, indent=2)
                 print(f"  [EP{ep_num:02d} chunk {i+1}/{num_chunks}] {fmt_mmss(start_t)}-{fmt_mmss(end_t)} -> {len(items)} lines ({used_model})", flush=True)
@@ -333,12 +378,18 @@ Rules:
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump({"meta": meta, "items": merged}, f, ensure_ascii=False, indent=2)
     print(f"[EP{ep_num:02d}] Saved {len(merged)} lines -> data/ep{ep_num:02d}.json", flush=True)
+    # Remove local audio file after successful save to keep OneDrive clean
+    if os.path.exists(audio_path) and len(merged) >= 80:
+        try:
+            os.remove(audio_path)
+        except Exception:
+            pass
     return meta
 
 
 def write_episodes_manifest(playlist_entries):
     manifest = []
-    for i in range(1, 11):
+    for i in range(1, len(playlist_entries) + 1):
         p = os.path.join(DATA_DIR, f"ep{i:02d}.json")
         if os.path.exists(p):
             with open(p, encoding="utf-8") as f:
@@ -367,7 +418,7 @@ def main():
     os.makedirs(BATCH_DIR, exist_ok=True)
 
     with open(PLAYLIST_PATH, encoding="utf-8") as f:
-        playlist_entries = json.load(f)[:10]
+        playlist_entries = json.load(f)[:30]
 
     args = sys.argv[1:]
     if "upgrade-ep1" in args:

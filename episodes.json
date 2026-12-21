@@ -80,6 +80,78 @@
       "duration": 2773,
       "notes": "data/ep10.json",
       "total_lines": 251
+    },
+    {
+      "ep": 11,
+      "video_id": "W1lzlyE9TMQ",
+      "title": "제11화: 고통스러운 과거를 회상하는 예원제",
+      "duration": 2056,
+      "notes": "data/ep11.json",
+      "total_lines": 146
+    },
+    {
+      "ep": 13,
+      "video_id": "ZJeT5x4r_ew",
+      "title": "제13화: 홍안 기지의 과거를 떠올리는 예원제",
+      "duration": 2719,
+      "notes": "data/ep13.json",
+      "total_lines": 155
+    },
+    {
+      "ep": 14,
+      "video_id": "NwSlzTHX-mc",
+      "title": "제14화: 레이즈청에게 다시 기용된 예원제",
+      "duration": 2761,
+      "notes": "data/ep14.json",
+      "total_lines": 298
+    },
+    {
+      "ep": 15,
+      "video_id": "p0wCX9nwGag",
+      "title": "제15화: 삼체 세계의 기본 구조를 밝힌 왕먀오",
+      "duration": 2785,
+      "notes": "data/ep15.json",
+      "total_lines": 103
+    },
+    {
+      "ep": 16,
+      "video_id": "QjrVgTP77PM",
+      "title": "제16화: 게임 속 삼연일 기적을 목격한 왕먀오",
+      "duration": 2815,
+      "notes": "data/ep16.json",
+      "total_lines": 253
+    },
+    {
+      "ep": 17,
+      "video_id": "eaIEZwTTr4Q",
+      "title": "제17화: 폐쇄된 홍안 기지를 찾은 예원제와 왕먀오",
+      "duration": 2761,
+      "notes": "data/ep17.json",
+      "total_lines": 226
+    },
+    {
+      "ep": 18,
+      "video_id": "tHSsOwJ5aCw",
+      "title": "제18화: 홍안 기지의 진짜 목적을 알게 된 예원제",
+      "duration": 2660,
+      "notes": "data/ep18.json",
+      "total_lines": 330
+    },
+    {
+      "ep": 19,
+      "video_id": "oBuee6pbPTw",
+      "title": "제19화: 에반스와 맞선 예원제",
+      "duration": 2948,
+      "notes": "data/ep19.json",
+      "total_lines": 259
+    },
+    {
+      "ep": 20,
+      "video_id": "nG-qJ50pjfU",
+      "title": "제20화: 삼체 게임에 들어간 왕먀오와 웨이청의 연구",
+      "duration": 2889,
+      "notes": "data/ep20.json",
+      "total_lines": 151
     }
   ]
 }
