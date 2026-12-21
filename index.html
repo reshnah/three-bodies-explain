@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f1115" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>삼체(三体) 중국어 해설 플레이어</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --surface: #171a21;
+      --surface-2: #1f242e;
+      --surface-active: #1c2838;
+      --border: #2a303c;
+      --border-active: #4f9cff;
+      --text: #f3f5f8;
+      --text-muted: #9aa4b2;
+      --pinyin: #7ec8ff;
+      --ko: #e2e8f0;
+      --note-bg: rgba(251, 191, 36, 0.08);
+      --note-border: rgba(251, 191, 36, 0.35);
+      --note-text: #fde68a;
+      --accent: #4f9cff;
+      --accent-2: #22c55e;
+      --star: #facc15;
+      --radius: 14px;
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "PingFang SC", "Microsoft YaHei", sans-serif;
+      height: 100%;
+    }
+
+    /* Sticky Top Section: Video + Controls */
+    .top-dock {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 17, 21, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .video-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      background: #000;
+      aspect-ratio: 16 / 9;
+      max-height: 36vh;
+    }
+
+    .video-wrap iframe,
+    .video-wrap #player {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .controls-bar {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 8px 10px 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .transport-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 9px 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      transition: background 0.15s, border-color 0.15s, transform 0.08s;
+      user-select: none;
+      white-space: nowrap;
+    }
+
+    .btn:active { transform: scale(0.95); }
+    .btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #08111f;
+      min-width: 58px;
+    }
+    .btn.toggled {
+      background: rgba(79, 156, 255, 0.2);
+      border-color: var(--accent);
+      color: #93c5fd;
+    }
+    .btn.loop-on {
+      background: rgba(34, 197, 94, 0.18);
+      border-color: var(--accent-2);
+      color: #86efac;
+    }
+    .btn.sm {
+      padding: 5px 9px;
+      font-size: 0.78rem;
+      border-radius: 999px;
+    }
+
+    .transport-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex: 1;
+      justify-content: center;
+    }
+
+    .time-badge {
+      font-variant-numeric: tabular-nums;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      padding: 0 4px;
+      min-width: 44px;
+      text-align: center;
+    }
+
+    .chip-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      scrollbar-width: none;
+    }
+    .chip-row::-webkit-scrollbar { display: none; }
+
+    .speed-select {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      outline: none;
+    }
+
+    /* Active Subtitle Banner (visible right below controls for glanceable reading) */
+    .search-row {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 10px 12px 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .search-input {
+      flex: 1;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      padding: 8px 12px;
+      font-size: 0.88rem;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--accent); }
+    .meta-count {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    /* Main Notes List */
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 8px 12px calc(100px + var(--safe-bottom));
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid transparent;
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      cursor: pointer;
+      transition: background 0.18s, border-color 0.18s, box-shadow 0.18s;
+      scroll-margin-top: calc(36vh + 108px);
+    }
+
+    .card.active {
+      background: var(--surface-active);
+      border-color: rgba(79, 156, 255, 0.55);
+      border-left-color: var(--accent);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+      gap: 8px;
+    }
+
+    .ts {
+      font-variant-numeric: tabular-nums;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: var(--surface-2);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+    .card.active .ts {
+      color: #93c5fd;
+      background: rgba(79, 156, 255, 0.18);
+    }
+
+    .card-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .icon-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1rem;
+      padding: 2px 6px;
+      cursor: pointer;
+      border-radius: 6px;
+    }
+    .icon-btn.starred { color: var(--star); }
+
+    .zh {
+      font-size: 1.18rem;
+      line-height: 1.5;
+      font-weight: 600;
+      color: var(--text);
+      letter-spacing: 0.02em;
+      word-break: break-word;
+    }
+
+    .pinyin {
+      margin-top: 4px;
+      font-size: 0.9rem;
+      line-height: 1.4;
+      color: var(--pinyin);
+    }
+
+    .ko {
+      margin-top: 6px;
+      font-size: 0.95rem;
+      line-height: 1.45;
+      color: var(--ko);
+      transition: filter 0.18s;
+    }
+
+    body.blur-ko .card:not(.revealed) .ko {
+      filter: blur(6px);
+      user-select: none;
+    }
+
+    .note {
+      margin-top: 8px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: var(--note-bg);
+      border: 1px solid var(--note-border);
+      color: var(--note-text);
+      font-size: 0.85rem;
+      line-height: 1.5;
+      white-space: pre-wrap;
+    }
+
+    .note:empty { display: none; }
+
+    body.hide-pinyin .pinyin { display: none; }
+    body.hide-ko .ko { display: none; }
+    body.hide-note .note { display: none; }
+
+    .status-banner {
+      text-align: center;
+      padding: 36px 20px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .notice {
+      background: rgba(79, 156, 255, 0.1);
+      border: 1px solid rgba(79, 156, 255, 0.3);
+      color: #bfdbfe;
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.8rem;
+      margin-bottom: 6px;
+    }
+
+    @media (min-width: 900px) {
+      .video-wrap { max-height: 46vh; }
+      .card { scroll-margin-top: calc(46vh + 112px); }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-dock">
+    <div class="video-wrap">
+      <div id="player"></div>
+    </div>
+
+    <div class="controls-bar">
+      <div class="transport-row">
+        <span class="time-badge" id="currentTime">00:00</span>
+        <div class="transport-group">
+          <button class="btn" id="prevBtn" title="이전 대사">⏮</button>
+          <button class="btn" id="back3Btn" title="3초 뒤로">-3s</button>
+          <button class="btn primary" id="playPauseBtn" title="재생/일시정지">▶</button>
+          <button class="btn" id="replayBtn" title="현재 문장 처음부터">↻</button>
+          <button class="btn" id="loopBtn" title="현재 문장 반복">🔁</button>
+          <button class="btn" id="nextBtn" title="다음 대사">⏭</button>
+        </div>
+      </div>
+
+      <div class="chip-row">
+        <select id="speedSelect" class="speed-select" title="재생 속도">
+          <option value="0.7">0.7x</option>
+          <option value="0.8">0.8x</option>
+          <option value="0.9">0.9x</option>
+          <option value="1" selected>1.0x</option>
+          <option value="1.15">1.15x</option>
+          <option value="1.25">1.25x</option>
+          <option value="1.5">1.5x</option>
+        </select>
+        <button class="btn sm toggled" id="togglePinyin">병음</button>
+        <button class="btn sm toggled" id="toggleKo">한국어</button>
+        <button class="btn sm toggled" id="toggleNote">해설</button>
+        <button class="btn sm" id="toggleBlur">번역 가림</button>
+        <button class="btn sm toggled" id="toggleAutoScroll">자동 스크롤</button>
+        <button class="btn sm" id="toggleBookmarkedOnly">⭐ 북마크</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="search-row">
+    <input type="search" id="searchInput" class="search-input" placeholder="중국어 / 병음 / 한국어 / 해설 검색..." />
+    <span class="meta-count" id="metaCount">로딩 중...</span>
+  </div>
+
+  <main id="notesList">
+    <div class="status-banner" id="loadingBanner">해설 데이터를 불러오는 중입니다...</div>
+  </main>
+
+  <script>
+    const DEFAULT_VIDEO_ID = 'CzHJK4Qsrow';
+    const params = new URLSearchParams(location.search);
+    const NOTES_URL = params.get('notes') || 'notes.json';
+    let videoId = params.get('v') || DEFAULT_VIDEO_ID;
+
+    let notes = [];
+    let filteredIndices = [];
+    let activeIdx = -1;
+    let loopLine = false;
+    let autoScroll = true;
+    let bookmarkedOnly = false;
+    let player = null;
+    let playerReady = false;
+    let syncTimer = null;
+    let lastScrolledIdx = -1;
+
+    const STORAGE_KEY_BOOKMARKS = `tb_bookmarks_${NOTES_URL}`;
+    const STORAGE_KEY_LAST_TIME = `tb_last_time_${NOTES_URL}`;
+    let bookmarks = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY_BOOKMARKS) || '[]'));
+
+    const el = (id) => document.getElementById(id);
+
+    function fmtTime(sec) {
+      sec = Math.max(0, Math.floor(sec || 0));
+      const h = Math.floor(sec / 3600);
+      const m = Math.floor((sec % 3600) / 60);
+      const s = sec % 60;
+      const pad = (n) => String(n).padStart(2, '0');
+      return h > 0 ? `${h}:${pad(m)}:${pad(s)}` : `${pad(m)}:${pad(s)}`;
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    async function loadNotes() {
+      try {
+        const res = await fetch(NOTES_URL, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        if (Array.isArray(data)) {
+          notes = data;
+        } else if (data && Array.isArray(data.items)) {
+          notes = data.items;
+          if (data.meta && data.meta.video_id) videoId = data.meta.video_id;
+          if (data.meta && data.meta.title) document.title = data.meta.title;
+        } else {
+          throw new Error('지원하지 않는 notes.json 형식입니다.');
+        }
+        renderList();
+      } catch (err) {
+        el('notesList').innerHTML = `<div class="status-banner">
+          해설 파일(<code>${escapeHtml(NOTES_URL)}</code>)을 불러오지 못했습니다.<br/>
+          ${escapeHtml(err.message)}<br/><br/>
+          로컬 파일(<code>file://</code>)이 아닌 HTTP 서버(예: <code>python -m http.server 8000</code>)로 열어주세요.
+        </div>`;
+        el('metaCount').textContent = '오류';
+      }
+    }
+
+    function getFilteredIndices() {
+      const q = el('searchInput').value.trim().toLowerCase();
+      const res = [];
+      for (let i = 0; i < notes.length; i++) {
+        if (bookmarkedOnly && !bookmarks.has(i)) continue;
+        if (q) {
+          const item = notes[i];
+          const hay = `${item.zh || ''} ${item.pinyin || ''} ${item.ko || ''} ${item.note || ''}`.toLowerCase();
+          if (!hay.includes(q)) continue;
+        }
+        res.push(i);
+      }
+      return res;
+    }
+
+    function renderList() {
+      const list = el('notesList');
+      filteredIndices = getFilteredIndices();
+      el('metaCount').textContent = `${filteredIndices.length} / ${notes.length}`;
+
+      if (!filteredIndices.length) {
+        list.innerHTML = `<div class="status-banner">표시할 대사가 없습니다.</div>`;
+        return;
+      }
+
+      const noticeHtml = location.protocol === 'file:'
+        ? `<div class="notice">⚠️ 현재 <code>file://</code>로 열려 있어 유튜브 임베드나 동기화가 제한될 수 있습니다. <code>http://</code> 주소로 접속해 주세요.</div>`
+        : '';
+
+      const cardsHtml = filteredIndices.map((i) => {
+        const item = notes[i];
+        const isStarred = bookmarks.has(i);
+        const isActive = i === activeIdx;
+        return `<article class="card ${isActive ? 'active' : ''}" data-idx="${i}" id="card-${i}">
+          <div class="card-header">
+            <span class="ts">${fmtTime(item.start)}</span>
+            <div class="card-actions">
+              <button class="icon-btn ${isStarred ? 'starred' : ''}" data-action="star" data-idx="${i}" title="북마크">
+                ${isStarred ? '★' : '☆'}
+              </button>
+            </div>
+          </div>
+          <div class="zh">${escapeHtml(item.zh)}</div>
+          <div class="pinyin">${escapeHtml(item.pinyin)}</div>
+          <div class="ko">${escapeHtml(item.ko)}</div>
+          <div class="note">${escapeHtml(item.note || '')}</div>
+        </article>`;
+      }).join('');
+
+      list.innerHTML = noticeHtml + cardsHtml;
+    }
+
+    el('notesList').addEventListener('click', (e) => {
+      const starBtn = e.target.closest('[data-action="star"]');
+      if (starBtn) {
+        e.stopPropagation();
+        const idx = Number(starBtn.dataset.idx);
+        if (bookmarks.has(idx)) {
+          bookmarks.delete(idx);
+          starBtn.classList.remove('starred');
+          starBtn.textContent = '☆';
+        } else {
+          bookmarks.add(idx);
+          starBtn.classList.add('starred');
+          starBtn.textContent = '★';
+        }
+        localStorage.setItem(STORAGE_KEY_BOOKMARKS, JSON.stringify([...bookmarks]));
+        if (bookmarkedOnly) renderList();
+        return;
+      }
+
+      const card = e.target.closest('.card');
+      if (!card) return;
+      const idx = Number(card.dataset.idx);
+      const clickedKo = e.target.closest('.ko');
+      if (clickedKo && document.body.classList.contains('blur-ko')) {
+        card.classList.toggle('revealed');
+        return;
+      }
+      seekToIndex(idx, true);
+    });
+
+    function seekToIndex(idx, play = true) {
+      if (idx < 0 || idx >= notes.length) return;
+      const item = notes[idx];
+      setActiveCard(idx, true);
+      if (playerReady && player) {
+        player.seekTo(Math.max(0, Number(item.start)), true);
+        if (play) player.playVideo();
+      }
+    }
+
+    function setActiveCard(idx, forceScroll = false) {
+      if (activeIdx === idx && !forceScroll) return;
+      const prev = activeIdx >= 0 ? el(`card-${activeIdx}`) : null;
+      if (prev) prev.classList.remove('active');
+      activeIdx = idx;
+      const curr = idx >= 0 ? el(`card-${idx}`) : null;
+      if (curr) {
+        curr.classList.add('active');
+        if (autoScroll && (forceScroll || lastScrolledIdx !== idx)) {
+          curr.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          lastScrolledIdx = idx;
+        }
+      }
+    }
+
+    function findNoteIndexByTime(t) {
+      if (!notes.length) return -1;
+      let lo = 0, hi = notes.length - 1, ans = -1;
+      while (lo <= hi) {
+        const mid = (lo + hi) >> 1;
+        if (notes[mid].start <= t + 0.15) {
+          ans = mid;
+          lo = mid + 1;
+        } else {
+          hi = mid - 1;
+        }
+      }
+      if (ans >= 0 && t > notes[ans].end + 6.0) return -1;
+      return ans;
+    }
+
+    function tick() {
+      if (!playerReady || !player || typeof player.getCurrentTime !== 'function') return;
+      const t = player.getCurrentTime() || 0;
+      el('currentTime').textContent = fmtTime(t);
+
+      // Save playback progress periodically
+      if (Math.floor(t) % 5 === 0 && t > 2) {
+        localStorage.setItem(STORAGE_KEY_LAST_TIME, String(Math.floor(t)));
+      }
+
+      if (loopLine && activeIdx >= 0 && notes[activeIdx]) {
+        const cur = notes[activeIdx];
+        if (t >= cur.end + 0.05) {
+          player.seekTo(Math.max(0, cur.start), true);
+          return;
+        }
+      }
+
+      const idx = findNoteIndexByTime(t);
+      if (idx !== -1 && idx !== activeIdx) {
+        setActiveCard(idx, false);
+      }
+    }
+
+    // YouTube IFrame API
+    window.onYouTubeIframeAPIReady = function () {
+      const savedTime = Number(localStorage.getItem(STORAGE_KEY_LAST_TIME) || 0);
+      player = new YT.Player('player', {
+        videoId,
+        playerVars: {
+          playsinline: 1,
+          rel: 0,
+          modestbranding: 1,
+          controls: 1,
+          cc_load_policy: 0,
+          start: savedTime > 5 ? savedTime : 0,
+        },
+        events: {
+          onReady: () => {
+            playerReady = true;
+            if (!syncTimer) syncTimer = setInterval(tick, 180);
+          },
+          onStateChange: (e) => {
+            const btn = el('playPauseBtn');
+            if (e.data === YT.PlayerState.PLAYING) {
+              btn.textContent = '⏸';
+            } else {
+              btn.textContent = '▶';
+            }
+          },
+        },
+      });
+    };
+
+    // Controls
+    el('playPauseBtn').addEventListener('click', () => {
+      if (!playerReady) return;
+      const state = player.getPlayerState();
+      if (state === YT.PlayerState.PLAYING) player.pauseVideo();
+      else player.playVideo();
+    });
+
+    el('back3Btn').addEventListener('click', () => {
+      if (!playerReady) return;
+      player.seekTo(Math.max(0, (player.getCurrentTime() || 0) - 3), true);
+    });
+
+    el('replayBtn').addEventListener('click', () => {
+      if (!playerReady) return;
+      if (activeIdx >= 0 && notes[activeIdx]) {
+        player.seekTo(Math.max(0, notes[activeIdx].start), true);
+        player.playVideo();
+      } else {
+        player.seekTo(Math.max(0, (player.getCurrentTime() || 0) - 5), true);
+      }
+    });
+
+    el('loopBtn').addEventListener('click', (e) => {
+      loopLine = !loopLine;
+      e.currentTarget.classList.toggle('loop-on', loopLine);
+    });
+
+    el('prevBtn').addEventListener('click', () => {
+      const target = activeIdx > 0 ? activeIdx - 1 : 0;
+      seekToIndex(target, true);
+    });
+
+    el('nextBtn').addEventListener('click', () => {
+      const target = activeIdx >= 0 ? Math.min(notes.length - 1, activeIdx + 1) : 0;
+      seekToIndex(target, true);
+    });
+
+    el('speedSelect').addEventListener('change', (e) => {
+      if (playerReady && player.setPlaybackRate) {
+        player.setPlaybackRate(Number(e.target.value));
+      }
+    });
+
+    function bindToggle(btnId, className) {
+      el(btnId).addEventListener('click', (e) => {
+        const off = document.body.classList.toggle(className);
+        e.currentTarget.classList.toggle('toggled', !off);
+      });
+    }
+    bindToggle('togglePinyin', 'hide-pinyin');
+    bindToggle('toggleKo', 'hide-ko');
+    bindToggle('toggleNote', 'hide-note');
+
+    el('toggleBlur').addEventListener('click', (e) => {
+      const on = document.body.classList.toggle('blur-ko');
+      e.currentTarget.classList.toggle('toggled', on);
+      if (!on) {
+        document.querySelectorAll('.card.revealed').forEach((c) => c.classList.remove('revealed'));
+      }
+    });
+
+    el('toggleAutoScroll').addEventListener('click', (e) => {
+      autoScroll = !autoScroll;
+      e.currentTarget.classList.toggle('toggled', autoScroll);
+    });
+
+    el('toggleBookmarkedOnly').addEventListener('click', (e) => {
+      bookmarkedOnly = !bookmarkedOnly;
+      e.currentTarget.classList.toggle('toggled', bookmarkedOnly);
+      renderList();
+    });
+
+    el('searchInput').addEventListener('input', () => renderList());
+
+    // Keyboard shortcuts for desktop convenience
+    window.addEventListener('keydown', (e) => {
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+      if (e.code === 'Space') { e.preventDefault(); el('playPauseBtn').click(); }
+      else if (e.code === 'ArrowLeft') { e.preventDefault(); el('back3Btn').click(); }
+      else if (e.code === 'ArrowUp') { e.preventDefault(); el('prevBtn').click(); }
+      else if (e.code === 'ArrowDown') { e.preventDefault(); el('nextBtn').click(); }
+      else if (e.key === 'r' || e.key === 'R') { el('replayBtn').click(); }
+      else if (e.key === 'l' || e.key === 'L') { el('loopBtn').click(); }
+    });
+
+    // Boot
+    loadNotes();
+    const tag = document.createElement('script');
+    tag.src = 'https://www.youtube.com/iframe_api';
+    document.head.appendChild(tag);
+  </script>
+</body>
+</html>

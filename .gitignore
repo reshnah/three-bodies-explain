@@ -1,0 +1,12 @@
+# Audio / raw intermediate files
+*.m4a
+*.mp3
+*.webm
+*.srt
+gemini_file.json
+raw_zh.json
+raw_zh.xml
+raw_zh_json3.json
+batches/
+__pycache__/
+*.pyc
