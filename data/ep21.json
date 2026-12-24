@@ -62,7 +62,7 @@
       "start": 146.12,
       "end": 148.92,
       "zh": "你不会不知道我们都是科学边界的成员吧？",
-      "pinyin": "Nǐ bù huì bù zhīdào wǒmen dōu shì Kēxué Biānjiè de chéngyuán ba?",
+      "pinyin": "Nǐ bú huì bù zhīdào wǒmen dōu shì Kēxué Biānjiè de chéngyuán ba?",
       "ko": "우리 둘 다 '과학 경계' 멤버인 거 모르는 건 아니지?",
       "note": "단어: 成员(chéngyuán, 구성원/멤버)\n문법: ~吧(ba, ~지?/~이지?): 상대방에게 확인을 구할 때 사용"
     },
@@ -70,7 +70,7 @@
       "start": 149.72,
       "end": 151.16,
       "zh": "你不会连这个都没查到吧？",
-      "pinyin": "Nǐ bù huì lián zhège dōu méi chádào ba?",
+      "pinyin": "Nǐ bú huì lián zhège dōu méi chádào ba?",
       "ko": "설마 이것조차 알아내지 못한 건 아니지?",
       "note": "단어: 查到(chádào, 알아내다/조사해내다)\n문법: 连~都~(lián~dōu~, ~조차도 ~하다): 강조할 때 쓰는 패턴"
     },
@@ -150,7 +150,7 @@
       "start": 185.6,
       "end": 188.48,
       "zh": "你是申玉菲死前见的最后一个人。",
-      "pinyin": "Nǐ shì Shēn Yùfēi sǐ qián jiàn de zuìhòu yī gè rén.",
+      "pinyin": "Nǐ shì Shēn Yùfēi sǐ qián jiàn de zuìhòu yí gè rén.",
       "ko": "너는 선위페이가 죽기 전에 만난 마지막 사람이야.",
       "note": "단어: 死前(sǐ qián, 죽기 전), 最后(zuìhòu, 마지막)\n문법: ~的(de, 관형어 연결)"
     },
@@ -350,7 +350,7 @@
       "start": 1003.16,
       "end": 1005.0,
       "zh": "我有一个问题，我想大家也想知道答案。",
-      "pinyin": "wǒ yǒu yīgè wèntí, wǒ xiǎng dàjiā yě xiǎng zhīdào dá'àn.",
+      "pinyin": "wǒ yǒu yígè wèntí, wǒ xiǎng dàjiā yě xiǎng zhīdào dá'àn.",
       "ko": "질문이 하나 있는데, 다들 답을 알고 싶어 하실 것 같습니다.",
       "note": "단어: 问题(wèntí, 문제/질문), 答案(dá'àn, 답)\n회화: '我有一个问题'는 질문하기 전 정중한 시작 멘트입니다."
     },
@@ -430,7 +430,7 @@
       "start": 1060.88,
       "end": 1064.8,
       "zh": "在每一个文明中，三体人的外形都不相同。",
-      "pinyin": "zài měi yīgè wénmíng zhōng, sāntǐ rén de wàixíng dōu bù xiāngtóng.",
+      "pinyin": "zài měi yígè wénmíng zhōng, sāntǐ rén de wàixíng dōu bù xiāngtóng.",
       "ko": "모든 문명 속에서 삼체인의 외형은 모두 다릅니다.",
       "note": "단어: 文明(wénmíng, 문명), 外形(wàixíng, 외형), 相同(xiāngtóng, 같다)\n문법: 不相同(같지 않다/다르다)"
     },
@@ -486,7 +486,7 @@
       "start": 1091.96,
       "end": 1094.88,
       "zh": "以此来躲过不适合生存的恶劣气候。",
-      "pinyin": "yǐ cǐ lái duǒguò bù shìhé shēngcún de èliè qìhòu.",
+      "pinyin": "yǐ cǐ lái duǒguò bú shìhé shēngcún de èliè qìhòu.",
       "ko": "이로써 생존에 부적합한 악천후를 피합니다.",
       "note": "단어: 躲过(duǒguò, 피하다), 生存(shēngcún, 생존), 恶劣(èliè, 악랄하다/나쁘다)\n문법: 以此(이로써)"
     },
@@ -518,7 +518,7 @@
       "start": 1108.08,
       "end": 1111.36,
       "zh": "我用公司上百名员工做过一个简单的测试，",
-      "pinyin": "wǒ yòng gōngsī shàng bǎi míng yuángōng zuòguò yīgè jiǎndān de cèshì,",
+      "pinyin": "wǒ yòng gōngsī shàng bǎi míng yuángōng zuòguò yígè jiǎndān de cèshì,",
       "ko": "저는 회사 직원 수백 명을 대상으로 간단한 테스트를 해봤는데,",
       "note": "단어: 员工(yuángōng, 직원), 测试(cèshì, 테스트)\n문법: ~过(경험을 나타냄)"
     },
@@ -542,7 +542,7 @@
       "start": 1121.24,
       "end": 1123.88,
       "zh": "也可能比一个人的手工计算都慢。",
-      "pinyin": "yě kěnéng bǐ yīgè rén de shǒugōng jìsuàn dōu màn.",
+      "pinyin": "yě kěnéng bǐ yígè rén de shǒugōng jìsuàn dōu màn.",
       "ko": "한 사람의 수동 계산보다도 느릴 수 있습니다.",
       "note": "단어: 手工(shǒugōng, 수동/수작업), 慢(màn, 느리다)\n문법: A比B + 형용사 (A가 B보다 ~하다)"
     },
@@ -550,7 +550,7 @@
       "start": 1125.32,
       "end": 1126.8,
       "zh": "不错。",
-      "pinyin": "bùcuò.",
+      "pinyin": "búcuò.",
       "ko": "좋습니다.",
       "note": "회화: 상대방의 의견이 괜찮을 때 쓰는 표현입니다."
     },
@@ -566,9 +566,9 @@
       "start": 1132.32,
       "end": 1135.44,
       "zh": "他们每人在一秒钟之内可以挥动灯笼10万次，",
-      "pinyin": "tāmen měi rén zài yī miǎo zhōng zhī nèi kěyǐ huīdòng dēnglóng 10 wàn cì,",
+      "pinyin": "tāmen měi rén zài yì miǎo zhōng zhī nèi kěyǐ huīdòng dēnglóng 10 wàn cì,",
       "ko": "그들 각자가 1초 안에 등불을 10만 번 흔들 수 있고,",
-      "note": "단어: 一秒钟(yī miǎo zhōng, 1초), 挥动(huīdòng, 흔들다), 灯笼(dēnglóng, 등불)\n문법: ~之内(~ 이내에)"
+      "note": "단어: 一秒钟(yì miǎo zhōng, 1초), 挥动(huīdòng, 흔들다), 灯笼(dēnglóng, 등불)\n문법: ~之内(~ 이내에)"
     },
     {
       "start": 1137.08,
@@ -582,9 +582,9 @@
       "start": 1142.44,
       "end": 1143.88,
       "zh": "那结果就不一样。",
-      "pinyin": "nà jiéguǒ jiù bù yīyàng.",
+      "pinyin": "nà jiéguǒ jiù bù yíyàng.",
       "ko": "그럼 결과는 달라집니다.",
-      "note": "단어: 结果(jiéguǒ, 결과), 不一样(bù yīyàng, 다르다)\n회화: '不一样'은 차이를 말할 때 씁니다."
+      "note": "단어: 结果(jiéguǒ, 결과), 不一样(bù yíyàng, 다르다)\n회화: '不一样'은 차이를 말할 때 씁니다."
     },
     {
       "start": 1145.56,
@@ -598,7 +598,7 @@
       "start": 1149.56,
       "end": 1151.36,
       "zh": "据一些迹象推测，",
-      "pinyin": "jù yīxiē jìxiàng tuīcè,",
+      "pinyin": "jù yìxiē jìxiàng tuīcè,",
       "ko": "몇 가지 징후로 추측하건대,",
       "note": "단어: 迹象(jìxiàng, 징후), 推测(tuīcè, 추측하다)\n문법: 据~(에 따르면)"
     },
@@ -614,7 +614,7 @@
       "start": 1158.32,
       "end": 1200.32,
       "zh": "他们的外表，可能覆盖着一层全反射镜面。",
-      "pinyin": "tāmen de wàibiǎo, kěnéng fùgài zhe yī céng quán fǎnshè jìngmiàn.",
+      "pinyin": "tāmen de wàibiǎo, kěnéng fùgài zhe yì céng quán fǎnshè jìngmiàn.",
       "ko": "그들의 외표면은 아마도 전반사 거울면으로 덮여 있을 겁니다.",
       "note": "단어: 外表(wàibiǎo, 외관), 覆盖(fùgài, 덮다), 反射(fǎnshè, 반사)\n문법: ~着(상태 지속)"
     },
@@ -670,7 +670,7 @@
       "start": 1229.96,
       "end": 1232.48,
       "zh": "这虽然是一台功率很低的机器，",
-      "pinyin": "zhè suīrán shì yī tái gōnglǜ hěn dī de jīqì,",
+      "pinyin": "zhè suīrán shì yì tái gōnglǜ hěn dī de jīqì,",
       "ko": "이것은 비록 전력이 매우 낮은 기계이지만,",
       "note": "단어: 功率(gōnglǜ, 전력/출력), 机器(jīqì, 기계)\n문법: 虽然~但是~(비록 ~이지만 ~하다)"
     },
@@ -686,7 +686,7 @@
       "start": 1239.96,
       "end": 1241.64,
       "zh": "试想一下，",
-      "pinyin": "shìxiǎng yīxià,",
+      "pinyin": "shìxiǎng yíxià,",
       "ko": "상상해 보세요,",
       "note": "단어: 试想(shìxiǎng, 상상해 보다)\n회화: '试想一下'는 가정을 제안할 때 씁니다."
     },
@@ -710,7 +710,7 @@
       "start": 1252.48,
       "end": 1254.0,
       "zh": "这个想法，岂不是很伟大？",
-      "pinyin": "zhège xiǎngfǎ, qǐ bùshì hěn wěidà?",
+      "pinyin": "zhège xiǎngfǎ, qǐ búshì hěn wěidà?",
       "ko": "이 생각, 정말 위대하지 않나요?",
       "note": "단어: 想法(xiǎngfǎ, 생각), 伟大(wěidà, 위대하다)\n문법: 岂不是~(어찌 ~가 아니겠는가?)"
     },
@@ -758,7 +758,7 @@
       "start": 1273.96,
       "end": 1277.56,
       "zh": "把美洲变成一个血腥、黑暗的帝国。",
-      "pinyin": "bǎ měizhōu biànchéng yīgè xuèxīng, hēi'àn de dìguó.",
+      "pinyin": "bǎ měizhōu biànchéng yígè xuèxīng, hēi'àn de dìguó.",
       "ko": "아메리카 대륙을 피비린내 나고 어두운 제국으로 만들었죠.",
       "note": "단어: 变成(biànchéng, ~으로 변하다), 帝国(dìguó, 제국)\n문법: 把 + 목적어 + 동사 (목적어를 어떻게 하다)\n회화: ~变成~ (무엇을 무엇으로 바꾸다)"
     },
@@ -766,7 +766,7 @@
       "start": 1277.56,
       "end": 1282.2,
       "zh": "那么美洲和世界的文明与民主，就不会出现得那么早。",
-      "pinyin": "nàme měizhōu hé shìjiè de wénmíng yǔ mínzhǔ, jiù bù huì chūxiàn dé nàme zǎo.",
+      "pinyin": "nàme měizhōu hé shìjiè de wénmíng yǔ mínzhǔ, jiù bú huì chūxiàn dé nàme zǎo.",
       "ko": "그렇다면 아메리카와 세계의 문명과 민주주의는 그렇게 일찍 나타나지 않았을 겁니다.",
       "note": "단어: 文明(wénmíng, 문명), 民主(mínzhǔ, 민주주의)\n문법: 不会 + 동사 (하지 않을 것이다)\n회화: ~就不会~ (~하지 않았더라면 ~하지 않았을 것이다)"
     },
@@ -774,7 +774,7 @@
       "start": 1282.2,
       "end": 1283.88,
       "zh": "也许根本就不会出现。",
-      "pinyin": "yěxǔ gēnběn jiù bù huì chūxiàn.",
+      "pinyin": "yěxǔ gēnběn jiù bú huì chūxiàn.",
       "ko": "아예 나타나지 않았을지도 모르죠.",
       "note": "단어: 也许(yěxǔ, 아마도), 根本(gēnběn, 근본적으로/아예)\n문법: 根本 + 부정 (아예 ~하지 않다)\n회화: 根本不会 (아예 그럴 리 없다)"
     },
@@ -894,7 +894,7 @@
       "start": 1344.52,
       "end": 1348.16,
       "zh": "人类社会的发展已经到达了一个绝境。",
-      "pinyin": "rénlèi shèhuì de fāzhǎn yǐjīng dàodá le yīgè juéjìng.",
+      "pinyin": "rénlèi shèhuì de fāzhǎn yǐjīng dàodá le yígè juéjìng.",
       "ko": "인류 사회의 발전은 이미 막다른 골목에 다다랐습니다.",
       "note": "단어: 发展(fāzhǎn, 발전), 绝境(juéjìng, 막다른 골목/절망적인 상황)\n문법: 到达 + 장소 (장소에 도달하다)\n회화: 绝境 (막다른 길)"
     },
@@ -942,7 +942,7 @@
       "start": 1379.6,
       "end": 1383.84,
       "zh": "我前半生，一直在用文学这把解剖刀来揭露这种丑恶。",
-      "pinyin": "wǒ qiánbànshēng, yīzhí zài yòng wénxué zhè bǎ jiěpōdāo lái jiēlù zhè zhǒng chǒu'è.",
+      "pinyin": "wǒ qiánbànshēng, yìzhí zài yòng wénxué zhè bǎ jiěpōdāo lái jiēlù zhè zhǒng chǒu'è.",
       "ko": "저는 인생의 전반부를 문학이라는 해부용 칼로 이런 추악함을 폭로하는 데 썼습니다.",
       "note": "단어: 解剖刀(jiěpōdāo, 해부용 칼), 揭露(jiēlù, 폭로하다)\n문법: 一直 + 동사 (계속 ~하다)\n회화: 揭露 (폭로하다)"
     },
@@ -990,7 +990,7 @@
       "start": 1465.2,
       "end": 1468.76,
       "zh": "你们两个不再适合参加这个聚会，也不再适合继续玩三体游戏。",
-      "pinyin": "nǐmen liǎng gè bù zài shìhé cānjiā zhège jùhuì, yě bù zài shìhé jìxù wán sāntǐ yóuxì.",
+      "pinyin": "nǐmen liǎng gè bú zài shìhé cānjiā zhège jùhuì, yě bú zài shìhé jìxù wán sāntǐ yóuxì.",
       "ko": "당신들 두 사람은 더 이상 이 모임에 적합하지 않으며, 삼체 게임을 계속할 자격도 없습니다.",
       "note": "단어: 适合(shìhé, 적합하다), 聚会(jùhuì, 모임)\n문법: 不再 + 동사 (더 이상 ~하지 않다)\n회화: 不再适合 (더 이상 적합하지 않다)"
     },
@@ -1054,7 +1054,7 @@
       "start": 1837.52,
       "end": 1839.92,
       "zh": "所以寻找一个新的家园是他们最好的选择。",
-      "pinyin": "Suǒyǐ xúnzhǎo yīgè xīn de jiāyuán shì tāmen zuì hǎo de xuǎnzé.",
+      "pinyin": "Suǒyǐ xúnzhǎo yígè xīn de jiāyuán shì tāmen zuì hǎo de xuǎnzé.",
       "ko": "그래서 새로운 보금자리를 찾는 것이 그들의 최선의 선택입니다.",
       "note": "단어: 寻找(xúnzhǎo, 찾다), 家园(jiāyuán, 보금자리/고향), 选择(xuǎnzé, 선택)\n문법: 是(shì, ~이다)"
     },
@@ -1062,7 +1062,7 @@
       "start": 1849.08,
       "end": 1850.72,
       "zh": "寻找一个新的家园？",
-      "pinyin": "Xúnzhǎo yīgè xīn de jiāyuán?",
+      "pinyin": "Xúnzhǎo yígè xīn de jiāyuán?",
       "ko": "새로운 보금자리를 찾는다고요?",
       "note": "회화: 상대방의 말을 되물을 때 끝을 올리면 됩니다."
     },
@@ -1158,7 +1158,7 @@
       "start": 1904.16,
       "end": 1905.84,
       "zh": "不然他们也不会找这么多麻烦。",
-      "pinyin": "bùrán tāmen yě bù huì zhǎo zhème duō máfan.",
+      "pinyin": "bùrán tāmen yě bú huì zhǎo zhème duō máfan.",
       "ko": "그렇지 않으면 이렇게 많은 문제를 일으키지도 않았을 테니까요.",
       "note": "단어: 不然(bùrán, 그렇지 않으면), 麻烦(máfan, 문제/귀찮은 일)"
     },
@@ -1246,9 +1246,9 @@
       "start": 1920.24,
       "end": 1921.48,
       "zh": "但他们一秒钟就知道了。",
-      "pinyin": "dàn tāmen yī miǎo zhōng jiù zhīdào le.",
+      "pinyin": "dàn tāmen yì miǎo zhōng jiù zhīdào le.",
       "ko": "그들은 1초 만에 알아냈어요.",
-      "note": "단어: 一秒钟(yī miǎo zhōng, 1초)"
+      "note": "단어: 一秒钟(yì miǎo zhōng, 1초)"
     },
     {
       "start": 1921.6,
@@ -1270,7 +1270,7 @@
       "start": 1924.64,
       "end": 1926.12,
       "zh": "在信息战这一块，",
-      "pinyin": "zài xìnxī zhàn zhè yī kuài,",
+      "pinyin": "zài xìnxī zhàn zhè yí kuài,",
       "ko": "정보전 분야에서,",
       "note": "단어: 信息战(xìnxī zhàn, 정보전)"
     },
@@ -1302,7 +1302,7 @@
       "start": 1935.96,
       "end": 1937.32,
       "zh": "你也不要太担心了。",
-      "pinyin": "nǐ yě bùyào tài dānxīn le.",
+      "pinyin": "nǐ yě búyào tài dānxīn le.",
       "ko": "너무 걱정하지 마세요.",
       "note": "문법: 不要 + 동사 (하지 마세요)"
     },
@@ -1310,7 +1310,7 @@
       "start": 1937.8,
       "end": 1939.44,
       "zh": "打应该是打不过。",
-      "pinyin": "Dǎ yīnggāi shì dǎ bùguò.",
+      "pinyin": "Dǎ yīnggāi shì dǎ búguò.",
       "ko": "싸우면 아마 이길 수 없을 거예요.",
       "note": "문법: 동사 + 不过 (이길 수 없다/당해낼 수 없다)"
     },
@@ -1318,7 +1318,7 @@
       "start": 1942.68,
       "end": 1944.44,
       "zh": "但怎么着也得号召火鸡们起来抵抗一下啊。",
-      "pinyin": "dàn zěnmezháo yě děi hàozhào huǒjīmen qǐlái dǐkàng yīxià a.",
+      "pinyin": "dàn zěnmezháo yě děi hàozhào huǒjīmen qǐlái dǐkàng yíxià a.",
       "ko": "그래도 칠면조들에게 일어나서 저항해보라고 독려라도 해야죠.",
       "note": "단어: 号召(hàozhào, 독려하다/호소하다), 抵抗(dǐkàng, 저항하다)"
     },
@@ -1326,7 +1326,7 @@
       "start": 1959.08,
       "end": 2002.28,
       "zh": "我们有过很多的假设，这是我们最不愿意见到的情况。",
-      "pinyin": "Wǒmen yǒu guò hěnduō de jiǎshè, zhè shì wǒmen zuì bù yuànyì jiàn dào de qíngkuàng.",
+      "pinyin": "Wǒmen yǒu guò hěnduō de jiǎshè, zhè shì wǒmen zuì bú yuànyì jiàn dào de qíngkuàng.",
       "ko": "우리는 많은 가정을 해봤지만, 이건 우리가 가장 보고 싶지 않은 상황입니다.",
       "note": "단어: 假设(jiǎshè, 가정), 情况(qíngkuàng, 상황)\n문법: 最 + 형용사 (가장 ~하다)"
     },
@@ -1446,7 +1446,7 @@
       "start": 2037.6,
       "end": 2041.2,
       "zh": "我们必须尽一切可能去把这个组织打掉。",
-      "pinyin": "Wǒmen bìxū jìn yīqiè kěnéng qù bǎ zhège zǔzhī dǎ diào.",
+      "pinyin": "Wǒmen bìxū jìn yíqiè kěnéng qù bǎ zhège zǔzhī dǎ diào.",
       "ko": "우리는 모든 수단을 동원해서 이 조직을 무너뜨려야 합니다.",
       "note": "단어: 必须(bìxū, 반드시), 组织(zǔzhī, 조직), 打掉(dǎ diào, 무너뜨리다/제거하다)\n문법: 把 + 목적어 + 동사"
     },
@@ -1470,7 +1470,7 @@
       "start": 2046.4,
       "end": 2048.8,
       "zh": "团结一致，共同进退。",
-      "pinyin": "tuánjié yīzhì, gòngtóng jìntuì.",
+      "pinyin": "tuánjié yízhì, gòngtóng jìntuì.",
       "ko": "단결하여 함께 나아가고 물러나기를 말입니다.",
       "note": "단어: 团结(tuánjié, 단결하다), 共同(gòngtóng, 공동의/함께)"
     },
@@ -1486,7 +1486,7 @@
       "start": 2058.0,
       "end": 2102.4,
       "zh": "这次真正做到团结一致，在这次行动中彼此信任，能够做到完全透明。",
-      "pinyin": "zhè cì zhēnzhèng zuò dào tuánjié yīzhì, zài zhè cì xíngdòng zhōng bǐcǐ xìnrèn, nénggòu zuò dào wánquán tòumíng.",
+      "pinyin": "zhè cì zhēnzhèng zuò dào tuánjié yízhì, zài zhè cì xíngdòng zhōng bǐcǐ xìnrèn, nénggòu zuò dào wánquán tòumíng.",
       "ko": "이번에는 진정으로 단결하고, 이번 작전에서 서로 신뢰하며, 완전히 투명하게 행동해야 한다는 겁니다.",
       "note": "단어: 真正(zhēnzhèng, 진정으로), 信任(xìnrèn, 신뢰하다), 透明(tòumíng, 투명한)"
     },
@@ -1518,7 +1518,7 @@
       "start": 2116.8,
       "end": 2120.0,
       "zh": "三体网友聚会之后，潘寒一直在频繁活动。",
-      "pinyin": "Sāntǐ wǎngyǒu jùhuì zhīhòu, Pān Hán yīzhí zài pínfán huódòng.",
+      "pinyin": "Sāntǐ wǎngyǒu jùhuì zhīhòu, Pān Hán yìzhí zài pínfán huódòng.",
       "ko": "삼체 네티즌 모임 이후, 판한은 계속 빈번하게 활동하고 있어요.",
       "note": "단어: 网友(wǎngyǒu, 네티즌), 聚会(jùhuì, 모임), 频繁(pínfán, 빈번한)"
     },
@@ -1638,7 +1638,7 @@
       "start": 2152.4,
       "end": 2153.2,
       "zh": "不对，",
-      "pinyin": "Bù duì,",
+      "pinyin": "Bú duì,",
       "ko": "아니요,",
       "note": "회화: 상대방의 말에 반박할 때 씁니다."
     },
@@ -1646,7 +1646,7 @@
       "start": 2153.6,
       "end": 2157.6,
       "zh": "我们是不是有理由可以怀疑，木星也是这个组织的成员？",
-      "pinyin": "wǒmen shì bùshì yǒu lǐyóu kěyǐ huáiyí, Mùxīng yěshì zhège zǔzhī de chéngyuán?",
+      "pinyin": "wǒmen shì búshì yǒu lǐyóu kěyǐ huáiyí, Mùxīng yěshì zhège zǔzhī de chéngyuán?",
       "ko": "우리가 목성도 이 조직의 멤버라고 의심할 이유가 있지 않을까요?",
       "note": "단어: 理由(lǐyóu, 이유), 怀疑(huáiyí, 의심하다)"
     },
@@ -1718,7 +1718,7 @@
       "start": 2186.4,
       "end": 2187.6,
       "zh": "不用，",
-      "pinyin": "Bùyòng,",
+      "pinyin": "Búyòng,",
       "ko": "아니요,",
       "note": "회화: 거절할 때 아주 정중한 표현입니다."
     },
@@ -1750,7 +1750,7 @@
       "start": 2201.2,
       "end": 2205.2,
       "zh": "但是，对于这一现象的报道，却全面封锁了。",
-      "pinyin": "dànshì, duìyú zhè yī xiànxiàng de bàodào, què quánmiàn fēngsuǒ le.",
+      "pinyin": "dànshì, duìyú zhè yí xiànxiàng de bàodào, què quánmiàn fēngsuǒ le.",
       "ko": "하지만 이 현상에 대한 보도는 완전히 봉쇄되었습니다.",
       "note": "단어: 现象(xiànxiàng, 현상), 报道(bàodào, 보도), 封锁(fēngsuǒ, 봉쇄하다)"
     },
@@ -1782,7 +1782,7 @@
       "start": 2217.2,
       "end": 2218.0,
       "zh": "能查不到吗？",
-      "pinyin": "Néng chá bù dào ma?",
+      "pinyin": "Néng chá bú dào ma?",
       "ko": "못 찾아낼 리가 있나요?",
       "note": "회화: 당연히 찾아냈다는 것을 강조할 때 씁니다."
     },
@@ -1790,7 +1790,7 @@
       "start": 2218.4,
       "end": 2221.6,
       "zh": "一个生物学家可以提供这么多的资料。",
-      "pinyin": "Yīgè shēngwù xuéjiā kěyǐ tígōng zhème duō de zīliào.",
+      "pinyin": "Yígè shēngwù xuéjiā kěyǐ tígōng zhème duō de zīliào.",
       "ko": "생물학자가 이렇게 많은 자료를 제공할 수 있다니.",
       "note": "단어: 生物学家(shēngwù xuéjiā, 생물학자)"
     },
@@ -1814,7 +1814,7 @@
       "start": 2227.6,
       "end": 2229.6,
       "zh": "他的背后，不止一个组织吧。",
-      "pinyin": "Tā de bèihòu, bùzhǐ yīgè zǔzhī ba.",
+      "pinyin": "Tā de bèihòu, bùzhǐ yígè zǔzhī ba.",
       "ko": "그의 배후에는 조직이 하나뿐만이 아닐걸요.",
       "note": "단어: 不止(bùzhǐ, ~뿐만이 아니다)"
     },
@@ -1982,7 +1982,7 @@
       "start": 2279.76,
       "end": 2281.55,
       "zh": "如果主真的来自一个外星文明，我可以接受。",
-      "pinyin": "Rúguǒ zhǔ zhēnde láizì yīgè wàixīng wénmíng, wǒ kěyǐ jiēshòu.",
+      "pinyin": "Rúguǒ zhǔ zhēnde láizì yígè wàixīng wénmíng, wǒ kěyǐ jiēshòu.",
       "ko": "만약 주님이 정말로 외계 문명에서 왔다면, 받아들일 수 있습니다.",
       "note": "단어: 外星(wàixīng, 외계), 文明(wénmíng, 문명), 接受(jiēshòu, 받아들이다)\n문법: 如果~, (就)~ (만약 ~라면, ~하다)\n회화: 我可以接受 (받아들일 수 있어요)"
     },
@@ -2030,7 +2030,7 @@
       "start": 2300.8,
       "end": 2302.4,
       "zh": "别人也会以为这是不认眼球。",
-      "pinyin": "biérén yě huì yǐwéi zhè shì bù rèn yǎnqiú.",
+      "pinyin": "biérén yě huì yǐwéi zhè shì bú rèn yǎnqiú.",
       "ko": "다른 사람들은 이걸 안구 인식 오류라고 생각할 거예요.",
       "note": "단어: 생각하다(yǐwéi, 생각하다), 안구(yǎnqiú, 안구)"
     },
@@ -2062,7 +2062,7 @@
       "start": 2309.2,
       "end": 2311.2,
       "zh": "从前有一个阿兹特克文明，啊。",
-      "pinyin": "Cóngqián yǒu yīgè Āzītèkè wénmíng, a.",
+      "pinyin": "Cóngqián yǒu yígè Āzītèkè wénmíng, a.",
       "ko": "옛날에 아즈텍 문명이라는 게 있었어요.",
       "note": "단어: 옛날(cóngqián, 옛날), 아즈텍(Āzītèkè, 아즈텍)"
     },
@@ -2534,7 +2534,7 @@
       "start": 2611.2,
       "end": 2612.4,
       "zh": "你又不是第一次玩。",
-      "pinyin": "Nǐ yòu bùshì dì yī cì wán.",
+      "pinyin": "Nǐ yòu búshì dì yī cì wán.",
       "ko": "당신이 처음 하는 것도 아니잖아요.",
       "note": "단어: 第一次(dì yī cì, 첫 번째), 玩(wán, 놀다/하다)\n문법: 又不是~ (당신이 ~하는 것도 아니잖아요)\n회화: 不是第一次 (처음이 아니다)"
     },
@@ -2550,7 +2550,7 @@
       "start": 2623.6,
       "end": 2627.2,
       "zh": "每一次文明的会兵，都会有新的经验和教训。",
-      "pinyin": "Měi yī cì wénmíng de huìbīng, dōu huì yǒu xīn de jīngyàn hé jiàoxùn.",
+      "pinyin": "Měi yí cì wénmíng de huìbīng, dōu huì yǒu xīn de jīngyàn hé jiàoxùn.",
       "ko": "매번 문명이 만날 때마다 새로운 경험과 교훈이 생깁니다.",
       "note": "단어: 文明(wénmíng, 문명), 经验(jīngyàn, 경험), 教训(jiàoxùn, 교훈)\n문법: 都会有 (모두 ~가 있을 것이다)\n회화: 有经验 (경험이 있다)"
     },
@@ -2622,7 +2622,7 @@
       "start": 2712.8,
       "end": 2717.2,
       "zh": "如果你问我有没有外星人，作为一个科学家，我会跟你说有可能，但不确定。",
-      "pinyin": "Rúguǒ nǐ wèn wǒ yǒu méiyǒu wàixīngrén, zuòwéi yīgè kēxuéjiā, wǒ huì gēn nǐ shuō yǒu kěnéng, dàn bù quèdìng.",
+      "pinyin": "Rúguǒ nǐ wèn wǒ yǒu méiyǒu wàixīngrén, zuòwéi yígè kēxuéjiā, wǒ huì gēn nǐ shuō yǒu kěnéng, dàn bú quèdìng.",
       "ko": "만약 당신이 저에게 외계인이 있는지 묻는다면, 과학자로서 저는 가능성은 있지만 확실하지 않다고 말할 것입니다.",
       "note": "단어: 科学家(kēxuéjiā, 과학자), 可能(kěnéng, 가능성), 确定(quèdìng, 확실하다)\n문법: 如果~, (就)~ (만약 ~라면, ~하다)\n회화: 有可能 (가능성이 있다)"
     },
@@ -2670,9 +2670,9 @@
       "start": 2740.0,
       "end": 2741.6,
       "zh": "我只不过是一只火鸡。",
-      "pinyin": "Wǒ zhǐbùguò shì yī zhī huǒjī.",
+      "pinyin": "Wǒ zhǐbúguò shì yì zhī huǒjī.",
       "ko": "저는 그저 칠면조일 뿐이라고요.",
-      "note": "단어: 只不过(zhǐbùguò, 그저 ~일 뿐이다), 火鸡(huǒjī, 칠면조)\n문법: 只不过是~ (~일 뿐이다)\n회화: 我只不过是 (나는 그저 ~일 뿐이다)"
+      "note": "단어: 只不过(zhǐbúguò, 그저 ~일 뿐이다), 火鸡(huǒjī, 칠면조)\n문법: 只不过是~ (~일 뿐이다)\n회화: 我只不过是 (나는 그저 ~일 뿐이다)"
     },
     {
       "start": 2743.6,
@@ -2726,7 +2726,7 @@
       "start": 2801.2,
       "end": 2805.2,
       "zh": "它让我亲历了一次又一次文明在毁灭中被不断的延续。",
-      "pinyin": "Tā ràng wǒ qīnlìle yīcì yòu yīcì wénmíng zài huǐmiè zhōng bèi bùduàn de yánxù.",
+      "pinyin": "Tā ràng wǒ qīnlìle yícì yòu yícì wénmíng zài huǐmiè zhōng bèi búduàn de yánxù.",
       "ko": "그것은 제가 문명이 파멸 속에서 끊임없이 이어지는 것을 거듭 경험하게 했습니다.",
       "note": "단어: 亲历(qīnlì, 직접 경험하다), 文明(wénmíng, 문명), 毁灭(huǐmiè, 파멸), 延续(yánxù, 이어지다)\n문법: 让 + 목적어 + 동사 (~가 ~하게 하다)\n회화: 一次又一次 (거듭해서)"
     },
@@ -2734,7 +2734,7 @@
       "start": 2806.4,
       "end": 2811.6,
       "zh": "这些对于我们来讲叫奇迹，每一次重建都是奇迹，可是他们把奇迹变成了必然。",
-      "pinyin": "Zhèxiē duìyú wǒmen lái jiǎng jiào qíjì, měi yī cì chóngjiàn dōu shì qíjì, kěshì tāmen bǎ qíjì biànchéngle bìrán.",
+      "pinyin": "Zhèxiē duìyú wǒmen lái jiǎng jiào qíjì, měi yí cì chóngjiàn dōu shì qíjì, kěshì tāmen bǎ qíjì biànchéngle bìrán.",
       "ko": "이런 것들은 우리에게 기적이라 불리며, 매번 재건하는 것도 기적이지만, 그들은 기적을 필연으로 만들었습니다.",
       "note": "단어: 奇迹(qíjì, 기적), 重建(chóngjiàn, 재건하다), 必然(bìrán, 필연)\n문법: 把 + 목적어 + 동사 (목적어를 ~로 만들다)\n회화: 变成了必然 (필연이 되었다)"
     },
@@ -2750,7 +2750,7 @@
       "start": 2825.2,
       "end": 2826.8,
       "zh": "在宇宙中真的有这样一颗星球。",
-      "pinyin": "Zài yǔzhòu zhōng zhēnde yǒu zhèyàng yī kē xīngqiú.",
+      "pinyin": "Zài yǔzhòu zhōng zhēnde yǒu zhèyàng yì kē xīngqiú.",
       "ko": "우주에는 정말 이런 행성이 있습니다.",
       "note": "단어: 宇宙(yǔzhòu, 우주), 星球(xīngqiú, 행성)\n문법: 真的有 (정말 있다)\n회화: 真的有 (정말 있어요)"
     },
@@ -2790,9 +2790,9 @@
       "start": 2852.0,
       "end": 2854.0,
       "zh": "他们有这不思不灭的伟大文明。",
-      "pinyin": "Tāmen yǒu zhè bùsī bùmiè de wěidà wénmíng.",
+      "pinyin": "Tāmen yǒu zhè bùsī búmiè de wěidà wénmíng.",
       "ko": "그들은 이 불멸의 위대한 문명을 가지고 있습니다.",
-      "note": "단어: 不思不灭(bùsī bùmiè, 불멸의), 伟大(wěidà, 위대한), 文明(wénmíng, 문명)\n문법: 有 + 목적어 (~가 있다)\n회화: 伟大文明 (위대한 문명)"
+      "note": "단어: 不思不灭(bùsī búmiè, 불멸의), 伟大(wěidà, 위대한), 文明(wénmíng, 문명)\n문법: 有 + 목적어 (~가 있다)\n회화: 伟大文明 (위대한 문명)"
     },
     {
       "start": 2905.6,
@@ -2862,9 +2862,9 @@
       "start": 2950.0,
       "end": 2951.6,
       "zh": "我们根本就抓不到证据。",
-      "pinyin": "Wǒmen gēnběn jiù zhuābùdào zhěngjù.",
+      "pinyin": "Wǒmen gēnběn jiù zhuābúdào zhěngjù.",
       "ko": "우리는 도저히 증거를 잡을 수 없었습니다.",
-      "note": "단어: 根本(gēnběn, 도저히/근본적으로), 抓不到(zhuābùdào, 잡을 수 없다), 证据(zhěngjù, 증거)\n문법: 根本就 + 동사 (도저히 ~할 수 없다)\n회화: 抓不到证据 (증거를 잡을 수 없다)"
+      "note": "단어: 根本(gēnběn, 도저히/근본적으로), 抓不到(zhuābúdào, 잡을 수 없다), 证据(zhěngjù, 증거)\n문법: 根本就 + 동사 (도저히 ~할 수 없다)\n회화: 抓不到证据 (증거를 잡을 수 없다)"
     },
     {
       "start": 2952.4,
@@ -2902,9 +2902,9 @@
       "start": 3006.8,
       "end": 3011.2,
       "zh": "你说的他们，是一体物，地球三体组织。",
-      "pinyin": "Nǐ shuō de tāmen, shì yītǐ wù, dìqiú sāntǐ zǔzhī.",
+      "pinyin": "Nǐ shuō de tāmen, shì yìtǐ wù, dìqiú sāntǐ zǔzhī.",
       "ko": "당신이 말한 그들은 일체물, 지구 삼체 조직이군요.",
-      "note": "단어: 一体物(yītǐ wù, 일체물), 地球(dìqiú, 지구), 三体组织(sāntǐ zǔzhī, 삼체 조직)\n문법: ~是~ (~는 ~이다)\n회화: 是地球三体组织 (지구 삼체 조직이다)"
+      "note": "단어: 一体物(yìtǐ wù, 일체물), 地球(dìqiú, 지구), 三体组织(sāntǐ zǔzhī, 삼체 조직)\n문법: ~是~ (~는 ~이다)\n회화: 是地球三体组织 (지구 삼체 조직이다)"
     },
     {
       "start": 3013.2,
@@ -2958,7 +2958,7 @@
       "start": 3032.4,
       "end": 3036.4,
       "zh": "三体的世界，永远都不可能有一本准确的万年历。",
-      "pinyin": "Sāntǐ de shìjiè, yǒngyuǎn dōu bùkěnéng yǒu yī běn zhǔnquè de wànniánlì.",
+      "pinyin": "Sāntǐ de shìjiè, yǒngyuǎn dōu bùkěnéng yǒu yì běn zhǔnquè de wànniánlì.",
       "ko": "삼체의 세계에는 영원히 정확한 만년력이 있을 수 없습니다.",
       "note": "단어: 世界(shìjiè, 세계), 永远(yǒngyuǎn, 영원히), 不可能(bùkěnéng, 불가능하다), 准确(zhǔnquè, 정확하다), 万年历(wànniánlì, 만년력)\n문법: 永远都不可能 (영원히 ~할 수 없다)\n회화: 不可能 (불가능하다)"
     },

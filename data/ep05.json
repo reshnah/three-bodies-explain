@@ -62,7 +62,7 @@
       "start": 107.2,
       "end": 113.68,
       "zh": "那个，我没有保险，要不这样，您给我留个电话，我找人来帮您把车修好，行不行？",
-      "pinyin": "nà gè, wǒ méi yǒu bǎo xiǎn, yào bù zhè yàng, nín gěi wǒ liú gè diàn huà, wǒ zhǎo rén lái bāng nín bǎ chē xiū hǎo, xíng bù xíng?",
+      "pinyin": "nà gè, wǒ méi yǒu bǎo xiǎn, yào bú zhè yàng, nín gěi wǒ liú gè diàn huà, wǒ zhǎo rén lái bāng nín bǎ chē xiū hǎo, xíng bù xíng?",
       "ko": "저기, 보험이 없어서요. 이렇게 하죠, 전화번호 남겨주시면 사람 불러서 차 수리해 드릴게요, 괜찮을까요?",
       "note": "단어: 保险(bǎoxiǎn, 보험), 修好(xiūhǎo, 수리하다)\n문법: 要不: 그렇지 않으면/이렇게 하는 건 어때요?"
     },
@@ -158,7 +158,7 @@
       "start": 152.0,
       "end": 154.4,
       "zh": "我是一个媒体人，新媒体人。",
-      "pinyin": "wǒ shì yī gè méi tǐ rén, xīn méi tǐ rén.",
+      "pinyin": "wǒ shì yí gè méi tǐ rén, xīn méi tǐ rén.",
       "ko": "저는 미디어 종사자, 뉴미디어 종사자예요.",
       "note": "단어: 媒体人(méitǐrén, 미디어 종사자)"
     },
@@ -174,7 +174,7 @@
       "start": 159.2,
       "end": 162.4,
       "zh": "您可以把我当成是一个记者。",
-      "pinyin": "nín kě yǐ bǎ wǒ dāng chéng shì yī gè jì zhě.",
+      "pinyin": "nín kě yǐ bǎ wǒ dāng chéng shì yí gè jì zhě.",
       "ko": "저를 기자라고 생각하셔도 돼요.",
       "note": "문법: 把+목적어+당성(간주하다): ~를 ~로 여기다"
     },
@@ -182,7 +182,7 @@
       "start": 162.8,
       "end": 168.4,
       "zh": "我能在调查一些关于环保的事件，所以您前两天的事情我就注意到了。",
-      "pinyin": "wǒ néng zài diào chá yī xiē guān yú huán bǎo de shì jiàn, suǒ yǐ nín qián liǎng tiān de shì qíng wǒ jiù zhù yì dào le.",
+      "pinyin": "wǒ néng zài diào chá yì xiē guān yú huán bǎo de shì jiàn, suǒ yǐ nín qián liǎng tiān de shì qíng wǒ jiù zhù yì dào le.",
       "ko": "환경 관련 사건을 조사 중이라 며칠 전 당신의 일을 알게 됐어요.",
       "note": "단어: 调查(diàochá, 조사하다), 环保(huánbǎo, 환경보호), 注意(zhùyì, 주의하다/알아채다)"
     },
@@ -238,15 +238,15 @@
       "start": 197.2,
       "end": 199.2,
       "zh": "您这也不是一般的记者。",
-      "pinyin": "nín zhè yě bú shì yī bān de jì zhě.",
+      "pinyin": "nín zhè yě bú shì yì bān de jì zhě.",
       "ko": "당신도 평범한 기자는 아니군요.",
-      "note": "단어: 一般(yībān, 평범한/보통의)"
+      "note": "단어: 一般(yìbān, 평범한/보통의)"
     },
     {
       "start": 200.0,
       "end": 201.4,
       "zh": "就是一个专业的想记者。",
-      "pinyin": "jiù shì yī gè zhuān yè de xiǎng jì zhě.",
+      "pinyin": "jiù shì yí gè zhuān yè de xiǎng jì zhě.",
       "ko": "그저 전문적인 기자가 되고 싶은 사람이에요.",
       "note": "단어: 专业(zhuānyè, 전문적인)"
     },
@@ -270,7 +270,7 @@
       "start": 208.0,
       "end": 210.6,
       "zh": "从我这儿啊，套不到信息。",
-      "pinyin": "cóng wǒ zhè er a, tào bù dào xìn xī.",
+      "pinyin": "cóng wǒ zhè er a, tào bú dào xìn xī.",
       "ko": "저한테서는 정보 못 얻어요.",
       "note": "단어: 套(tào, 캐내다/얻어내다)"
     },
@@ -374,7 +374,7 @@
       "start": 247.6,
       "end": 248.4,
       "zh": "不用你赔。",
-      "pinyin": "bù yòng nǐ péi.",
+      "pinyin": "bú yòng nǐ péi.",
       "ko": "배상 안 해도 돼요.",
       "note": "단어: 赔(péi, 배상하다)"
     },
@@ -390,7 +390,7 @@
       "start": 257.2,
       "end": 258.0,
       "zh": "您考虑一下吧。",
-      "pinyin": "nín kǎo lǜ yī xià ba.",
+      "pinyin": "nín kǎo lǜ yí xià ba.",
       "ko": "고려해 보세요.",
       "note": "단어: 考虑(kǎolǜ, 고려하다)"
     },
@@ -478,7 +478,7 @@
       "start": 363.52,
       "end": 364.6,
       "zh": "要不这样，您给我留个电话，我找人来帮您把车修好，行不行？",
-      "pinyin": "Yào bù zhèyàng, nín gěi wǒ liú gè diànhuà, wǒ zhǎo rén lái bāng nín bǎ chē xiūhǎo, xíng bùxíng?",
+      "pinyin": "Yào bú zhèyàng, nín gěi wǒ liú gè diànhuà, wǒ zhǎo rén lái bāng nín bǎ chē xiūhǎo, xíng bùxíng?",
       "ko": "이렇게 하죠, 전화번호를 남겨주시면 사람을 불러서 차를 고쳐드릴게요, 어때요?",
       "note": "문법: 要不 (그렇지 않으면/아니면), 行不行 (괜찮을까요?)"
     },
@@ -574,7 +574,7 @@
       "start": 384.84,
       "end": 387.44,
       "zh": "做个自我介绍吧，我是一个媒体人，新媒体人。",
-      "pinyin": "Zuò gè zìwǒ jièshào ba, wǒ shì yīgè méitǐ rén, xīn méitǐ rén.",
+      "pinyin": "Zuò gè zìwǒ jièshào ba, wǒ shì yígè méitǐ rén, xīn méitǐ rén.",
       "ko": "자기소개 할게요, 저는 미디어 종사자, 뉴미디어 종사자예요.",
       "note": "단어: 媒体(méitǐ, 미디어), 自我介绍(zìwǒ jièshào, 자기소개)"
     },
@@ -590,7 +590,7 @@
       "start": 389.6,
       "end": 393.6,
       "zh": "您可以把我当成是一个记者，我能调查一些关于环保的事件，所以您前两天的事情我就注意到了。",
-      "pinyin": "Nín kěyǐ bǎ wǒ dàngchéng shì yīgè jìzhě, wǒ néng diàochá yīxiē guānyú huánbǎo de shìjiàn, suǒyǐ nín qián liǎng tiān de shìqíng wǒ jiù zhùyì dào le.",
+      "pinyin": "Nín kěyǐ bǎ wǒ dàngchéng shì yígè jìzhě, wǒ néng diàochá yìxiē guānyú huánbǎo de shìjiàn, suǒyǐ nín qián liǎng tiān de shìqíng wǒ jiù zhùyì dào le.",
       "ko": "저를 기자라고 생각하셔도 돼요, 환경 보호 관련 사건을 조사할 수 있어서 며칠 전 당신 일도 알게 됐어요.",
       "note": "단어: 记者(jìzhě, 기자), 环保(huánbǎo, 환경 보호), 注意(zhùyì, 주의하다/알아차리다)"
     },
@@ -646,15 +646,15 @@
       "start": 405.6,
       "end": 407.2,
       "zh": "你这也不是一般的记者。",
-      "pinyin": "Nǐ zhè yě bùshì yībān de jìzhě.",
+      "pinyin": "Nǐ zhè yě búshì yìbān de jìzhě.",
       "ko": "당신도 평범한 기자가 아니군요.",
-      "note": "단어: 一般(yībān, 평범한/일반적인)"
+      "note": "단어: 一般(yìbān, 평범한/일반적인)"
     },
     {
       "start": 407.2,
       "end": 408.8,
       "zh": "就是一个专业的想记者。",
-      "pinyin": "Jiùshì yīgè zhuānyè de xiǎng jìzhě.",
+      "pinyin": "Jiùshì yígè zhuānyè de xiǎng jìzhě.",
       "ko": "그냥 전문적인 기자 지망생이에요.",
       "note": "단어: 专业(zhuānyè, 전문적인)"
     },
@@ -678,7 +678,7 @@
       "start": 412.0,
       "end": 413.2,
       "zh": "从我这儿啊，套不到信息。",
-      "pinyin": "Cóng wǒ zhèr a, tào bù dào xìnxī.",
+      "pinyin": "Cóng wǒ zhèr a, tào bú dào xìnxī.",
       "ko": "저한테서는 정보를 얻어낼 수 없어요.",
       "note": "단어: 套(tào, 얻어내다/캐내다)"
     },
@@ -782,7 +782,7 @@
       "start": 432.0,
       "end": 433.2,
       "zh": "不用你赔，再见。",
-      "pinyin": "Bùyòng nǐ péi, zàijiàn.",
+      "pinyin": "Búyòng nǐ péi, zàijiàn.",
       "ko": "배상 안 해도 돼요, 안녕히 가세요.",
       "note": "단어: 赔(péi, 배상하다)"
     },
@@ -790,7 +790,7 @@
       "start": 433.2,
       "end": 434.4,
       "zh": "您考虑一下吧。",
-      "pinyin": "Nín kǎolǜ yīxià ba.",
+      "pinyin": "Nín kǎolǜ yíxià ba.",
       "ko": "고려해 보세요.",
       "note": "단어: 考虑(kǎolǜ, 고려하다)"
     },
@@ -798,7 +798,7 @@
       "start": 525.08,
       "end": 531.56,
       "zh": "你看，这曲线就是宇宙微波背景辐射的测量值，经过我们的转换，它基本上就是一条直线。",
-      "pinyin": "Nǐ kàn, zhè qūxiàn jiùshì yǔzhòu wēibō bèijǐng fúshè de cèliáng zhí, jīngguò wǒmen de zhuǎnhuàn, tā jīběn shàng jiùshì yītiáo zhíxiàn.",
+      "pinyin": "Nǐ kàn, zhè qūxiàn jiùshì yǔzhòu wēibō bèijǐng fúshè de cèliáng zhí, jīngguò wǒmen de zhuǎnhuàn, tā jīběn shàng jiùshì yìtiáo zhíxiàn.",
       "ko": "보세요, 이 곡선은 우주 마이크로파 배경 복사의 측정값입니다. 우리가 변환을 거치면 기본적으로 직선이 됩니다.",
       "note": "단어: 曲线(qūxiàn, 곡선), 测量(cèliáng, 측정)\n문법: 基本上(jīběn shàng, 기본적으로/대체로)\n회화: '你看'은 상대방의 주의를 끌 때 쓰는 아주 흔한 표현입니다."
     },
@@ -830,9 +830,9 @@
       "start": 550.04,
       "end": 552.96,
       "zh": "我敢打赌，它会一直保持平坦的绿线，直到世界末日。",
-      "pinyin": "Wǒ gǎn dǎdǔ, tā huì yīzhí bǎochí píngtǎn de lǜ xiàn, zhídào shìjiè mòrì.",
+      "pinyin": "Wǒ gǎn dǎdǔ, tā huì yìzhí bǎochí píngtǎn de lǜ xiàn, zhídào shìjiè mòrì.",
       "ko": "장담하건대, 세계 종말까지 평평한 녹색 선을 유지할 겁니다.",
-      "note": "단어: 打赌(dǎdǔ, 내기하다), 保持(bǎochí, 유지하다)\n문법: 一直(yīzhí, 줄곧/계속)\n회화: '我敢打赌'는 내기나 확신을 할 때 쓰는 표현입니다."
+      "note": "단어: 打赌(dǎdǔ, 내기하다), 保持(bǎochí, 유지하다)\n문법: 一直(yìzhí, 줄곧/계속)\n회화: '我敢打赌'는 내기나 확신을 할 때 쓰는 표현입니다."
     },
     {
       "start": 556.84,
@@ -846,7 +846,7 @@
       "start": 635.92,
       "end": 641.92,
       "zh": "我宁愿相信有外星人，也不愿相信宇宙会闪烁。",
-      "pinyin": "Wǒ nìngyuàn xiāngxìn yǒu wàixīngrén, yě bùyuàn xiāngxìn yǔzhòu huì shǎnshuò.",
+      "pinyin": "Wǒ nìngyuàn xiāngxìn yǒu wàixīngrén, yě búyuàn xiāngxìn yǔzhòu huì shǎnshuò.",
       "ko": "차라리 외계인이 있다고 믿을지언정, 우주가 깜빡거린다는 건 믿고 싶지 않아요.",
       "note": "단어: 宁愿(nìngyuàn, 차라리 ~하겠다), 闪烁(shǎnshuò, 깜빡이다)\n문법: 宁愿 A 也不 B (B하느니 차라리 A하겠다)\n회화: 자신의 강한 의지나 선택을 표현할 때 아주 유용합니다."
     },
@@ -854,7 +854,7 @@
       "start": 645.0,
       "end": 648.64,
       "zh": "汪教授，你没事吧？要不要吃点东西？",
-      "pinyin": "Wāng jiàoshòu, nǐ méishì ba? Yào bùyào chī diǎn dōngxī?",
+      "pinyin": "Wāng jiàoshòu, nǐ méishì ba? Yào búyào chī diǎn dōngxī?",
       "ko": "왕 교수님, 괜찮으세요? 뭐 좀 드실래요?",
       "note": "단어: 教授(jiàoshòu, 교수), 没事(méishì, 괜찮다)\n문법: ~点(diǎn, 조금/약간)\n회화: '要不要'는 상대방에게 제안하거나 물어볼 때 쓰는 아주 부드러운 표현입니다."
     },
@@ -870,15 +870,15 @@
       "start": 722.08,
       "end": 724.52,
       "zh": "这一定是仪器故障。",
-      "pinyin": "Zhè yīdìng shì yíqì gùzhàng.",
+      "pinyin": "Zhè yídìng shì yíqì gùzhàng.",
       "ko": "이건 분명히 기기 고장일 거예요.",
-      "note": "단어: 仪器(yíqì, 기기/장비), 故障(gùzhàng, 고장)\n문법: 一定(yīdìng, 분명히/틀림없이)\n회화: '一定是'는 강한 추측을 나타낼 때 쓰는 표현입니다."
+      "note": "단어: 仪器(yíqì, 기기/장비), 故障(gùzhàng, 고장)\n문법: 一定(yídìng, 분명히/틀림없이)\n회화: '一定是'는 강한 추측을 나타낼 때 쓰는 표현입니다."
     },
     {
       "start": 758.32,
       "end": 763.44,
       "zh": "不可能，绝对不可能，这不是故障。",
-      "pinyin": "Bù kěnéng, juéduì bù kěnéng, zhè bùshì gùzhàng.",
+      "pinyin": "Bù kěnéng, juéduì bù kěnéng, zhè búshì gùzhàng.",
       "ko": "불가능해요, 절대 불가능해요, 이건 고장이 아니에요.",
       "note": "단어: 绝对(juéduì, 절대)\n문법: 不可能(bù kěnéng, 불가능하다)\n회화: '绝对'를 붙여서 자신의 의견을 강하게 강조할 때 씁니다."
     },
@@ -934,7 +934,7 @@
       "start": 867.36,
       "end": 875.32,
       "zh": "长，短，短，短，短。是申玉菲，她发给我一个网址。",
-      "pinyin": "Cháng, duǎn, duǎn, duǎn, duǎn. Shì Shēn Yùfēi, tā fā gěi wǒ yīgè wǎngzhǐ.",
+      "pinyin": "Cháng, duǎn, duǎn, duǎn, duǎn. Shì Shēn Yùfēi, tā fā gěi wǒ yígè wǎngzhǐ.",
       "ko": "길게, 짧게, 짧게, 짧게, 짧게. 션위페이예요, 그녀가 저한테 웹사이트 주소를 보냈어요.",
       "note": "단어: 长(cháng, 길다), 短(duǎn, 짧다), 网址(wǎngzhǐ, 웹사이트 주소)\n문법: 发给(fāgěi, ~에게 보내다)\n회화: 모스 부호를 읽을 때 '长'과 '短'을 사용합니다."
     },
@@ -942,9 +942,9 @@
       "start": 886.52,
       "end": 889.0,
       "zh": "给我一支笔。",
-      "pinyin": "Gěi wǒ yī zhī bǐ.",
+      "pinyin": "Gěi wǒ yì zhī bǐ.",
       "ko": "펜 하나만 줘요.",
-      "note": "단어: 笔(bǐ, 펜/붓)\n문법: 一支(yī zhī, 펜을 세는 양사)\n회화: '给我'는 물건을 달라고 할 때 쓰는 아주 직접적인 표현입니다."
+      "note": "단어: 笔(bǐ, 펜/붓)\n문법: 一支(yì zhī, 펜을 세는 양사)\n회화: '给我'는 물건을 달라고 할 때 쓰는 아주 직접적인 표현입니다."
     },
     {
       "start": 890.08,
@@ -982,7 +982,7 @@
       "start": 2543.2,
       "end": 2545.0,
       "zh": "我们学校的讲座你去不去？",
-      "pinyin": "Wǒmen xuéxiào de jiǎngzuò nǐ qù bù qù?",
+      "pinyin": "Wǒmen xuéxiào de jiǎngzuò nǐ qù bú qù?",
       "ko": "우리 학교 강연에 갈 거예요, 안 갈 거예요?",
       "note": "단어: 学校(xuéxiào, 학교), 讲座(jiǎngzuò, 강연)\n문법: A不A(갈 거야 안 갈 거야? - 의문문)\n회화: 你去不去？(갈 거야?)"
     },
@@ -1054,7 +1054,7 @@
       "start": 2732.56,
       "end": 2735.52,
       "zh": "我们得脚踏实地，一个实验一个实验地做。",
-      "pinyin": "Wǒmen děi jiǎotàshídì, yīgè shíyàn yīgè shíyàn de zuò.",
+      "pinyin": "Wǒmen děi jiǎotàshídì, yígè shíyàn yígè shíyàn de zuò.",
       "ko": "우리는 발을 땅에 붙이고, 실험 하나하나를 해나가야 해.",
       "note": "단어: 脚踏实地(jiǎotàshídì, 착실하게 하다), 实验(shíyàn, 실험)\n문법: 得(děi, ~해야 한다)"
     },
@@ -1110,7 +1110,7 @@
       "start": 3237.0,
       "end": 3240.5,
       "zh": "就算我有时时间看星星看月亮，也不会想你说的那些哲学问题。",
-      "pinyin": "jiùsuàn wǒ yǒu shíjiān kàn xīngxīng kàn yuèliàng, yě bù huì xiǎng nǐ shuō de nàxiē zhéxué wèntí.",
+      "pinyin": "jiùsuàn wǒ yǒu shíjiān kàn xīngxīng kàn yuèliàng, yě bú huì xiǎng nǐ shuō de nàxiē zhéxué wèntí.",
       "ko": "별과 달을 볼 시간이 있다 해도, 네가 말한 그런 철학적인 문제는 생각 안 할 거야.",
       "note": "단어: 哲学(zhéxué, 철학), 问题(wèntí, 문제)\n문법: 就算~也~ (설령 ~하더라도 ~하다)\n회화: '哲学问题'는 너무 어려우니 '简单的问题(간단한 문제)'로 바꿔 말해보세요."
     },
@@ -1246,7 +1246,7 @@
       "start": 3269.5,
       "end": 3271.5,
       "zh": "不用你赔，再见。",
-      "pinyin": "bùyòng nǐ péi, zàijiàn.",
+      "pinyin": "búyòng nǐ péi, zàijiàn.",
       "ko": "배상 안 해도 돼요, 안녕히 가세요.",
       "note": "단어: 赔(péi, 배상하다/물어주다)\n문법: 不用 + 동사 (~할 필요 없다)\n회화: '不用赔'는 사고 후 상대방에게 배려를 보일 때 쓰는 말입니다."
     },
@@ -1254,7 +1254,7 @@
       "start": 3271.5,
       "end": 3273.5,
       "zh": "你考虑一下吧。",
-      "pinyin": "nǐ kǎolǜ yīxià ba.",
+      "pinyin": "nǐ kǎolǜ yíxià ba.",
       "ko": "한번 고려해보세요.",
       "note": "단어: 考虑(kǎolǜ, 고려하다)\n문법: 동사 + 一下 (잠시 ~해보다)\n회화: '考虑一下'는 제안을 할 때 부드럽게 권유하는 표현입니다."
     },
@@ -1302,7 +1302,7 @@
       "start": 3283.5,
       "end": 3285.5,
       "zh": "王教授，你不是搞这个专业的吧？",
-      "pinyin": "wáng jiàoshòu, nǐ bùshì gǎo zhège zhuānyè de ba?",
+      "pinyin": "wáng jiàoshòu, nǐ búshì gǎo zhège zhuānyè de ba?",
       "ko": "왕 교수님, 이 전공 아니시죠?",
       "note": "단어: 教授(jiàoshòu, 교수), 专业(zhuānyè, 전공)\n문법: ~吧 (상대방의 동의를 구함)\n회화: '搞'는 '하다'나 '종사하다'를 뜻하는 구어체 표현입니다."
     },
@@ -1310,7 +1310,7 @@
       "start": 3285.5,
       "end": 3287.5,
       "zh": "不是。",
-      "pinyin": "bùshì.",
+      "pinyin": "búshì.",
       "ko": "아니요.",
       "note": "회화: 질문에 대한 간단한 부정 대답입니다."
     },
@@ -1326,9 +1326,9 @@
       "start": 3289.5,
       "end": 3291.5,
       "zh": "我大概知道一些。",
-      "pinyin": "wǒ dàgài zhīdào yīxiē.",
+      "pinyin": "wǒ dàgài zhīdào yìxiē.",
       "ko": "대략 조금은 알아요.",
-      "note": "단어: 大概(dàgài, 대략), 一些(yīxiē, 조금)\n회화: '大概知道'는 확실하지 않지만 알고 있을 때 씁니다."
+      "note": "단어: 大概(dàgài, 대략), 一些(yìxiē, 조금)\n회화: '大概知道'는 확실하지 않지만 알고 있을 때 씁니다."
     },
     {
       "start": 3291.5,
@@ -1342,7 +1342,7 @@
       "start": 3293.5,
       "end": 3295.5,
       "zh": "两个美国人在调试一个高精度的卫星接收天线的时候，",
-      "pinyin": "liǎng gè měiguórén zài tiáoshì yī gè gāo jīngdù de wèixīng jiēshōu tiānxiàn de shíhòu,",
+      "pinyin": "liǎng gè měiguórén zài tiáoshì yí gè gāo jīngdù de wèixīng jiēshōu tiānxiàn de shíhòu,",
       "ko": "미국인 두 명이 고정밀 위성 수신 안테나를 조정하던 중에,",
       "note": "단어: 调试(tiáoshì, 조정하다), 高精度(gāo jīngdù, 고정밀), 卫星(wèixīng, 위성), 天线(tiānxiàn, 안테나)\n회화: '调试'는 기계를 세팅할 때 쓰는 전문 용어입니다."
     },
@@ -1398,7 +1398,7 @@
       "start": 3307.5,
       "end": 3309.5,
       "zh": "也可能观测不到什么。",
-      "pinyin": "yě kěnéng guāncè bù dào shénme.",
+      "pinyin": "yě kěnéng guāncè bú dào shénme.",
       "ko": "아무것도 관측하지 못할 수도 있어요.",
       "note": "단어: 观测(guāncè, 관측하다)\n문법: 동사 + 不 + 결과보어 (결과를 얻지 못하다)\n회화: '观测不到'는 과학적 관측이 불가능할 때 씁니다."
     },
@@ -1438,7 +1438,7 @@
       "start": 3317.5,
       "end": 3319.5,
       "zh": "像一张坏掉的电灯一样，",
-      "pinyin": "xiàng yī zhāng huàidiào de diàndēng yīyàng,",
+      "pinyin": "xiàng yì zhāng huàidiào de diàndēng yíyàng,",
       "ko": "고장 난 전등처럼,",
       "note": "단어: 坏掉(huàidiào, 고장 나다), 电灯(diàndēng, 전등)\n문법: 像 ~ 一样 (~처럼)\n회화: '坏掉的电灯'은 고장 난 상태를 비유할 때 씁니다."
     },
@@ -1494,7 +1494,7 @@
       "start": 3331.5,
       "end": 3333.5,
       "zh": "它基本上就是一条直线了。",
-      "pinyin": "tā jīběnshàng jiùshì yī tiáo zhíxiàn le.",
+      "pinyin": "tā jīběnshàng jiùshì yì tiáo zhíxiàn le.",
       "ko": "거의 직선이 됩니다.",
       "note": "단어: 基本上(jīběnshàng, 기본적으로/거의), 直线(zhíxiàn, 직선)\n회화: '基本上'은 대략적인 상태를 말할 때 씁니다."
     },
@@ -1542,7 +1542,7 @@
       "start": 3343.5,
       "end": 3345.5,
       "zh": "那么这条线它就会变成一条红色的线。",
-      "pinyin": "nàme zhè tiáo xiàn tā jiù huì biànchéng yī tiáo hóngsè de xiàn.",
+      "pinyin": "nàme zhè tiáo xiàn tā jiù huì biànchéng yì tiáo hóngsè de xiàn.",
       "ko": "그럼 이 선은 빨간 선으로 변할 겁니다.",
       "note": "단어: 变成(biànchéng, ~로 변하다), 红色(hóngsè, 빨간색)\n문법: 就会 (곧 ~하게 될 것이다)\n회화: '变成'은 상태 변화를 말할 때 씁니다."
     },
@@ -1566,7 +1566,7 @@
       "start": 3349.5,
       "end": 3351.5,
       "zh": "它还是一条绿色的直线。",
-      "pinyin": "tā háishì yī tiáo lǜsè de zhíxiàn.",
+      "pinyin": "tā háishì yì tiáo lǜsè de zhíxiàn.",
       "ko": "그건 여전히 녹색 직선일 겁니다.",
       "note": "단어: 绿色(lǜsè, 녹색), 直线(zhíxiàn, 직선)\n회화: '还是'는 변함없는 상태를 말할 때 씁니다."
     },
@@ -1598,7 +1598,7 @@
       "start": 3357.5,
       "end": 3359.5,
       "zh": "王教授，你是不是疯了？",
-      "pinyin": "wáng jiàoshòu, nǐ shì bùshì fēng le?",
+      "pinyin": "wáng jiàoshòu, nǐ shì búshì fēng le?",
       "ko": "왕 교수님, 미치신 거 아니에요?",
       "note": "단어: 教授(jiàoshòu, 교수), 疯(fēng, 미치다)\n문법: 是不是 (맞나요?)\n회화: '是不是疯了'는 상대방의 말이 황당할 때 씁니다."
     },
@@ -1614,9 +1614,9 @@
       "start": 3361.5,
       "end": 3363.5,
       "zh": "不过没关系，",
-      "pinyin": "bùguò méiguānxì,",
+      "pinyin": "búguò méiguānxì,",
       "ko": "하지만 괜찮아요,",
-      "note": "단어: 不过(bùguò, 하지만), 没关系(méiguānxì, 괜찮다)\n회화: '不过没关系'는 화제를 전환할 때 씁니다."
+      "note": "단어: 不过(búguò, 하지만), 没关系(méiguānxì, 괜찮다)\n회화: '不过没关系'는 화제를 전환할 때 씁니다."
     },
     {
       "start": 3363.5,
@@ -1630,7 +1630,7 @@
       "start": 3365.5,
       "end": 3367.5,
       "zh": "那我们就观测呗，反正也不费什么事。",
-      "pinyin": "nà wǒmen jiù guāncè bei, fǎnzhèng yě bù fèi shénme shì.",
+      "pinyin": "nà wǒmen jiù guāncè bei, fǎnzhèng yě bú fèi shénme shì.",
       "ko": "그럼 우리 관측해 보죠, 어차피 힘든 일도 아니니까요.",
       "note": "단어: 观测(guāncè, 관측하다), 反正(fǎnzhèng, 어차피), 费事(fèishì, 힘든 일)\n문법: ~呗 (가벼운 제안)\n회화: '反正也不费什么事'는 부담 없이 제안할 때 씁니다."
     },
@@ -1646,9 +1646,9 @@
       "start": 3369.5,
       "end": 3371.5,
       "zh": "等到凌晨一点。",
-      "pinyin": "děngdào língchén yī diǎn.",
+      "pinyin": "děngdào língchén yì diǎn.",
       "ko": "새벽 1시까지 기다리죠.",
-      "note": "단어: 凌晨(língchén, 새벽), 一点(yī diǎn, 1시)\n회화: '凌晨一点'은 늦은 밤 시간을 말할 때 씁니다."
+      "note": "단어: 凌晨(língchén, 새벽), 一点(yì diǎn, 1시)\n회화: '凌晨一点'은 늦은 밤 시간을 말할 때 씁니다."
     },
     {
       "start": 3373.5,
@@ -1662,7 +1662,7 @@
       "start": 3375.5,
       "end": 3377.5,
       "zh": "哎，你先坐一下。",
-      "pinyin": "āi, nǐ xiān zuò yīxià.",
+      "pinyin": "āi, nǐ xiān zuò yíxià.",
       "ko": "어이, 먼저 좀 앉아봐요.",
       "note": "단어: 先(xiān, 먼저), 坐(zuò, 앉다)\n문법: 동사 + 一下 (잠시 ~해보다)\n회화: '先坐一下'는 상대방을 배려할 때 씁니다."
     },
@@ -1670,7 +1670,7 @@
       "start": 3377.5,
       "end": 3379.5,
       "zh": "我去设置一下自动存储。",
-      "pinyin": "wǒ qù shèzhì yīxià zìdòng cúnchǔ.",
+      "pinyin": "wǒ qù shèzhì yíxià zìdòng cúnchǔ.",
       "ko": "자동 저장 설정을 좀 하고 올게요.",
       "note": "단어: 设置(shèzhì, 설정하다), 自动(zìdòng, 자동), 存储(cúnchǔ, 저장)\n회화: '设置一下'는 기기 설정을 변경할 때 씁니다."
     },

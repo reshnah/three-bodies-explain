@@ -86,7 +86,7 @@
       "start": 148.2,
       "end": 150.0,
       "zh": "她就像天上的星星一样，",
-      "pinyin": "Tā jiù xiàng tiānshàng de xīngxīng yīyàng,",
+      "pinyin": "Tā jiù xiàng tiānshàng de xīngxīng yíyàng,",
       "ko": "그녀는 마치 하늘의 별 같아서,",
       "note": "단어: 像(xiàng, ~와 같다), 天上(tiānshàng, 하늘 위), 星星(xīngxīng, 별)\n문법: 像 A 一样 (A와 같다)"
     },
@@ -174,9 +174,9 @@
       "start": 185.08,
       "end": 186.44,
       "zh": "我跟你说，他们就是一群",
-      "pinyin": "Wǒ gēn nǐ shuō, tāmen jiùshì yīqún",
+      "pinyin": "Wǒ gēn nǐ shuō, tāmen jiùshì yìqún",
       "ko": "내가 말하는데, 그들은 그냥 한 무리의",
-      "note": "단어: 一群(yīqún, 한 무리의)\n문법: 我跟你说 (내가 말하는데/있잖아)"
+      "note": "단어: 一群(yìqún, 한 무리의)\n문법: 我跟你说 (내가 말하는데/있잖아)"
     },
     {
       "start": 188.2,
@@ -190,7 +190,7 @@
       "start": 192.12,
       "end": 193.52,
       "zh": "他们似乎做过一些调查。",
-      "pinyin": "Tāmen sìhū zuòguò yīxiē diàochá.",
+      "pinyin": "Tāmen sìhū zuòguò yìxiē diàochá.",
       "ko": "그들은 조사를 좀 한 것 같아.",
       "note": "단어: 似乎(sìhū, ~인 것 같다), 调查(diàochá, 조사)\n문법: ~过 (경험을 나타냄)"
     },
@@ -230,7 +230,7 @@
       "start": 591.88,
       "end": 593.0,
       "zh": "又一个结果？",
-      "pinyin": "Yòu yīgè jiéguǒ?",
+      "pinyin": "Yòu yígè jiéguǒ?",
       "ko": "또 다른 결과인가요?",
       "note": "단어: 结果(jiéguǒ, 결과)\n문법: 又(yòu, 또) + 숫자 + 양사 + 명사: 또 ~하다"
     },
@@ -262,7 +262,7 @@
       "start": 613.64,
       "end": 617.0,
       "zh": "在第四次，黑球像受惊的麻雀一样在房间里乱飞。",
-      "pinyin": "Zài dì sì cì, hēi qiú xiàng shòujīng de máquè yīyàng zài fángjiān lǐ luànfēi.",
+      "pinyin": "Zài dì sì cì, hēi qiú xiàng shòujīng de máquè yíyàng zài fángjiān lǐ luànfēi.",
       "ko": "네 번째에서는 검은 공이 놀란 참새처럼 방 안을 어지럽게 날아다녔어요.",
       "note": "단어: 受惊(shòujīng, 놀라다), 麻雀(máquè, 참새), 乱飞(luànfēi, 어지럽게 날다)\n문법: 像~一样: ~처럼 같다"
     },
@@ -310,15 +310,15 @@
       "start": 685.48,
       "end": 693.0,
       "zh": "第一次数据记录在9点07分，第二次数据记录在10点22分，第三次数据记录在10点50分，它们都不一致。",
-      "pinyin": "Dì yī cì shùjù jìlù zài 9 diǎn 07 fēn, dì èr cì shùjù jìlù zài 10 diǎn 22 fēn, dì sān cì shùjù jìlù zài 10 diǎn 50 fēn, tāmen dōu bù yīzhì.",
+      "pinyin": "Dì yī cì shùjù jìlù zài 9 diǎn 07 fēn, dì èr cì shùjù jìlù zài 10 diǎn 22 fēn, dì sān cì shùjù jìlù zài 10 diǎn 50 fēn, tāmen dōu bù yízhì.",
       "ko": "첫 번째 데이터는 9시 7분, 두 번째는 10시 22분, 세 번째는 10시 50분에 기록되었는데, 모두 일치하지 않아요.",
-      "note": "단어: 数据(shùjù, 데이터), 记录(jìlù, 기록하다), 一致(yīzhì, 일치하다)"
+      "note": "단어: 数据(shùjù, 데이터), 记录(jìlù, 기록하다), 一致(yízhì, 일치하다)"
     },
     {
       "start": 695.48,
       "end": 697.0,
       "zh": "它们也和计算结果不一致。",
-      "pinyin": "Tāmen yě hé jìsuàn jiéguǒ bù yīzhì.",
+      "pinyin": "Tāmen yě hé jìsuàn jiéguǒ bù yízhì.",
       "ko": "계산 결과와도 일치하지 않아요.",
       "note": "단어: 计算(jìsuàn, 계산)"
     },
@@ -342,9 +342,9 @@
       "start": 704.6,
       "end": 706.0,
       "zh": "但这本来就是实验的一部分。",
-      "pinyin": "Dàn zhè běnlái jiùshì shíyàn de yībùfèn.",
+      "pinyin": "Dàn zhè běnlái jiùshì shíyàn de yíbùfèn.",
       "ko": "하지만 이건 원래 실험의 일부예요.",
-      "note": "단어: 本来(běnlái, 원래), 一部分(yībùfèn, 일부)"
+      "note": "단어: 本来(běnlái, 원래), 一部分(yíbùfèn, 일부)"
     },
     {
       "start": 706.68,
@@ -358,17 +358,17 @@
       "start": 708.44,
       "end": 710.0,
       "zh": "是啊，对于实验来讲，数据不正常是正常的嘛，对吧？",
-      "pinyin": "Shì a, duìyú shíyàn lái jiǎng, shùjù bù zhèngcháng shì zhèngcháng de ma, duì ba?",
+      "pinyin": "Shì a, duìyú shíyàn lái jiǎng, shùjù bú zhèngcháng shì zhèngcháng de ma, duì ba?",
       "ko": "맞아요, 실험에 있어서 데이터가 비정상인 건 정상인 거죠, 그렇죠?",
-      "note": "단어: 不正常(bù zhèngcháng, 비정상적이다)\n회화: 对吧? (그렇죠?)"
+      "note": "단어: 不正常(bú zhèngcháng, 비정상적이다)\n회화: 对吧? (그렇죠?)"
     },
     {
       "start": 711.68,
       "end": 712.5,
       "zh": "但这次不一样。",
-      "pinyin": "Dàn zhè cì bù yīyàng.",
+      "pinyin": "Dàn zhè cì bù yíyàng.",
       "ko": "하지만 이번엔 달라요.",
-      "note": "단어: 不一样(bù yīyàng, 다르다)"
+      "note": "단어: 不一样(bù yíyàng, 다르다)"
     },
     {
       "start": 714.24,
@@ -382,7 +382,7 @@
       "start": 715.48,
       "end": 720.0,
       "zh": "如果第四次，黑球像麻雀一样飞来飞去，然后第五次，黑球飞出了太阳系。",
-      "pinyin": "Rúguǒ dì sì cì, hēi qiú xiàng máquè yīyàng fēi lái fēi qù, ránhòu dì wǔ cì, hēi qiú fēi chūle tàiyángxì.",
+      "pinyin": "Rúguǒ dì sì cì, hēi qiú xiàng máquè yíyàng fēi lái fēi qù, ránhòu dì wǔ cì, hēi qiú fēi chūle tàiyángxì.",
       "ko": "만약 네 번째에 검은 공이 참새처럼 날아다니고, 다섯 번째에 태양계 밖으로 날아갔다면요.",
       "note": "단어: 飞来飞去(fēi lái fēi qù, 이리저리 날아다니다)\n문법: 像~一样: ~처럼 같다"
     },
@@ -398,9 +398,9 @@
       "start": 725.6,
       "end": 728.0,
       "zh": "我研究应用物理的，对于这些，我不太懂。",
-      "pinyin": "Wǒ yánjiū yìngyòng wùlǐ de, duìyú zhèxiē, wǒ bù tài dǒng.",
+      "pinyin": "Wǒ yánjiū yìngyòng wùlǐ de, duìyú zhèxiē, wǒ bú tài dǒng.",
       "ko": "저는 응용 물리를 연구해서 이런 건 잘 몰라요.",
-      "note": "단어: 应用物理(yìngyòng wùlǐ, 응용 물리학), 不太懂(bù tài dǒng, 잘 모르다)"
+      "note": "단어: 应用物理(yìngyòng wùlǐ, 응용 물리학), 不太懂(bú tài dǒng, 잘 모르다)"
     },
     {
       "start": 728.36,
@@ -542,17 +542,17 @@
       "start": 771.2,
       "end": 772.5,
       "zh": "数据和杨冬的一模一样。",
-      "pinyin": "Shùjù hé Yáng Dōng de yīmúyīyàng.",
+      "pinyin": "Shùjù hé Yáng Dōng de yìmúyíyàng.",
       "ko": "데이터가 양동의 것과 완전히 똑같아요.",
-      "note": "단어: 一模一样(yīmúyīyàng, 완전히 똑같다)"
+      "note": "단어: 一模一样(yìmúyíyàng, 완전히 똑같다)"
     },
     {
       "start": 774.28,
       "end": 775.5,
       "zh": "那一定是时间打错了。",
-      "pinyin": "Nà yīdìng shì shíjiān dǎ cuòle.",
+      "pinyin": "Nà yídìng shì shíjiān dǎ cuòle.",
       "ko": "그럼 시간을 잘못 입력한 게 분명해요.",
-      "note": "단어: 一定(yīdìng, 분명히), 打错(dǎ cuò, 잘못 입력하다)"
+      "note": "단어: 一定(yídìng, 분명히), 打错(dǎ cuò, 잘못 입력하다)"
     },
     {
       "start": 782.88,
@@ -670,7 +670,7 @@
       "start": 819.04,
       "end": 820.5,
       "zh": "会是一场巨大灾难。",
-      "pinyin": "huì shì yī chǎng jùdà zāinàn.",
+      "pinyin": "huì shì yì chǎng jùdà zāinàn.",
       "ko": "엄청난 재앙이 될 거예요.",
       "note": "단어: 巨大(jùdà, 거대하다), 灾难(zāinàn, 재앙)"
     },
@@ -686,7 +686,7 @@
       "start": 824.6,
       "end": 827.5,
       "zh": "它需要有一种执着的宗教信仰。",
-      "pinyin": "tā xūyào yǒu yī zhǒng zhízhuó de zōngjiào xìnyǎng.",
+      "pinyin": "tā xūyào yǒu yì zhǒng zhízhuó de zōngjiào xìnyǎng.",
       "ko": "집요한 종교적 신념이 필요해요.",
       "note": "단어: 执着(zhízhuó, 집요하다), 宗教(zōngjiào, 종교), 信仰(xìnyǎng, 신념)"
     },
@@ -726,7 +726,7 @@
       "start": 851.8,
       "end": 853.0,
       "zh": "就给人一点希望嘛。",
-      "pinyin": "jiù gěi rén yīdiǎn xīwàng ma.",
+      "pinyin": "jiù gěi rén yìdiǎn xīwàng ma.",
       "ko": "사람들에게 희망을 주는 거죠.",
       "note": "단어: 希望(xīwàng, 희망)"
     },
@@ -750,9 +750,9 @@
       "start": 867.24,
       "end": 868.5,
       "zh": "我一直觉得我好像",
-      "pinyin": "Wǒ yīzhí juéde wǒ hǎoxiàng",
+      "pinyin": "Wǒ yìzhí juéde wǒ hǎoxiàng",
       "ko": "저는 항상 제가",
-      "note": "단어: 一直(yīzhí, 항상), 好像(hǎoxiàng, ~인 것 같다)"
+      "note": "단어: 一直(yìzhí, 항상), 好像(hǎoxiàng, ~인 것 같다)"
     },
     {
       "start": 870.36,
@@ -806,17 +806,17 @@
       "start": 923.68,
       "end": 925.5,
       "zh": "数据一模一样，",
-      "pinyin": "Shùjù yīmúyīyàng,",
+      "pinyin": "Shùjù yìmúyíyàng,",
       "ko": "데이터가 완전히 똑같아요,",
-      "note": "단어: 数据(shùjù, 데이터), 一模一样(yīmúyīyàng, 완전히 똑같다)"
+      "note": "단어: 数据(shùjù, 데이터), 一模一样(yìmúyíyàng, 완전히 똑같다)"
     },
     {
       "start": 925.88,
       "end": 927.5,
       "zh": "那一定是时间打错了。",
-      "pinyin": "nà yīdìng shì shíjiān dǎ cuòle.",
+      "pinyin": "nà yídìng shì shíjiān dǎ cuòle.",
       "ko": "그럼 시간을 잘못 입력한 게 분명해요.",
-      "note": "단어: 一定(yīdìng, 분명히), 打错(dǎ cuò, 잘못 입력하다)"
+      "note": "단어: 一定(yídìng, 분명히), 打错(dǎ cuò, 잘못 입력하다)"
     },
     {
       "start": 929.4,
@@ -854,9 +854,9 @@
       "start": 932.88,
       "end": 933.59,
       "zh": "复印文件时间怎么可能会不一样呢？",
-      "pinyin": "fùyìn wénjiàn shíjiàn zěnme kěnéng huì bù yīyàng ne?",
+      "pinyin": "fùyìn wénjiàn shíjiàn zěnme kěnéng huì bù yíyàng ne?",
       "ko": "복사한 문서의 시간이 어떻게 다를 수 있죠?",
-      "note": "단어: 文件(wénjiàn, 문서), 不一样(bù yīyàng, 다르다)"
+      "note": "단어: 文件(wénjiàn, 문서), 不一样(bù yíyàng, 다르다)"
     },
     {
       "start": 933.64,
@@ -1030,7 +1030,7 @@
       "start": 1207.44,
       "end": 1209.2,
       "zh": "在这个地方，能有这么大一个院子，",
-      "pinyin": "Zài zhège dìfāng, néng yǒu zhème dà yīgè yuànzi,",
+      "pinyin": "Zài zhège dìfāng, néng yǒu zhème dà yígè yuànzi,",
       "ko": "이런 곳에 이렇게 큰 마당이 있다니,",
       "note": "단어: 地方(dìfāng, 곳/장소), 院子(yuànzi, 마당/뜰)\n문법: 这么 + 형용사: 이렇게 ~하다"
     },
@@ -1038,7 +1038,7 @@
       "start": 1210.04,
       "end": 1211.6,
       "zh": "主人一定不是一个普通人吧。",
-      "pinyin": "zhǔrén yīdìng bùshì yīgè pǔtōng rén ba.",
+      "pinyin": "zhǔrén yídìng búshì yígè pǔtōng rén ba.",
       "ko": "주인은 분명 평범한 사람이 아니겠죠.",
       "note": "단어: 主人(zhǔrén, 주인), 普通人(pǔtōng rén, 평범한 사람)\n문법: 一定: 분명히/틀림없이, ~吧: ~겠지? (추측)"
     },
@@ -1046,7 +1046,7 @@
       "start": 1212.44,
       "end": 1216.6,
       "zh": "这是我们一位会员的私宅，提供出来跟我们做交流。",
-      "pinyin": "Zhè shì wǒmen yī wèi huìyuán de sīzhái, tígōng chūlái gēn wǒmen zuò jiāoliú.",
+      "pinyin": "Zhè shì wǒmen yí wèi huìyuán de sīzhái, tígōng chūlái gēn wǒmen zuò jiāoliú.",
       "ko": "이곳은 우리 회원 한 분의 사택인데, 우리와 교류하려고 제공해 주셨어요.",
       "note": "단어: 会员(huìyuán, 회원), 私宅(sīzhái, 사택/개인 주택), 交流(jiāoliú, 교류하다)\n문법: 跟 + 대상 + 동사: ~와 ~하다"
     },
@@ -1126,7 +1126,7 @@
       "start": 1334.24,
       "end": 1339.6,
       "zh": "假设有一名神枪手，在一个靶子上，每隔10厘米打出一个洞。",
-      "pinyin": "Jiǎshè yǒu yī míng shénqiāngshǒu, zài yīgè bǎzi shàng, měi gé 10 límǐ dǎ chū yīgè dòng.",
+      "pinyin": "Jiǎshè yǒu yì míng shénqiāngshǒu, zài yígè bǎzi shàng, měi gé 10 límǐ dǎ chū yígè dòng.",
       "ko": "한 명의 명사수가 있다고 가정해 봅시다. 과녁에 10cm 간격으로 구멍을 뚫는 거죠.",
       "note": "단어: 神枪手(shénqiāngshǒu, 명사수), 靶子(bǎzi, 과녁), 厘米(límǐ, 센티미터), 洞(dòng, 구멍)\n문법: 每 + 시간/거리: 매 ~마다"
     },
@@ -1134,7 +1134,7 @@
       "start": 1341.24,
       "end": 1344.6,
       "zh": "设想这个靶子上生活着一种二维智能生物。",
-      "pinyin": "Shèxiǎng zhège bǎzi shàng shēnghuózhe yī zhǒng èrwéi zhìnéng shēngwù.",
+      "pinyin": "Shèxiǎng zhège bǎzi shàng shēnghuózhe yì zhǒng èrwéi zhìnéng shēngwù.",
       "ko": "이 과녁 위에 2차원 지능 생명체가 살고 있다고 상상해 보세요.",
       "note": "단어: 设想(shèxiǎng, 상상하다), 二维(èrwéi, 2차원), 智能(zhìnéng, 지능), 生物(shēngwù, 생물)"
     },
@@ -1142,7 +1142,7 @@
       "start": 1349.24,
       "end": 1355.6,
       "zh": "他们中的科学家，在对自己的宇宙进行观察后，发现了一个伟大的定律。",
-      "pinyin": "Tāmen zhōng de kēxuéjiā, zài duì zìjǐ de yǔzhòu jìnxíng guānchá hòu, fāxiànle yīgè wěidà de dìnglǜ.",
+      "pinyin": "Tāmen zhōng de kēxuéjiā, zài duì zìjǐ de yǔzhòu jìnxíng guānchá hòu, fāxiànle yígè wěidà de dìnglǜ.",
       "ko": "그들 중 과학자가 자신의 우주를 관찰한 후, 위대한 법칙 하나를 발견했어요.",
       "note": "단어: 科学家(kēxuéjiā, 과학자), 宇宙(yǔzhòu, 우주), 观察(guānchá, 관찰하다), 定律(dìnglǜ, 법칙)\n문법: ~后: ~한 후에"
     },
@@ -1150,7 +1150,7 @@
       "start": 1358.24,
       "end": 1401.2,
       "zh": "每隔10厘米单位，必然会有一个洞。",
-      "pinyin": "Měi gé 10 límǐ dānwèi, bìrán huì yǒu yīgè dòng.",
+      "pinyin": "Měi gé 10 límǐ dānwèi, bìrán huì yǒu yígè dòng.",
       "ko": "10cm 단위마다 반드시 구멍이 하나 있을 것이다.",
       "note": "단어: 单位(dānwèi, 단위), 必然(bìrán, 필연적으로/반드시)"
     },
@@ -1158,9 +1158,9 @@
       "start": 1405.24,
       "end": 1410.67,
       "zh": "他们把这个神枪手一时兴起的随意行为，看成自己宇宙中的铁律。",
-      "pinyin": "Tāmen bǎ zhège shénqiāngshǒu yīshí xìngqǐ de suíyì xíngwéi, kànchéng zìjǐ yǔzhòu zhōng de tiělǜ.",
+      "pinyin": "Tāmen bǎ zhège shénqiāngshǒu yìshí xìngqǐ de suíyì xíngwéi, kànchéng zìjǐ yǔzhòu zhōng de tiělǜ.",
       "ko": "그들은 이 명사수가 일시적인 기분으로 한 행동을 자신들 우주의 철칙으로 여겼죠.",
-      "note": "단어: 一时兴起(yīshí xìngqǐ, 일시적인 기분으로), 随意(suíyì, 마음대로), 铁律(tiělǜ, 철칙)\n문법: 把 + 목적어 + 동사: 목적어를 ~하다"
+      "note": "단어: 一时兴起(yìshí xìngqǐ, 일시적인 기분으로), 随意(suíyì, 마음대로), 铁律(tiělǜ, 철칙)\n문법: 把 + 목적어 + 동사: 목적어를 ~하다"
     },
     {
       "start": 1410.72,
@@ -1190,7 +1190,7 @@
       "start": 1417.16,
       "end": 1418.4,
       "zh": "更像是一种仪式。",
-      "pinyin": "gèng xiàng shì yī zhǒng yíshì.",
+      "pinyin": "gèng xiàng shì yì zhǒng yíshì.",
       "ko": "오히려 일종의 의식에 가깝죠.",
       "note": "단어: 仪式(yíshì, 의식)\n문법: 更(gèng, 더욱) + 像(xiàng, ~같다)"
     },
@@ -1198,7 +1198,7 @@
       "start": 1420.56,
       "end": 1423.92,
       "zh": "一种对科学边界进行无限探索的仪式。",
-      "pinyin": "yī zhǒng duì kēxué biānjiè jìnxíng wúxiàn tànsuǒ de yíshì.",
+      "pinyin": "yì zhǒng duì kēxué biānjiè jìnxíng wúxiàn tànsuǒ de yíshì.",
       "ko": "과학의 경계에 대한 무한한 탐색이라는 의식 말입니다.",
       "note": "단어: 边界(biānjiè, 경계), 无限(wúxiàn, 무한), 探索(tànsuǒ, 탐색)"
     },
@@ -1302,9 +1302,9 @@
       "start": 1520.0,
       "end": 1522.0,
       "zh": "发现了一切，",
-      "pinyin": "fāxiàn le yīqiè,",
+      "pinyin": "fāxiàn le yíqiè,",
       "ko": "모든 것을 발견하고도,",
-      "note": "단어: 发现(fāxiàn, 발견하다), 一切(yīqiè, 모든 것)"
+      "note": "단어: 发现(fāxiàn, 발견하다), 一切(yíqiè, 모든 것)"
     },
     {
       "start": 1522.0,
@@ -1358,7 +1358,7 @@
       "start": 1534.0,
       "end": 1536.0,
       "zh": "我也不会接受，",
-      "pinyin": "wǒ yě bù huì jiēshòu,",
+      "pinyin": "wǒ yě bú huì jiēshòu,",
       "ko": "받아들이지 않을 겁니다,",
       "note": "단어: 接受(jiēshòu, 받아들이다)"
     },
@@ -1446,7 +1446,7 @@
       "start": 1858.0,
       "end": 1858.88,
       "zh": "不客气。",
-      "pinyin": "Bù kèqì.",
+      "pinyin": "Bú kèqì.",
       "ko": "천만에요.",
       "note": "회화: '감사합니다'에 대한 대답으로 씁니다."
     },
@@ -1502,7 +1502,7 @@
       "start": 1957.92,
       "end": 1959.52,
       "zh": "我让你帮我洗那一卷照片。",
-      "pinyin": "Wǒ ràng nǐ bāng wǒ xǐ nà yī juǎn zhàopiàn.",
+      "pinyin": "Wǒ ràng nǐ bāng wǒ xǐ nà yì juǎn zhàopiàn.",
       "ko": "내가 너한테 그 필름 한 롤 인화해달라고 했잖아.",
       "note": "단어: 卷(juǎn, 롤/권), 照片(zhàopiàn, 사진)\n문법: 让 + 대상 + 동사 (~에게 ~하게 시키다)"
     },
@@ -1510,7 +1510,7 @@
       "start": 1959.72,
       "end": 2001.12,
       "zh": "你机器是不是有什么问题啊？",
-      "pinyin": "Nǐ jīqì shì bùshì yǒu shé me wèntí a?",
+      "pinyin": "Nǐ jīqì shì búshì yǒu shé me wèntí a?",
       "ko": "너 기계에 무슨 문제 있는 거 아니야?",
       "note": "문법: 是不是 (~인 거 아니야?) 확인 질문\n단어: 机器(jīqì, 기계), 问题(wèntí, 문제)"
     },
@@ -1542,7 +1542,7 @@
       "start": 2008.0,
       "end": 2009.48,
       "zh": "是不是你底片的事儿啊？",
-      "pinyin": "Shì bùshì nǐ dǐpiàn de shì er a?",
+      "pinyin": "Shì búshì nǐ dǐpiàn de shì er a?",
       "ko": "혹시 네 필름 문제 아니야?",
       "note": "단어: 底片(dǐpiàn, 필름/네거티브)"
     },
@@ -1598,7 +1598,7 @@
       "start": 2022.8,
       "end": 2024.4,
       "zh": "会不会是调色器失灵了？",
-      "pinyin": "Huì bù huì shì tiáosèqì shīlíng le?",
+      "pinyin": "Huì bú huì shì tiáosèqì shīlíng le?",
       "ko": "혹시 색 조절기가 고장 난 거 아니야?",
       "note": "단어: 失灵(shīlíng, 고장 나다/작동 안 하다)"
     },
@@ -1638,7 +1638,7 @@
       "start": 2032.0,
       "end": 2032.6,
       "zh": "不对啊。",
-      "pinyin": "Bùduì a.",
+      "pinyin": "Búduì a.",
       "ko": "이상한데.",
       "note": "회화: 뭔가 틀렸거나 이상할 때 씁니다."
     },
@@ -1678,7 +1678,7 @@
       "start": 2045.0,
       "end": 2046.0,
       "zh": "不对啊。",
-      "pinyin": "Bùduì a.",
+      "pinyin": "Búduì a.",
       "ko": "이상한데.",
       "note": "회화: 다시 한번 의문이 들 때 씁니다."
     },
@@ -1702,7 +1702,7 @@
       "start": 2050.0,
       "end": 2051.4,
       "zh": "我先研究一下，不跟你说了啊。",
-      "pinyin": "Wǒ xiān yánjiū yīxià, bù gēn nǐ shuō le a.",
+      "pinyin": "Wǒ xiān yánjiū yíxià, bù gēn nǐ shuō le a.",
       "ko": "내가 먼저 연구해볼게, 나중에 얘기하자.",
       "note": "문법: 先 + 동사 (먼저 ~하다)\n회화: 통화를 끊을 때 씁니다."
     }

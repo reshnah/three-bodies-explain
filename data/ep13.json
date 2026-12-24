@@ -102,7 +102,7 @@
       "start": 536.5,
       "end": 537.1,
       "zh": "稍等一下。",
-      "pinyin": "shāo děng yīxià.",
+      "pinyin": "shāo děng yíxià.",
       "ko": "잠시만 기다려주세요.",
       "note": "단어: 稍等(shāo děng, 잠시 기다리다)\n회화: 전화를 잠시 대기시킬 때 쓰는 필수 표현입니다."
     },
@@ -118,7 +118,7 @@
       "start": 539.6,
       "end": 541.7,
       "zh": "你就不能雇一个接线员吗？",
-      "pinyin": "nǐ jiù bùnéng gù yīgè jiēxiànyuán ma?",
+      "pinyin": "nǐ jiù bùnéng gù yígè jiēxiànyuán ma?",
       "ko": "전화 받는 사람 한 명 고용할 수 없나요?",
       "note": "단어: 雇(gù, 고용하다), 接线员(jiēxiànyuán, 전화 교환원)\n문법: 就(jiù)는 '그냥/바로'라는 어감을 더합니다."
     },
@@ -198,7 +198,7 @@
       "start": 568.72,
       "end": 570.32,
       "zh": "每一个人都有潜力，在三体研究上带来突破。",
-      "pinyin": "měi yīgè rén dōu yǒu qiánlì, zài sāntǐ yánjiū shàng dàilái tūpò.",
+      "pinyin": "měi yígè rén dōu yǒu qiánlì, zài sāntǐ yánjiū shàng dàilái tūpò.",
       "ko": "모두 삼체 연구에 돌파구를 가져올 잠재력이 있었어요.",
       "note": "단어: 潜力(qiánlì, 잠재력), 突破(tūpò, 돌파구)"
     },
@@ -278,7 +278,7 @@
       "start": 587.48,
       "end": 588.55,
       "zh": "在表面上，我们是在一起的。",
-      "pinyin": "zài biǎomiàn shàng, wǒmen shì zài yīqǐ de.",
+      "pinyin": "zài biǎomiàn shàng, wǒmen shì zài yìqǐ de.",
       "ko": "표면적으로는 우리는 같은 편이죠.",
       "note": "단어: 表面(biǎomiàn, 표면)"
     },
@@ -318,7 +318,7 @@
       "start": 594.4,
       "end": 596.0,
       "zh": "你们一直借着主的力量在反对人类。",
-      "pinyin": "nǐmen yīzhí jièzhe zhǔ de lìliàng zài fǎnduì rénlèi.",
+      "pinyin": "nǐmen yìzhí jièzhe zhǔ de lìliàng zài fǎnduì rénlèi.",
       "ko": "당신들은 계속 주님의 힘을 빌려 인류를 반대하고 있어요.",
       "note": "단어: 借着(jièzhe, ~을 빌려), 反对(fǎnduì, 반대하다)"
     },
@@ -398,7 +398,7 @@
       "start": 623.96,
       "end": 624.72,
       "zh": "难道不是指挥官造成的吗？",
-      "pinyin": "nándào bùshì zhǐhuīguān zàochéng de ma?",
+      "pinyin": "nándào búshì zhǐhuīguān zàochéng de ma?",
       "ko": "지휘관이 초래한 일이 아니었나요?",
       "note": "문법: 难道(nándào) ~吗: 설마 ~인가요?"
     },
@@ -406,7 +406,7 @@
       "start": 1215.64,
       "end": 1219.6,
       "zh": "叶文洁，现在我给你一个机会。",
-      "pinyin": "Yè Wénjié, xiànzài wǒ gěi nǐ yīgè jīhuì.",
+      "pinyin": "Yè Wénjié, xiànzài wǒ gěi nǐ yígè jīhuì.",
       "ko": "예문결 씨, 지금 당신에게 기회를 하나 주겠습니다.",
       "note": "단어: 机会(jīhuì, 기회)\n문법: 给 + 사람 + 사물 (~에게 ~을 주다)\n회화: '기회를 주다'는 '给机会'라고 해요."
     },
@@ -414,7 +414,7 @@
       "start": 1220.32,
       "end": 1222.48,
       "zh": "这是一个国防科研基地。",
-      "pinyin": "Zhè shì yīgè guófáng kēyán jīdì.",
+      "pinyin": "Zhè shì yígè guófáng kēyán jīdì.",
       "ko": "이곳은 국방 과학 연구 기지입니다.",
       "note": "단어: 国防(guófáng, 국방), 科研(kēyán, 과학연구), 基地(jīdì, 기지)\n회화: '이것은 ~이다'는 '这是~' 패턴을 써요."
     },
@@ -502,17 +502,17 @@
       "start": 1271.6,
       "end": 1274.4,
       "zh": "所以以你们的情况，一旦进了这里，",
-      "pinyin": "Suǒyǐ yǐ nǐmen de qíngkuàng, yīdàn jìnle zhèlǐ,",
+      "pinyin": "Suǒyǐ yǐ nǐmen de qíngkuàng, yídàn jìnle zhèlǐ,",
       "ko": "그러니 당신들의 상황상, 일단 이곳에 들어오면,",
-      "note": "단어: 一旦(yīdàn, 일단/만약)\n문법: 一旦~, 就~(일단 ~하면, ~하게 된다)\n회화: '이곳에 들어오다'는 '进这里'라고 해요."
+      "note": "단어: 一旦(yídàn, 일단/만약)\n문법: 一旦~, 就~(일단 ~하면, ~하게 된다)\n회화: '이곳에 들어오다'는 '进这里'라고 해요."
     },
     {
       "start": 1274.8,
       "end": 1276.8,
       "zh": "可能一辈子都出不来了。",
-      "pinyin": "Kěnéng yībèizi dōu chū bù láile.",
+      "pinyin": "Kěnéng yíbèizi dōu chū bù láile.",
       "ko": "평생 나가지 못할 수도 있습니다.",
-      "note": "단어: 一辈子(yībèizi, 평생)\n문법: ~不了(할 수 없다)\n회화: '평생'은 '一辈子'라고 해요."
+      "note": "단어: 一辈子(yíbèizi, 평생)\n문법: ~不了(할 수 없다)\n회화: '평생'은 '一辈子'라고 해요."
     },
     {
       "start": 1286.8,
@@ -582,7 +582,7 @@
       "start": 1318.8,
       "end": 1320.6,
       "zh": "我愿意在这待一辈子。",
-      "pinyin": "Wǒ yuànyì zài zhè dāi yībèizi.",
+      "pinyin": "Wǒ yuànyì zài zhè dāi yíbèizi.",
       "ko": "저는 이곳에서 평생 머물 의향이 있습니다.",
       "note": "단어: 愿意(yuànyì, ~할 의향이 있다), 待(dāi, 머무르다)\n문법: 一辈子(평생)\n회화: '평생 머물다'는 '待一辈子'라고 해요."
     },
@@ -622,9 +622,9 @@
       "start": 1391.12,
       "end": 1393.28,
       "zh": "我们从来没达成过一致。",
-      "pinyin": "wǒmen cónglái méi dáchéngguò yīzhì.",
+      "pinyin": "wǒmen cónglái méi dáchéngguò yízhì.",
       "ko": "우리는 한 번도 의견이 일치한 적이 없었죠.",
-      "note": "단어: 从来(cónglái, 지금까지/항상), 一致(yīzhì, 일치)\n문법: 没+동사+过: ~한 적이 없다"
+      "note": "단어: 从来(cónglái, 지금까지/항상), 一致(yízhì, 일치)\n문법: 没+동사+过: ~한 적이 없다"
     },
     {
       "start": 1398.28,
@@ -710,7 +710,7 @@
       "start": 1476.56,
       "end": 1478.52,
       "zh": "不用，我自己来就行。",
-      "pinyin": "bùyòng, wǒ zìjǐ lái jiùxíng.",
+      "pinyin": "búyòng, wǒ zìjǐ lái jiùxíng.",
       "ko": "아니에요, 제가 직접 하면 돼요.",
       "note": "회화: '제가 할게요'라고 정중히 거절할 때 쓰는 표현입니다."
     },
@@ -742,7 +742,7 @@
       "start": 1546.48,
       "end": 1548.28,
       "zh": "我给你一个机会。",
-      "pinyin": "wǒ gěi nǐ yīgè jīhuì.",
+      "pinyin": "wǒ gěi nǐ yígè jīhuì.",
       "ko": "당신에게 기회를 주겠습니다.",
       "note": "단어: 机会(jīhuì, 기회)"
     },
@@ -750,7 +750,7 @@
       "start": 1550.2,
       "end": 1552.04,
       "zh": "这是一个国防科研基地。",
-      "pinyin": "zhè shì yīgè guófáng kēyán jīdì.",
+      "pinyin": "zhè shì yígè guófáng kēyán jīdì.",
       "ko": "이곳은 국방 과학 연구 기지입니다.",
       "note": "단어: 国防(guófáng, 국방), 科研(kēyán, 과학연구), 基地(jīdì, 기지)"
     },
@@ -862,17 +862,17 @@
       "start": 2004.48,
       "end": 2006.6,
       "zh": "一旦进了这里，",
-      "pinyin": "yīdàn jìnle zhèlǐ,",
+      "pinyin": "yídàn jìnle zhèlǐ,",
       "ko": "일단 이곳에 들어오면,",
-      "note": "단어: 一旦(yīdàn, 일단/한번 ~하면)"
+      "note": "단어: 一旦(yídàn, 일단/한번 ~하면)"
     },
     {
       "start": 2006.6,
       "end": 2008.48,
       "zh": "可能一辈子都出不来了。",
-      "pinyin": "kěnéng yībèizi dōu chū bùláile.",
+      "pinyin": "kěnéng yíbèizi dōu chū bùláile.",
       "ko": "평생 나가지 못할 수도 있습니다.",
-      "note": "단어: 一辈子(yībèizi, 평생)"
+      "note": "단어: 一辈子(yíbèizi, 평생)"
     },
     {
       "start": 2017.0,
@@ -950,7 +950,7 @@
       "start": 2049.2,
       "end": 2051.0,
       "zh": "我愿意在这待一辈子。",
-      "pinyin": "wǒ yuànyì zài zhè dāi yībèizi.",
+      "pinyin": "wǒ yuànyì zài zhè dāi yíbèizi.",
       "ko": "저는 이곳에서 평생 머물 의향이 있습니다.",
       "note": "단어: 愿意(yuànyì, ~할 의향이 있다), 待(dāi, 머무르다)"
     },
@@ -982,7 +982,7 @@
       "start": 2375.68,
       "end": 2379.96,
       "zh": "那里有一个巨大的天线，还有一个巨大的电场。",
-      "pinyin": "Nàlǐ yǒu yīgè jùdà de tiānxiàn, hái yǒu yīgè jùdà de diànchǎng.",
+      "pinyin": "Nàlǐ yǒu yígè jùdà de tiānxiàn, hái yǒu yígè jùdà de diànchǎng.",
       "ko": "거기엔 거대한 안테나가 있었고, 거대한 전기장도 있었죠.",
       "note": "단어: 巨大(jùdà, 거대하다), 天线(tiānxiàn, 안테나)\n문법: 有 A, 还有 B(A가 있고, B도 있다)\n회화: '巨大'는 크기나 규모가 아주 클 때 강조해서 써요."
     },
@@ -990,7 +990,7 @@
       "start": 2380.64,
       "end": 2384.88,
       "zh": "红岸基地当时有那么高的保密级别，是不是限制也很多？",
-      "pinyin": "Hóng'àn jīdì dāngshí yǒu nàme gāo de bǎomì jíbié, shì bùshì xiànzhì yě hěnduō?",
+      "pinyin": "Hóng'àn jīdì dāngshí yǒu nàme gāo de bǎomì jíbié, shì búshì xiànzhì yě hěnduō?",
       "ko": "홍안 기지는 당시 보안 등급이 그렇게 높았는데, 제한 사항도 많았나요?",
       "note": "단어: 保密(bǎomì, 보안을 유지하다), 级别(jíbié, 등급)\n문법: 是不是~?(~인가요? 확인 질문)\n회화: '保密'는 비밀을 지켜야 할 때 꼭 쓰는 단어예요."
     },
@@ -998,7 +998,7 @@
       "start": 2385.28,
       "end": 2389.68,
       "zh": "那些限制，都是一些必要的操作。",
-      "pinyin": "Nàxiē xiànzhì, dōu shì yīxiē bìyào de cāozuò.",
+      "pinyin": "Nàxiē xiànzhì, dōu shì yìxiē bìyào de cāozuò.",
       "ko": "그 제한들은 모두 필요한 조치였어요.",
       "note": "단어: 限制(xiànzhì, 제한), 必要(bìyào, 필요하다)\n문법: A 都是 B(A는 모두 B이다)\n회화: '必要'는 '필수적이다'라는 뜻으로 격식 있는 자리에서도 써요."
     },
@@ -1006,7 +1006,7 @@
       "start": 2390.08,
       "end": 2398.0,
       "zh": "比如请假机制，每一次外出的审批流程，对我也没有什么太大影响。",
-      "pinyin": "Bǐrú qǐngjià jīzhì, měi yīcì wàichū de shěnpī liúchéng, duì wǒ yě méiyǒu shé me tài dà yǐngxiǎng.",
+      "pinyin": "Bǐrú qǐngjià jīzhì, měi yícì wàichū de shěnpī liúchéng, duì wǒ yě méiyǒu shé me tài dà yǐngxiǎng.",
       "ko": "예를 들어 휴가 제도나 매번 외출할 때의 승인 절차 같은 것들이 저에게 큰 영향은 없었어요.",
       "note": "단어: 请假(qǐngjià, 휴가를 신청하다), 影响(yǐngxiǎng, 영향)\n문법: 对~没有影响(~에게 영향이 없다)\n회화: '请假'는 회사나 학교에서 빠질 때 쓰는 필수 단어예요."
     },
@@ -1046,7 +1046,7 @@
       "start": 2449.28,
       "end": 2452.64,
       "zh": "嗯，所有设备要再检查一遍。",
-      "pinyin": "Ń, suǒyǒu shèbèi yào zài jiǎnchá yībiàn.",
+      "pinyin": "Ń, suǒyǒu shèbèi yào zài jiǎnchá yíbiàn.",
       "ko": "네, 모든 장비를 다시 한번 점검해야 해서요.",
       "note": "단어: 设备(shèbèi, 장비), 检查(jiǎnchá, 점검하다)\n문법: 再 + 동사(다시 ~하다)\n회화: '检查一遍'은 '한 번 훑어보다/점검하다'는 뜻이에요."
     },
@@ -1134,7 +1134,7 @@
       "start": 2545.8,
       "end": 2549.2,
       "zh": "我想投身于时代，做一些实际的贡献。",
-      "pinyin": "Wǒ xiǎng tóushēn yú shídài, zuò yīxiē shíjì de gòngxiàn.",
+      "pinyin": "Wǒ xiǎng tóushēn yú shídài, zuò yìxiē shíjì de gòngxiàn.",
       "ko": "시대에 몸담아 실질적인 기여를 하고 싶습니다.",
       "note": "단어: 投身(tóushēn, 몸담다/헌신하다), 贡献(gòngxiàn, 기여)\n문법: ~于(~에)\n회화: '投身于'는 자신의 열정을 바칠 때 쓰는 멋진 표현이에요."
     },
@@ -1150,7 +1150,7 @@
       "start": 2554.4,
       "end": 2559.6,
       "zh": "发现自然规律，难道不是对时代最大的贡献吗？",
-      "pinyin": "Fāxiàn zìrán guīlǜ, nándào bùshì duì shídài zuìdà de gòngxiàn ma?",
+      "pinyin": "Fāxiàn zìrán guīlǜ, nándào búshì duì shídài zuìdà de gòngxiàn ma?",
       "ko": "자연의 법칙을 발견하는 것이, 시대에 대한 가장 큰 기여가 아닐까요?",
       "note": "단어: 自然规律(zìrán guīlǜ, 자연 법칙), 难道(nándào, 설마 ~인가?)\n문법: 难道不是~吗?(설마 ~가 아니겠는가?)\n회화: '难道'는 반문할 때 쓰는 강조 표현이에요."
     },
@@ -1230,7 +1230,7 @@
       "start": 2645.8,
       "end": 2649.2,
       "zh": "我想投身于时代，做一些实际的贡献。",
-      "pinyin": "Wǒ xiǎng tóushēn yú shídài, zuò yīxiē shíjì de gòngxiàn.",
+      "pinyin": "Wǒ xiǎng tóushēn yú shídài, zuò yìxiē shíjì de gòngxiàn.",
       "ko": "시대에 몸담아 실질적인 기여를 하고 싶습니다.",
       "note": "단어: 投身(tóushēn, 몸담다), 贡献(gòngxiàn, 기여)\n문법: ~于(~에)\n회화: '投身于'는 자신의 열정을 바칠 때 쓰는 멋진 표현이에요."
     },
@@ -1246,7 +1246,7 @@
       "start": 2654.4,
       "end": 2659.6,
       "zh": "发现自然规律，难道不是对时代最大的贡献吗？",
-      "pinyin": "Fāxiàn zìrán guīlǜ, nándào bùshì duì shídài zuìdà de gòngxiàn ma?",
+      "pinyin": "Fāxiàn zìrán guīlǜ, nándào búshì duì shídài zuìdà de gòngxiàn ma?",
       "ko": "자연의 법칙을 발견하는 것이, 시대에 대한 가장 큰 기여가 아닐까요?",
       "note": "단어: 自然规律(zìrán guīlǜ, 자연 법칙), 难道(nándào, 설마 ~인가?)\n문법: 难道不是~吗?(설마 ~가 아니겠는가?)\n회화: '难道'는 반문할 때 쓰는 강조 표현이에요."
     }

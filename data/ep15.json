@@ -46,7 +46,7 @@
       "start": 138.04,
       "end": 140.44,
       "zh": "爸爸，我问你一个问题。",
-      "pinyin": "Bàba, wǒ wèn nǐ yīgè wèntí.",
+      "pinyin": "Bàba, wǒ wèn nǐ yígè wèntí.",
       "ko": "아빠, 질문 하나 할게.",
       "note": "단어: 爸爸(bàba, 아빠), 问题(wèntí, 질문/문제)\n문법: 问(wèn, 묻다) + 사람 + 질문\n회화: '질문 하나 해도 돼?'는 '问你一个问题'라고 해요."
     },
@@ -134,7 +134,7 @@
       "start": 615.24,
       "end": 617.48,
       "zh": "这是一种类似偏振的现象。",
-      "pinyin": "Zhè shì yī zhǒng lèisì piānzhèn de xiànxiàng.",
+      "pinyin": "Zhè shì yì zhǒng lèisì piānzhèn de xiànxiàng.",
       "ko": "이것은 편광과 유사한 현상입니다.",
       "note": "단어: 类似(lèisì, 유사하다), 现象(xiànxiàng, 현상)\n문법: 是 + 명사 (명사이다)\n회화: 类似 (비슷하다)"
     },
@@ -142,7 +142,7 @@
       "start": 617.48,
       "end": 621.8,
       "zh": "当太阳离我们一定距离，我们从大气层内观察，气态外层就变得透明而不可见。",
-      "pinyin": "Dāng tàiyáng lí wǒmen yīdìng jùlí, wǒmen cóng dàqìcéng nèi guānchá, qìtài wàicéng jiù biàn de tòumíng ér bùkějiàn.",
+      "pinyin": "Dāng tàiyáng lí wǒmen yídìng jùlí, wǒmen cóng dàqìcéng nèi guānchá, qìtài wàicéng jiù biàn de tòumíng ér bùkějiàn.",
       "ko": "태양이 우리와 일정 거리에 있을 때 대기층 안에서 관찰하면, 기체 외층은 투명해져서 보이지 않게 됩니다.",
       "note": "단어: 观察(guānchá, 관찰하다), 透明(tòumíng, 투명하다), 不可见(bùkějiàn, 보이지 않다)\n문법: 当 A 时 (A할 때)\n회화: 变得 (변하다)"
     },
@@ -158,7 +158,7 @@
       "start": 628.2,
       "end": 630.16,
       "zh": "但我们误以为它是一颗飞星。",
-      "pinyin": "Dàn wǒmen wù yǐwéi tā shì yī kē fēixīng.",
+      "pinyin": "Dàn wǒmen wù yǐwéi tā shì yì kē fēixīng.",
       "ko": "하지만 우리는 그것을 비행성으로 착각했습니다.",
       "note": "단어: 误以为(wù yǐwéi, 착각하다), 飞星(fēixīng, 비행성/유성)\n문법: 误以为 (잘못 생각하다)\n회화: 误以为 (착각했다)"
     },
@@ -174,7 +174,7 @@
       "start": 632.36,
       "end": 635.8,
       "zh": "但现在我们明白了为什么三颗飞星同时出现的时候，就意味着一个漫长寒冬的开始。",
-      "pinyin": "Dàn xiànzài wǒmen míngbái le wèishéme sān kē fēixīng tóngshí chūxiàn de shíhòu, jiù yìwèizhe yīgè màncháng hándōng de kāishǐ.",
+      "pinyin": "Dàn xiànzài wǒmen míngbái le wèishéme sān kē fēixīng tóngshí chūxiàn de shíhòu, jiù yìwèizhe yígè màncháng hándōng de kāishǐ.",
       "ko": "하지만 이제 우리는 왜 세 개의 비행성이 동시에 나타날 때가 긴 겨울의 시작을 의미하는지 알게 되었습니다.",
       "note": "단어: 明白(míngbái, 이해하다), 同时(tóngshí, 동시에), 意味着(yìwèizhe, 의미하다)\n문법: 为什么 (왜 ~인지)\n회화: 明白了 (알게 되었다)"
     },
@@ -222,7 +222,7 @@
       "start": 1024.6,
       "end": 1025.84,
       "zh": "你应该一局把游戏通关。",
-      "pinyin": "Nǐ yīnggāi yī jú bǎ yóuxì tōngguān.",
+      "pinyin": "Nǐ yīnggāi yì jú bǎ yóuxì tōngguān.",
       "ko": "한 판에 게임을 끝내야죠.",
       "note": "단어: 通关(tōngguān, 게임을 클리어하다)\n문법: 把 + 목적어 + 동사(게임을 클리어하다)"
     },
@@ -254,7 +254,7 @@
       "start": 1079.52,
       "end": 1080.92,
       "zh": "我们十个人都不爱吃。",
-      "pinyin": "Wǒmen shí gè rén dōu bù ài chī.",
+      "pinyin": "Wǒmen shí gè rén dōu bú ài chī.",
       "ko": "우리 열 명 다 안 좋아해.",
       "note": "단어: 爱吃(ài chī, 먹는 것을 좋아하다)\n문법: 都(dōu, 모두)"
     },
@@ -262,9 +262,9 @@
       "start": 1083.88,
       "end": 1084.96,
       "zh": "我只买了一份。",
-      "pinyin": "Wǒ zhǐ mǎi le yī fèn.",
+      "pinyin": "Wǒ zhǐ mǎi le yí fèn.",
       "ko": "나 딱 1인분만 샀어.",
-      "note": "단어: 只(zhǐ, 단지/오직), 一份(yī fèn, 1인분)\n문법: ~了(완료)"
+      "note": "단어: 只(zhǐ, 단지/오직), 一份(yí fèn, 1인분)\n문법: ~了(완료)"
     },
     {
       "start": 1086.08,
@@ -310,7 +310,7 @@
       "start": 1102.72,
       "end": 1103.88,
       "zh": "这不算大餐吗？",
-      "pinyin": "Zhè bù suàn dàcān ma?",
+      "pinyin": "Zhè bú suàn dàcān ma?",
       "ko": "이게 맛있는 거 아니야?",
       "note": "단어: 算(suàn, ~로 치다/간주하다)\n문법: ~吗? (의문문)"
     },
@@ -462,7 +462,7 @@
       "start": 1141.12,
       "end": 1142.84,
       "zh": "得益于多年前的一篇论文。",
-      "pinyin": "déyì yú duō nián qián de yī piān lùnwén.",
+      "pinyin": "déyì yú duō nián qián de yì piān lùnwén.",
       "ko": "수년 전 논문 덕분이었어.",
       "note": "단어: 得益于(déyì yú, ~덕분이다), 论文(lùnwén, 논문)"
     },
@@ -510,9 +510,9 @@
       "start": 1161.84,
       "end": 1163.16,
       "zh": "你一点都没变。",
-      "pinyin": "Nǐ yīdiǎn dōu méi biàn.",
+      "pinyin": "Nǐ yìdiǎn dōu méi biàn.",
       "ko": "너 하나도 안 변했네.",
-      "note": "단어: 一点(yīdiǎn, 조금도), 变(biàn, 변하다)\n문법: 一点都 + 没 + 동사(하나도 ~하지 않다)"
+      "note": "단어: 一点(yìdiǎn, 조금도), 变(biàn, 변하다)\n문법: 一点都 + 没 + 동사(하나도 ~하지 않다)"
     },
     {
       "start": 1615.6,
@@ -534,9 +534,9 @@
       "start": 1620.48,
       "end": 1622.0,
       "zh": "或者我们根本不用来东方。",
-      "pinyin": "huòzhě wǒmen gēnběn bùyòng lái dōngfāng.",
+      "pinyin": "huòzhě wǒmen gēnběn búyòng lái dōngfāng.",
       "ko": "아니면 우리는 애초에 동양에 올 필요도 없었죠.",
-      "note": "단어: 根本(gēnběn, 애초에/근본적으로), 东方(dōngfāng, 동양)\n문법: 不用(bùyòng, ~할 필요 없다)"
+      "note": "단어: 根本(gēnběn, 애초에/근본적으로), 东方(dōngfāng, 동양)\n문법: 不用(búyòng, ~할 필요 없다)"
     },
     {
       "start": 1624.48,
@@ -590,9 +590,9 @@
       "start": 1638.24,
       "end": 1641.0,
       "zh": "他们记不住左脚右脚的口令。",
-      "pinyin": "tāmen jìbùzhù zuǒjiǎo yòujiǎo de kǒulìng.",
+      "pinyin": "tāmen jìbúzhù zuǒjiǎo yòujiǎo de kǒulìng.",
       "ko": "왼발 오른발 구령을 기억하지 못했어요.",
-      "note": "단어: 记住(jìzhù, 기억하다), 口令(kǒulìng, 구령)\n문법: ~不住(bùzhù, ~할 수 없다/유지할 수 없다)"
+      "note": "단어: 记住(jìzhù, 기억하다), 口令(kǒulìng, 구령)\n문법: ~不住(búzhù, ~할 수 없다/유지할 수 없다)"
     },
     {
       "start": 1641.72,
@@ -654,7 +654,7 @@
       "start": 1661.92,
       "end": 1662.5,
       "zh": "不重要。",
-      "pinyin": "bù zhòngyào.",
+      "pinyin": "bú zhòngyào.",
       "ko": "중요하지 않아요.",
       "note": "단어: 重要(zhòngyào, 중요하다)\n회화: '별거 아니에요'라는 뜻으로도 자주 쓰입니다."
     },
@@ -790,9 +790,9 @@
       "start": 2123.5,
       "end": 2126.5,
       "zh": "虽然我们观点不同，行为方式不一致。",
-      "pinyin": "Suīrán wǒmen guāndiǎn bùtóng, xíngwéi fāngshì bù yīzhì.",
+      "pinyin": "Suīrán wǒmen guāndiǎn bùtóng, xíngwéi fāngshì bù yízhì.",
       "ko": "비록 우리의 관점은 다르지만, 행동 방식은 일치하지 않아요.",
-      "note": "단어: 观点(guāndiǎn, 관점), 一致(yīzhì, 일치하다)\n문법: 虽然 A, 但是 B: 비록 A이지만, B이다\n회화: 의견 차이를 정중하게 표현할 때 쓰는 고급 문장입니다."
+      "note": "단어: 观点(guāndiǎn, 관점), 一致(yízhì, 일치하다)\n문법: 虽然 A, 但是 B: 비록 A이지만, B이다\n회화: 의견 차이를 정중하게 표현할 때 쓰는 고급 문장입니다."
     },
     {
       "start": 2128.0,
@@ -830,7 +830,7 @@
       "start": 2137.5,
       "end": 2141.5,
       "zh": "在问这个问题前，你先需要搞清楚上一个的答案。",
-      "pinyin": "Zài wèn zhège wèntí qián, nǐ xiān xūyào gǎo qīngchǔ shàng yīgè de dá'àn.",
+      "pinyin": "Zài wèn zhège wèntí qián, nǐ xiān xūyào gǎo qīngchǔ shàng yígè de dá'àn.",
       "ko": "이 질문을 하기 전에, 먼저 지난번 질문의 답을 확실히 알아야 해요.",
       "note": "단어: 答案(dá'àn, 답), 搞清楚(gǎo qīngchǔ, 확실히 알다)\n문법: ~前: ~하기 전에\n회화: 순서를 정할 때 '先'을 사용하면 명확합니다."
     }

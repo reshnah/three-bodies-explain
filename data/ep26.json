@@ -14,7 +14,7 @@
       "start": 130.44,
       "end": 135.68,
       "zh": "文洁，你一定要相信我，我跟为宁是多年的战友，有很深的私交，这件事情我必须得帮他。",
-      "pinyin": "Wénjié, nǐ yīdìng yào xiāngxìn wǒ, wǒ gēn Wèiníng shì duōnián de zhànyǒu, yǒu hěn shēn de sījiāo, zhè jiàn shìqíng wǒ bìxū děi bāng tā.",
+      "pinyin": "Wénjié, nǐ yídìng yào xiāngxìn wǒ, wǒ gēn Wèiníng shì duōnián de zhànyǒu, yǒu hěn shēn de sījiāo, zhè jiàn shìqíng wǒ bìxū děi bāng tā.",
       "ko": "원지에, 꼭 나를 믿어줘. 나랑 웨이닝은 오랜 전우이고 아주 깊은 사적인 친분이 있어서, 이 일은 내가 꼭 도와줘야 해.",
       "note": "단어: 战友(zhànyǒu, 전우), 私交(sījiāo, 사적인 친분)\n문법: 必须(bìxū, 반드시 ~해야 한다)\n회화: 必须得帮他 (꼭 도와줘야 해)"
     },
@@ -38,7 +38,7 @@
       "start": 265.16,
       "end": 266.0,
       "zh": "好，我马上转去检修一下。",
-      "pinyin": "Hǎo, wǒ mǎshàng zhuǎn qù jiǎnxiū yīxià.",
+      "pinyin": "Hǎo, wǒ mǎshàng zhuǎn qù jiǎnxiū yíxià.",
       "ko": "알겠어요, 바로 가서 점검해 볼게요.",
       "note": "단어: 马上(mǎshàng, 즉시), 检修(jiǎnxiū, 점검 수리하다)\n문법: ~一下 (잠시 ~하다)\n회화: 马上转去 (바로 가서)"
     },
@@ -54,7 +54,7 @@
       "start": 276.2,
       "end": 277.0,
       "zh": "地线出故障了，我得去检查一下。",
-      "pinyin": "Dìxiàn chū gùzhàng le, wǒ děi qù jiǎnchá yīxià.",
+      "pinyin": "Dìxiàn chū gùzhàng le, wǒ děi qù jiǎnchá yíxià.",
       "ko": "접지선이 고장 나서 가서 확인해 봐야겠어.",
       "note": "단어: 检查(jiǎnchá, 검사하다)\n문법: 得(děi, ~해야 한다)\n회화: 我得去 (가봐야겠어)"
     },
@@ -102,7 +102,7 @@
       "start": 370.92,
       "end": 371.84,
       "zh": "好像不是这儿的问题。",
-      "pinyin": "Hǎoxiàng bùshì zhèr de wèntí.",
+      "pinyin": "Hǎoxiàng búshì zhèr de wèntí.",
       "ko": "여기가 문제인 것 같지는 않아.",
       "note": "단어: 好像(hǎoxiàng, ~인 것 같다)\n회화: 不是这儿的问题 (여기가 문제가 아니야)"
     },
@@ -110,7 +110,7 @@
       "start": 372.08,
       "end": 372.64,
       "zh": "不像。",
-      "pinyin": "Bù xiàng.",
+      "pinyin": "Bú xiàng.",
       "ko": "아닌 것 같아.",
       "note": "회화: 不像 (아닌 것 같아)"
     },
@@ -214,7 +214,7 @@
       "start": 427.2,
       "end": 428.64,
       "zh": "你刚来没有多久，雷政委不会怪你。",
-      "pinyin": "Nǐ gāng lái méiyǒu duōjiǔ, Léi zhèngwěi bù huì guài nǐ.",
+      "pinyin": "Nǐ gāng lái méiyǒu duōjiǔ, Léi zhèngwěi bú huì guài nǐ.",
       "ko": "온 지 얼마 안 됐으니 레이 정위도 널 탓하지 않을 거야.",
       "note": "단어: 政委(zhèngwěi, 정위/정치위원), 怪(guài, 탓하다)\n문법: 没有多久 (얼마 안 됐다)\n회화: 不会怪你 (널 탓하지 않을 거야)"
     },
@@ -664,7 +664,7 @@
       "zh": "Do you not need a referral letter for college anymore?",
       "pinyin": "Dàxué bùyòng xué tuījiànxìng le ma?",
       "ko": "대학 갈 때 이제 추천서가 필요 없나요?",
-      "note": "단어: 大学(dàxué, 대학), 不用(bùyòng, 필요 없다), 推荐信(tuījiànxìn, 추천서)\n문법: ~了 (상황의 변화)\n회화: '추천서 필요해?'는 '需要推荐信吗?'라고 해요."
+      "note": "단어: 大学(dàxué, 대학), 不用(búyòng, 필요 없다), 推荐信(tuījiànxìn, 추천서)\n문법: ~了 (상황의 변화)\n회화: '추천서 필요해?'는 '需要推荐信吗?'라고 해요."
     },
     {
       "start": 1462.68,
@@ -678,7 +678,7 @@
       "start": 1476.12,
       "end": 1484.08,
       "zh": "如果领导允许的话，我想在我的房间里放一块黑板，给孩子们上课。",
-      "pinyin": "Rúguǒ lǐngdǎo yǔnxǔ de huà, wǒ xiǎng zài wǒ de fángjiān lǐ fàng yī kuài hēibǎn, gěi háizimen shàngkè.",
+      "pinyin": "Rúguǒ lǐngdǎo yǔnxǔ de huà, wǒ xiǎng zài wǒ de fángjiān lǐ fàng yí kuài hēibǎn, gěi háizimen shàngkè.",
       "ko": "지도부에서 허락해주신다면 제 방에 칠판을 하나 두고 아이들에게 수업을 하고 싶습니다.",
       "note": "단어: 允许(yǔnxǔ, 허락하다), 房间(fángjiān, 방)\n문법: 如果~的话: 만약 ~라면\n회화: ~的话는 문장 끝에 붙여 가정법을 만들어요."
     },
@@ -790,7 +790,7 @@
       "start": 1522.76,
       "end": 1525.28,
       "zh": "谢谢你们，不用了。",
-      "pinyin": "Xièxiè nǐmen, bùyòng le.",
+      "pinyin": "Xièxiè nǐmen, búyòng le.",
       "ko": "고맙지만, 괜찮다.",
       "note": "회화: 거절할 때 '不用了'라고 하면 정중해요."
     },
@@ -1686,7 +1686,7 @@
       "start": 2424.0,
       "end": 2428.6,
       "zh": "直到1977年，她嫁给了一位被撤职的，原教育部高干。",
-      "pinyin": "zhídào 1977 nián, tā jià gěile yī wèi bèi chèzhí de, yuán jiàoyùbù gāogàn.",
+      "pinyin": "zhídào 1977 nián, tā jià gěile yí wèi bèi chèzhí de, yuán jiàoyùbù gāogàn.",
       "ko": "1977년까지, 그녀는 해임된 전 교육부 고위 간부와 결혼했습니다.",
       "note": "단어: 直到(zhídào, ~까지), 撤职(chèzhí, 해임하다), 高干(gāogàn, 고위 간부)\n문법: 被 (피동문)"
     },
@@ -1710,7 +1710,7 @@
       "start": 2441.12,
       "end": 2445.72,
       "zh": "十一届三中全会后，她升得很快。",
-      "pinyin": "shíyī jiè sānzhōngquánhuì hòu, tā shēng de hěn kuài.",
+      "pinyin": "shíyí jiè sānzhōngquánhuì hòu, tā shēng de hěn kuài.",
       "ko": "11기 3중전회 이후, 그녀는 빠르게 승진했습니다.",
       "note": "단어: 三中全会(sānzhōngquánhuì, 3중전회), 升(shēng, 승진하다)\n문법: ~后 (~한 후에)"
     },
@@ -1718,7 +1718,7 @@
       "start": 2446.0,
       "end": 2450.68,
       "zh": "邵琳也因此脱离了原来的学校，成为另一所名牌大学的副校长。",
-      "pinyin": "shào lín yě yīncǐ tuōlíle yuánlái de xuéxiào, chéngwéi lìng yī suǒ míngpái dàxué de fù xiàozhǎng.",
+      "pinyin": "shào lín yě yīncǐ tuōlíle yuánlái de xuéxiào, chéngwéi lìng yì suǒ míngpái dàxué de fù xiàozhǎng.",
       "ko": "샤오린은 그 덕분에 원래 있던 학교를 떠나, 다른 명문 대학의 부총장이 되었습니다.",
       "note": "단어: 因此(yīncǐ, 그 결과/덕분에), 脱离(tuōlí, 떠나다/벗어나다), 名牌(míngpái, 명문/유명 브랜드)\n문법: ~成为 (~가 되다)"
     }

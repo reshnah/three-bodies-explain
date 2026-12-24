@@ -102,7 +102,7 @@
       "start": 192.92,
       "end": 195.72,
       "zh": "从不在我的面前提到她的外婆。",
-      "pinyin": "Cóng bù zài wǒ de miànqián tídào tā de wàipó.",
+      "pinyin": "Cóng bú zài wǒ de miànqián tídào tā de wàipó.",
       "ko": "내 앞에서는 절대 그녀의 외할머니를 언급하지 않았지.",
       "note": "단어: 面前(miànqián, 앞), 提到(tídào, 언급하다)"
     },
@@ -214,7 +214,7 @@
       "start": 248.64,
       "end": 250.12,
       "zh": "不是我与他们联系，",
-      "pinyin": "Bùshì wǒ yǔ tāmen liánxì,",
+      "pinyin": "Búshì wǒ yǔ tāmen liánxì,",
       "ko": "내가 그들과 연락한 게 아니라,",
       "note": "문법: 不是 A 而是 B(A가 아니라 B이다)"
     },
@@ -246,7 +246,7 @@
       "start": 264.52,
       "end": 267.2,
       "zh": "我接到了一个重大课题。",
-      "pinyin": "wǒ jiēdàole yīgè zhòngdà kètí.",
+      "pinyin": "wǒ jiēdàole yígè zhòngdà kètí.",
       "ko": "난 중대한 과제를 받았어.",
       "note": "단어: 重大(zhòngdà, 중대하다), 课题(kètí, 과제)"
     },
@@ -270,7 +270,7 @@
       "start": 627.28,
       "end": 629.72,
       "zh": "但随着树木一年年消失，",
-      "pinyin": "dàn suízhe shùmù yī nián nián xiāoshī,",
+      "pinyin": "dàn suízhe shùmù yì nián nián xiāoshī,",
       "ko": "하지만 나무들이 해마다 사라지면서,",
       "note": "단어: 随着(suízhe, ~에 따라), 消失(xiāoshī, 사라지다)\n문법: 随着 + 명사, ~함에 따라"
     },
@@ -278,7 +278,7 @@
       "start": 630.8,
       "end": 632.2,
       "zh": "它们再也找不到家了。",
-      "pinyin": "tāmen zàiyě zhǎo bù dào jiā le.",
+      "pinyin": "tāmen zàiyě zhǎo bú dào jiā le.",
       "ko": "그들은 더 이상 집을 찾을 수 없게 되었습니다.",
       "note": "문법: 再也 + 부정(找不到, 찾을 수 없다), 더 이상 ~할 수 없다"
     },
@@ -294,9 +294,9 @@
       "start": 636.08,
       "end": 638.92,
       "zh": "它们只剩下不到一万只了。",
-      "pinyin": "tāmen zhǐ shèng xià bù dào yī wàn zhī le.",
+      "pinyin": "tāmen zhǐ shèng xià bú dào yí wàn zhī le.",
       "ko": "그들은 만 마리도 채 남지 않았었습니다.",
-      "note": "단어: 剩下(shèngxià, 남다), 不到(bùdào, ~에 미치지 못하다/채 안 되다)"
+      "note": "단어: 剩下(shèngxià, 남다), 不到(búdào, ~에 미치지 못하다/채 안 되다)"
     },
     {
       "start": 639.6,
@@ -326,7 +326,7 @@
       "start": 645.4,
       "end": 647.4,
       "zh": "现在为它们提供了一些栖息地。",
-      "pinyin": "xiànzài wèi tāmen tígōng le yīxiē qīxīdì.",
+      "pinyin": "xiànzài wèi tāmen tígōng le yìxiē qīxīdì.",
       "ko": "이제 그들에게 약간의 서식지를 제공하고 있습니다.",
       "note": "단어: 提供(tígōng, 제공하다), 栖息地(qīxīdì, 서식지)"
     },
@@ -398,7 +398,7 @@
       "start": 686.96,
       "end": 688.84,
       "zh": "当然，它们不像熊猫那样，",
-      "pinyin": "dāngrán, tāmen bù xiàng xióngmāo nàyàng,",
+      "pinyin": "dāngrán, tāmen bú xiàng xióngmāo nàyàng,",
       "ko": "물론, 그것들은 판다처럼",
       "note": "문법: 不像 A 那样 (A처럼 ~하지 않다)"
     },
@@ -446,7 +446,7 @@
       "start": 701.6,
       "end": 703.72,
       "zh": "起初我雇了一些当地人帮忙，",
-      "pinyin": "qǐchū wǒ gù le yīxiē dāngdì rén bāngmáng,",
+      "pinyin": "qǐchū wǒ gù le yìxiē dāngdì rén bāngmáng,",
       "ko": "처음에는 현지인들을 고용해서 도왔지만,",
       "note": "단어: 起初(qǐchū, 처음에), 雇(gù, 고용하다)"
     },
@@ -518,7 +518,7 @@
       "start": 733.24,
       "end": 735.48,
       "zh": "能给我一些人手，",
-      "pinyin": "néng gěi wǒ yīxiē rénshǒu,",
+      "pinyin": "néng gěi wǒ yìxiē rénshǒu,",
       "ko": "일손을 좀 주실 수 있나요?",
       "note": "단어: 人手(rénshǒu, 일손)"
     },
@@ -654,9 +654,9 @@
       "start": 1270.0,
       "end": 1271.2,
       "zh": "我不会停。",
-      "pinyin": "Wǒ bù huì tíng.",
+      "pinyin": "Wǒ bú huì tíng.",
       "ko": "멈추지 않을 거예요.",
-      "note": "문법: 不会(bù huì, ~하지 않을 것이다/할 줄 모른다)"
+      "note": "문법: 不会(bú huì, ~하지 않을 것이다/할 줄 모른다)"
     },
     {
       "start": 1273.2,
@@ -710,7 +710,7 @@
       "start": 1329.6,
       "end": 1333.2,
       "zh": "但他完全不像一个亿万富翁的孩子。",
-      "pinyin": "Dàn tā wánquán bù xiàng yīgè yìwàn fùwēng de háizi.",
+      "pinyin": "Dàn tā wánquán bú xiàng yígè yìwàn fùwēng de háizi.",
       "ko": "하지만 그는 억만장자의 자식 같지 않았어요.",
       "note": "단어: 完全(wánquán, 완전히), 亿万富翁(yìwàn fùwēng, 억만장자)"
     },
@@ -766,7 +766,7 @@
       "start": 1434.8,
       "end": 1439.0,
       "zh": "这只是灭绝过程中的一个小插曲。",
-      "pinyin": "Zhè zhǐshì mièjué guòchéng zhōng de yīgè chāqǔ.",
+      "pinyin": "Zhè zhǐshì mièjué guòchéng zhōng de yígè chāqǔ.",
       "ko": "이건 멸종 과정의 작은 에피소드일 뿐이야.",
       "note": "단어: 过程(guòchéng, 과정), 插曲(chāqǔ, 에피소드/삽입곡)"
     },
@@ -790,7 +790,7 @@
       "start": 1455.6,
       "end": 1502.0,
       "zh": "你的生日礼物，那辆漂亮的法拉利，还有那艘游轮，如果没有石油，它只是一堆废铁。",
-      "pinyin": "Nǐ de shēngrì lǐwù, nà liàng piàoliang de Fǎlālì, hái yǒu nà sōu yóulún, rúguǒ méiyǒu shíyóu, tā zhǐshì yī duī fèitiě.",
+      "pinyin": "Nǐ de shēngrì lǐwù, nà liàng piàoliang de Fǎlālì, hái yǒu nà sōu yóulún, rúguǒ méiyǒu shíyóu, tā zhǐshì yì duī fèitiě.",
       "ko": "네 생일 선물인 저 예쁜 페라리와 유람선도 석유가 없다면 그저 고철 덩어리일 뿐이야.",
       "note": "단어: 礼物(lǐwù, 선물), 游轮(yóulún, 유람선), 废铁(fèitiě, 고철)"
     },
@@ -806,9 +806,9 @@
       "start": 1530.0,
       "end": 1533.0,
       "zh": "其他一切都是次要的。",
-      "pinyin": "Qítā yīqiè dōu shì cìyào de.",
+      "pinyin": "Qítā yíqiè dōu shì cìyào de.",
       "ko": "다른 모든 것은 부차적인 것이지.",
-      "note": "단어: 一切(yīqiè, 모든 것), 次要(cìyào, 부차적인)"
+      "note": "단어: 一切(yíqiè, 모든 것), 次要(cìyào, 부차적인)"
     },
     {
       "start": 1539.6,
@@ -830,9 +830,9 @@
       "start": 1604.4,
       "end": 1606.0,
       "zh": "那一天，我像那双死去的眼睛一样。",
-      "pinyin": "Nà yī tiān, wǒ xiàng nà shuāng sǐqù de yǎnjīng yīyàng.",
+      "pinyin": "Nà yì tiān, wǒ xiàng nà shuāng sǐqù de yǎnjīng yíyàng.",
       "ko": "그날, 저는 죽어버린 그 눈과 같았어요.",
-      "note": "문법: 像~一样(xiàng~yīyàng, ~와 같다)"
+      "note": "문법: 像~一样(xiàng~yíyàng, ~와 같다)"
     },
     {
       "start": 1614.4,
@@ -870,7 +870,7 @@
       "start": 1637.2,
       "end": 1638.6,
       "zh": "你有一个大梦想。",
-      "pinyin": "Nǐ yǒu yīgè dà mèngxiǎng.",
+      "pinyin": "Nǐ yǒu yígè dà mèngxiǎng.",
       "ko": "당신은 큰 꿈을 가지고 있군요.",
       "note": "단어: 梦想(mèngxiǎng, 꿈/이상)"
     },
@@ -886,7 +886,7 @@
       "start": 1646.4,
       "end": 1653.6,
       "zh": "可能是只不怎么漂亮的鸟，或者一只不起眼的蝴蝶，甚至是一只没人会注意的甲虫。",
-      "pinyin": "Kěnéng shì zhǐ bù zěnme piàoliang de niǎo, huòzhě yī zhī bù qǐyǎn de húdié, shènzhì shì yī zhī méi rén huì zhùyì de jiǎchóng.",
+      "pinyin": "Kěnéng shì zhǐ bù zěnme piàoliang de niǎo, huòzhě yì zhī bù qǐyǎn de húdié, shènzhì shì yì zhī méi rén huì zhùyì de jiǎchóng.",
       "ko": "별로 예쁘지 않은 새나, 눈에 띄지 않는 나비, 심지어 아무도 신경 쓰지 않을 딱정벌레일 수도 있죠.",
       "note": "단어: 蝴蝶(húdié, 나비), 甚至(shènzhì, 심지어), 甲虫(jiǎchóng, 딱정벌레)"
     },
@@ -902,7 +902,7 @@
       "start": 1701.2,
       "end": 1707.6,
       "zh": "在我看来，拯救一个物种，无论是鸟还是昆虫，和拯救人类没什么不同。",
-      "pinyin": "Zài wǒ kànlái, zhěngjiù yīgè wùzhǒng, wúlùn shì niǎo háishì kùnchóng, hé zhěngjiù rénlèi méishénme bùtóng.",
+      "pinyin": "Zài wǒ kànlái, zhěngjiù yígè wùzhǒng, wúlùn shì niǎo háishì kùnchóng, hé zhěngjiù rénlèi méishénme bùtóng.",
       "ko": "제가 보기에 한 종을 구하는 것은, 새든 곤충이든, 인류를 구하는 것과 다를 바가 없어요.",
       "note": "문법: 无论 A 还是 B (A든 B든 상관없이)"
     },
@@ -934,7 +934,7 @@
       "start": 1732.4,
       "end": 1735.4,
       "zh": "也可以说，是一种信仰。",
-      "pinyin": "Yě kěyǐ shuō, shì yī zhǒng xìnyǎng.",
+      "pinyin": "Yě kěyǐ shuō, shì yì zhǒng xìnyǎng.",
       "ko": "일종의 신앙이라고도 할 수 있죠.",
       "note": "단어: 信仰(xìnyǎng, 신앙)"
     },
@@ -966,7 +966,7 @@
       "start": 1747.6,
       "end": 1754.6,
       "zh": "一个简单的人，一个纯粹的人，一个有自我认知的人。",
-      "pinyin": "Yīgè jiǎndān de rén, yīgè chúncuì de rén, yīgè yǒu zìwǒ rènzhī de rén.",
+      "pinyin": "Yígè jiǎndān de rén, yígè chúncuì de rén, yígè yǒu zìwǒ rènzhī de rén.",
       "ko": "단순한 사람, 순수한 사람, 자아 인식이 있는 사람.",
       "note": "단어: 简单(jiǎndān, 단순하다), 纯粹(chúncuì, 순수하다), 自我认知(zìwǒ rènzhī, 자아 인식)"
     },
@@ -1104,7 +1104,7 @@
       "zh": "(We boarded a helicopter together.)",
       "pinyin": "(We boarded a helicopter together.)",
       "ko": "(우리는 함께 헬리콥터에 탔다.)",
-      "note": "단어: 一起(yīqǐ, 함께), 坐(zuò, 타다)\n문법: 一起 + 동사 (함께 ~하다)\n회화: '我们一起去(우리 같이 가요)'는 아주 많이 쓰는 표현입니다."
+      "note": "단어: 一起(yìqǐ, 함께), 坐(zuò, 타다)\n문법: 一起 + 동사 (함께 ~하다)\n회화: '我们一起去(우리 같이 가요)'는 아주 많이 쓰는 표현입니다."
     },
     {
       "start": 1981.72,
@@ -1128,7 +1128,7 @@
       "zh": "Everything you said has been confirmed.",
       "pinyin": "Everything you said has been confirmed.",
       "ko": "당신이 말한 모든 것이 확인되었습니다.",
-      "note": "단어: 一切(yīqiè, 모든 것), 确认(quèrèn, 확인하다)\n문법: 都(dōu, 모두)\n회화: '一切都好(모든 게 다 좋아요)'라고 말해보세요."
+      "note": "단어: 一切(yíqiè, 모든 것), 确认(quèrèn, 확인하다)\n문법: 都(dōu, 모두)\n회화: '一切都好(모든 게 다 좋아요)'라고 말해보세요."
     },
     {
       "start": 2013.88,
@@ -1310,7 +1310,7 @@
       "start": 2230.72,
       "end": 2237.04,
       "zh": "一梯大会上，你提到三体世界发往地球的信息被降临派所截留。",
-      "pinyin": "yī tī dàhuì shàng, nǐ tídào sāntǐ shìjiè fā wǎng dìqiú de xìnxī bèi jiànglín pài suǒ jiéliú.",
+      "pinyin": "yì tī dàhuì shàng, nǐ tídào sāntǐ shìjiè fā wǎng dìqiú de xìnxī bèi jiànglín pài suǒ jiéliú.",
       "ko": "ETO 회의에서, 당신은 삼체 세계가 지구로 보낸 정보가 강림파에 의해 가로채졌다고 언급했죠.",
       "note": "단어: 提到(tídào, 언급하다), 信息(xìnxī, 정보)\n문법: 被(bèi) + 명사 + 동사 (피동문: ~에 의해 ~당하다)\n회화: '被截留(가로채이다)'는 수동태 표현입니다."
     },
@@ -1382,9 +1382,9 @@
       "start": 2278.0,
       "end": 2280.36,
       "zh": "我想你们也已经证实了这一点。",
-      "pinyin": "wǒ xiǎng nǐmen yě yǐjīng zhèngshí le zhè yīdiǎn.",
+      "pinyin": "wǒ xiǎng nǐmen yě yǐjīng zhèngshí le zhè yìdiǎn.",
       "ko": "당신들도 이미 이 점을 확인했을 거라 생각해요.",
-      "note": "단어: 证实(zhèngshí, 확인하다), 一点(yīdiǎn, 점)\n문법: 已经 + 동사 (이미 ~했다)\n회화: '证实了(확인했어요)'라고 말해보세요."
+      "note": "단어: 证实(zhèngshí, 확인하다), 一点(yìdiǎn, 점)\n문법: 已经 + 동사 (이미 ~했다)\n회화: '证实了(확인했어요)'라고 말해보세요."
     },
     {
       "start": 2280.36,
@@ -1422,7 +1422,7 @@
       "start": 2298.08,
       "end": 2301.28,
       "zh": "他们换了另外一种方式来沟通。",
-      "pinyin": "tāmen huànle lìngwài yīzhǒng fāngshì lái gōutōng.",
+      "pinyin": "tāmen huànle lìngwài yìzhǒng fāngshì lái gōutōng.",
       "ko": "그들이 소통하는 다른 방식을 바꾼 것 같아요.",
       "note": "단어: 换(huàn, 바꾸다), 沟通(gōutōng, 소통하다)\n문법: 另外(lìngwài) + 한 종류 = '다른 ~'"
     },
@@ -1446,7 +1446,7 @@
       "start": 2305.88,
       "end": 2310.8,
       "zh": "你们是改变了接收和传输的方式，还是你们一直都在编造？",
-      "pinyin": "nǐmen shì gǎibiànle jiēshōu hé chuánshū de fāngshì, háishì nǐmen yīzhí dōu zài biānzào?",
+      "pinyin": "nǐmen shì gǎibiànle jiēshōu hé chuánshū de fāngshì, háishì nǐmen yìzhí dōu zài biānzào?",
       "ko": "당신들은 수신과 전송 방식을 바꾼 건가요, 아니면 계속 지어내고 있었던 건가요?",
       "note": "단어: 接收(jiēshōu, 수신하다), 传输(chuánshū, 전송하다), 编造(biānzào, 지어내다)\n문법: 是 A 还是 B = 'A인가요, 아니면 B인가요?'"
     },
@@ -1590,7 +1590,7 @@
       "start": 2407.72,
       "end": 2414.68,
       "zh": "所以这一切都与你利用外星文明来改造人类的理想完全不一致。",
-      "pinyin": "suǒyǐ zhè yīqiè dōu yǔ nǐ lìyòng wàixīng wénmíng lái gǎizào rénlèi de lǐxiǎng wánquán bù yīzhì.",
+      "pinyin": "suǒyǐ zhè yíqiè dōu yǔ nǐ lìyòng wàixīng wénmíng lái gǎizào rénlèi de lǐxiǎng wánquán bù yízhì.",
       "ko": "그러니 이 모든 것은 외계 문명을 이용해 인류를 개조하겠다는 당신의 이상과 완전히 일치하지 않습니다.",
       "note": "단어: 개조(gǎizào, 개조하다), 일치(yīzhì, 일치하다)\n문법: 与(yǔ) A 不一致 = 'A와 일치하지 않다'"
     },
@@ -1670,7 +1670,7 @@
       "start": 2440.6,
       "end": 2444.6,
       "zh": "他也会走上另外一条毁灭人类的道路。",
-      "pinyin": "tā yě huì zǒushàng lìngwài yītiáo huǐmiè rénlèi de dàolù.",
+      "pinyin": "tā yě huì zǒushàng lìngwài yìtiáo huǐmiè rénlèi de dàolù.",
       "ko": "그는 또 다른 인류 멸망의 길을 걸었을 것입니다.",
       "note": "단어: 走上(zǒushàng, ~로 나아가다), 도로(dàolù, 길/도로)"
     },
@@ -1726,7 +1726,7 @@
       "start": 2460.6,
       "end": 2464.6,
       "zh": "这些信息，他们一直储存在审判日号的某台计算机上。",
-      "pinyin": "zhèxiē xìnxī, tāmen yīzhí chǔcún zài shěnpànrì hào de mǒu tái jìsuànjī shàng.",
+      "pinyin": "zhèxiē xìnxī, tāmen yìzhí chǔcún zài shěnpànrì hào de mǒu tái jìsuànjī shàng.",
       "ko": "이 정보들은 그들이 계속 심판의 날 호의 어떤 컴퓨터에 저장해 두었습니다.",
       "note": "단어: 정보(xìnxī, 정보), 저장(chǔcún, 저장하다), 컴퓨터(jìsuànjī, 컴퓨터)"
     },

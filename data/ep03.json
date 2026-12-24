@@ -158,7 +158,7 @@
       "start": 112.08,
       "end": 114.0,
       "zh": "怎么玩的，按不动啊这个。",
-      "pinyin": "zěnme wán de, àn bù dòng a zhège.",
+      "pinyin": "zěnme wán de, àn bú dòng a zhège.",
       "ko": "어떻게 하는 거야, 이거 안 눌려.",
       "note": "단어: 玩(wán, 놀다/하다), 按(àn, 누르다)\n문법: 동사 + 不动 (눌러도 움직이지 않다/안 눌리다)"
     },
@@ -182,7 +182,7 @@
       "start": 122.16,
       "end": 123.64,
       "zh": "拍完之后，再按一下。",
-      "pinyin": "pāiwán zhīhòu, zài àn yīxià.",
+      "pinyin": "pāiwán zhīhòu, zài àn yíxià.",
       "ko": "찍은 뒤에, 한 번 더 눌러.",
       "note": "단어: 拍完(pāiwán, 다 찍다), 之后(zhīhòu, ~후에)\n문법: 동사 + 完 (다 ~하다)"
     },
@@ -262,7 +262,7 @@
       "start": 170.96,
       "end": 172.88,
       "zh": "怎么玩的，按不动啊这个。",
-      "pinyin": "zěnme wán de, àn bù dòng a zhège.",
+      "pinyin": "zěnme wán de, àn bú dòng a zhège.",
       "ko": "어떻게 하는 거야, 이거 안 눌려.",
       "note": "단어: 按(àn, 누르다)"
     },
@@ -302,7 +302,7 @@
       "start": 187.44,
       "end": 188.92,
       "zh": "拍完之后，再按一下。",
-      "pinyin": "pāiwán zhīhòu, zài àn yīxià.",
+      "pinyin": "pāiwán zhīhòu, zài àn yíxià.",
       "ko": "찍은 뒤에, 한 번 더 눌러.",
       "note": "단어: 拍完(pāiwán, 다 찍다)"
     },
@@ -590,9 +590,9 @@
       "start": 585.64,
       "end": 587.24,
       "zh": "一脸一惊一乍的呢。",
-      "pinyin": "yīliǎn yī jīng yī zhà de ne.",
+      "pinyin": "yìliǎn yì jīng yí zhà de ne.",
       "ko": "표정이 왜 그렇게 놀라.",
-      "note": "단어: 一惊一乍(yījīngyīzhà, 깜짝 놀라다)"
+      "note": "단어: 一惊一乍(yìjīngyízhà, 깜짝 놀라다)"
     },
     {
       "start": 587.48,
@@ -686,7 +686,7 @@
       "start": 651.16,
       "end": 652.52,
       "zh": "我想请教你一个问题。",
-      "pinyin": "wǒ xiǎng qǐngjiào nǐ yīgè wèntí",
+      "pinyin": "wǒ xiǎng qǐngjiào nǐ yígè wèntí",
       "ko": "질문 하나 드리고 싶습니다.",
       "note": "단어: 请教(qǐngjiào, 가르침을 청하다)\n문법: 想 + 동사(하고 싶다) + 목적어"
     },
@@ -982,9 +982,9 @@
       "start": 1398.24,
       "end": 1399.24,
       "zh": "你是不是有病啊？",
-      "pinyin": "nǐ shìbùshì yǒubìng a?",
+      "pinyin": "nǐ shìbúshì yǒubìng a?",
       "ko": "너 미쳤어?",
-      "note": "문법: 是不是(shìbùshì, ~인가요?)"
+      "note": "문법: 是不是(shìbúshì, ~인가요?)"
     },
     {
       "start": 1400.04,
@@ -1182,7 +1182,7 @@
       "start": 1679.12,
       "end": 1701.44,
       "zh": "我给你开点眼药水，补充点维生素D，也许能好，但不一定。",
-      "pinyin": "wǒ gěi nǐ kāi diǎn yǎnyàoshuǐ, bǔchōng diǎn wéishēngsù D, yěxǔ néng hǎo, dàn bù yīdìng.",
+      "pinyin": "wǒ gěi nǐ kāi diǎn yǎnyàoshuǐ, bǔchōng diǎn wéishēngsù D, yěxǔ néng hǎo, dàn bù yídìng.",
       "ko": "안약 좀 처방해 드리고 비타민 D 좀 보충해 드릴게요. 나을 수도 있지만, 확실하진 않아요.",
       "note": "단어: 眼药水(yǎnyàoshuǐ, 안약), 补充(bǔchōng, 보충하다)\n문법: 给 + 대상 + 동사(누구에게 ~해주다)"
     },
@@ -1206,15 +1206,15 @@
       "start": 1706.72,
       "end": 1714.96,
       "zh": "如果我说我看到的是一串数字呢？3.1415926？我没开玩笑。",
-      "pinyin": "rúguǒ wǒ shuō wǒ kàndào de shì yī chuàn shùzì ne? 3.1415926? wǒ méi kāiwánxiào.",
+      "pinyin": "rúguǒ wǒ shuō wǒ kàndào de shì yí chuàn shùzì ne? 3.1415926? wǒ méi kāiwánxiào.",
       "ko": "만약 제가 보는 게 숫자라면요? 3.1415926이요? 농담하는 거 아니에요.",
-      "note": "단어: 一串(yīchuàn, 한 줄/꾸러미), 数字(shùzì, 숫자)\n문법: 如果~呢? (만약 ~라면 어떨까요?)"
+      "note": "단어: 一串(yíchuàn, 한 줄/꾸러미), 数字(shùzì, 숫자)\n문법: 如果~呢? (만약 ~라면 어떨까요?)"
     },
     {
       "start": 1714.96,
       "end": 1723.24,
       "zh": "真的，那一串数字就在我视野的正中间。",
-      "pinyin": "zhēnde, nà yī chuàn shùzì jiù zài wǒ shìyě de zhèng zhōngjiān.",
+      "pinyin": "zhēnde, nà yí chuàn shùzì jiù zài wǒ shìyě de zhèng zhōngjiān.",
       "ko": "정말이에요, 그 숫자 줄이 제 시야 정중앙에 있어요.",
       "note": "단어: 视野(shìyě, 시야), 正中间(zhèngzhōngjiān, 정중앙)\n문법: 就在(jiùzài, 바로 ~에 있다)"
     },
@@ -1238,7 +1238,7 @@
       "start": 1735.52,
       "end": 1740.76,
       "zh": "你带李瑶和孩子去度假吧，好好休息一下。",
-      "pinyin": "nǐ dài Lǐ Yáo hé háizi qù dùjià ba, hǎohǎo xiūxi yīxià.",
+      "pinyin": "nǐ dài Lǐ Yáo hé háizi qù dùjià ba, hǎohǎo xiūxi yíxià.",
       "ko": "리야오랑 아이 데리고 휴가 다녀오세요. 푹 쉬시고요.",
       "note": "단어: 度假(dùjià, 휴가를 보내다), 休息(xiūxi, 쉬다)\n문법: ~吧 (제안/권유)"
     },
@@ -1262,7 +1262,7 @@
       "start": 1754.2,
       "end": 1758.64,
       "zh": "它是一个倒计时，就在我眼前，一秒一秒地跳动着。",
-      "pinyin": "tā shì yīgè dàojìshí, jiù zài wǒ yǎnqián, yī miǎo yī miǎo de tiàodòngzhe.",
+      "pinyin": "tā shì yígè dàojìshí, jiù zài wǒ yǎnqián, yì miǎo yì miǎo de tiàodòngzhe.",
       "ko": "그건 카운트다운이에요. 제 눈앞에서 1초씩 1초씩 움직이고 있어요.",
       "note": "단어: 倒计时(dàojìshí, 카운트다운), 眼前(yǎnqián, 눈앞)\n문법: ~着 (동작의 지속)"
     },
@@ -1270,7 +1270,7 @@
       "start": 1758.64,
       "end": 1807.2,
       "zh": "你想要知道心理压力怎么影响眼睛吗？上个月，我接诊了一个15岁的女孩，她在教室里突然看不见了，眼睛完全正常，经过一个月的心理治疗，突然就好了。",
-      "pinyin": "nǐ xiǎng yào zhīdào xīnlǐ yālì zěnme yǐngxiǎng yǎnjīng ma? shàng gè yuè, wǒ jiēzhěn le yīgè 15 suì de nǚhái, tā zài jiàoshì lǐ tūrán kàn bùjiàn le, yǎnjīng wánquán zhèngcháng, jīngguò yīgè yuè de xīnlǐ zhìliáo, tūrán jiù hǎo le.",
+      "pinyin": "nǐ xiǎng yào zhīdào xīnlǐ yālì zěnme yǐngxiǎng yǎnjīng ma? shàng gè yuè, wǒ jiēzhěn le yígè 15 suì de nǚhái, tā zài jiàoshì lǐ tūrán kàn bújiàn le, yǎnjīng wánquán zhèngcháng, jīngguò yígè yuè de xīnlǐ zhìliáo, tūrán jiù hǎo le.",
       "ko": "심리적 스트레스가 어떻게 눈에 영향을 주는지 알고 싶으세요? 지난달에 15살 소녀를 진료했는데, 교실에서 갑자기 앞이 안 보인다고 했어요. 눈은 완전히 정상이었는데, 한 달간 심리 치료를 받고 갑자기 나았죠.",
       "note": "단어: 影响(yǐngxiǎng, 영향), 治疗(zhìliáo, 치료)\n문법: 怎么 + 동사 (어떻게 ~하는가)"
     },
@@ -1294,7 +1294,7 @@
       "start": 1828.96,
       "end": 1834.4,
       "zh": "那如果是一串数字呢？3.1415926？我没跟你开玩笑。",
-      "pinyin": "nà rúguǒ shì yī chuàn shùzì ne? 3.1415926? wǒ méi gēn nǐ kāiwánxiào.",
+      "pinyin": "nà rúguǒ shì yí chuàn shùzì ne? 3.1415926? wǒ méi gēn nǐ kāiwánxiào.",
       "ko": "그럼 숫자 줄이라면요? 3.1415926이요? 농담하는 거 아니에요.",
       "note": "단어: 开玩笑(kāiwánxiào, 농담하다)\n문법: 如果~呢? (만약 ~라면 어떨까요?)"
     },
@@ -1302,7 +1302,7 @@
       "start": 1834.4,
       "end": 1841.76,
       "zh": "就是一串数字，在我视野的正中间。",
-      "pinyin": "jiùshì yī chuàn shùzì, zài wǒ shìyě de zhèng zhōngjiān.",
+      "pinyin": "jiùshì yí chuàn shùzì, zài wǒ shìyě de zhèng zhōngjiān.",
       "ko": "그냥 숫자 줄이에요. 제 시야 정중앙에 있어요.",
       "note": "단어: 视野(shìyě, 시야), 正中间(zhèngzhōngjiān, 정중앙)\n문법: 就是(jiùshì, 바로 ~이다)"
     },
@@ -1334,7 +1334,7 @@
       "start": 1857.2,
       "end": 1900.2,
       "zh": "换做一般的病人，我就让他去精神科了，但是没必要，你就是太累了，休息几天吧，去多几天假，和李瑶，孩子，我什么？豆豆啊，一起去，放心，很快就会恢复。",
-      "pinyin": "huànzuò yībān de bìngrén, wǒ jiù ràng tā qù jīngshénkē le, dànshì méi bìyào, nǐ jiùshì tài lèi le, xiūxi jǐ tiān ba, qù duō jǐ tiān jià, hé Lǐ Yáo, háizi, wǒ shénme? Dòudòu a, yīqǐ qù, fàngxīn, hěn kuài jiù huì huīfù.",
+      "pinyin": "huànzuò yìbān de bìngrén, wǒ jiù ràng tā qù jīngshénkē le, dànshì méi bìyào, nǐ jiùshì tài lèi le, xiūxi jǐ tiān ba, qù duō jǐ tiān jià, hé Lǐ Yáo, háizi, wǒ shénme? Dòudòu a, yìqǐ qù, fàngxīn, hěn kuài jiù huì huīfù.",
       "ko": "보통 환자라면 정신과로 보냈겠지만, 그럴 필요 없어요. 그냥 너무 피곤한 거예요. 며칠 쉬세요. 휴가 좀 더 내서 리야오랑 아이랑... 뭐라고요? 도우랑 같이 가세요. 안심하세요, 금방 회복될 거예요.",
       "note": "단어: 精神科(jīngshénkē, 정신과), 恢复(huīfù, 회복하다)\n문법: 换做(huànzuò, ~라면/바꾸어 말하면)"
     },
@@ -1342,7 +1342,7 @@
       "start": 1900.2,
       "end": 1903.2,
       "zh": "就是这样一个倒计时，就在我的眼前，一秒一秒分毫不差地走着。",
-      "pinyin": "jiùshì zhèyàng yīgè dàojìshí, jiù zài wǒ de yǎnqián, yī miǎo yī miǎo fēnháobùchā de zǒuzhe.",
+      "pinyin": "jiùshì zhèyàng yígè dàojìshí, jiù zài wǒ de yǎnqián, yì miǎo yì miǎo fēnháobùchā de zǒuzhe.",
       "ko": "그냥 이런 카운트다운이에요. 제 눈앞에서 1초 1초 오차 없이 움직이고 있어요.",
       "note": "단어: 倒计时(dàojìshí, 카운트다운), 分毫不差(fēnháobùchā, 오차 없이 정확하게)\n문법: ~着 (동작의 지속)"
     },
@@ -1366,7 +1366,7 @@
       "start": 1908.2,
       "end": 1912.2,
       "zh": "就在上个月，我们这里收治了一个女孩，15、16岁吧，她在教室里突然间什么都看不见了，完全是盲的。",
-      "pinyin": "jiù zài shàng gè yuè, wǒmen zhèlǐ shōuzhì le yīgè nǚhái, 15, 16 suì ba, tā zài jiàoshì lǐ tūránjiān shénme dōu kàn bùjiàn le, wánquán shì máng de.",
+      "pinyin": "jiù zài shàng gè yuè, wǒmen zhèlǐ shōuzhì le yígè nǚhái, 15, 16 suì ba, tā zài jiàoshì lǐ tūránjiān shénme dōu kàn bújiàn le, wánquán shì máng de.",
       "ko": "지난달에 우리 병원에서 15, 16살 정도 된 소녀를 받았는데, 교실에서 갑자기 아무것도 안 보인다고 했어요. 완전히 앞이 안 보이는 상태였죠.",
       "note": "단어: 收治(shōuzhì, 입원시켜 치료하다), 突然间(tūránjiān, 갑자기)\n문법: 什么都 + 부정 (아무것도 ~않다)"
     },
@@ -1382,7 +1382,7 @@
       "start": 1915.2,
       "end": 1920.2,
       "zh": "后来，精神科的专家对她进行了一个月的心理治疗，又是突然间，她的眼睛恢复了正常视力。",
-      "pinyin": "hòulái, jīngshénkē de zhuānjiā duì tā jìnxíng le yīgè yuè de xīnlǐ zhìliáo, yòu shì tūránjiān, tā de yǎnjīng huīfù le zhèngcháng shìlì.",
+      "pinyin": "hòulái, jīngshénkē de zhuānjiā duì tā jìnxíng le yígè yuè de xīnlǐ zhìliáo, yòu shì tūránjiān, tā de yǎnjīng huīfù le zhèngcháng shìlì.",
       "ko": "나중에 정신과 전문의가 한 달간 심리 치료를 했는데, 또 갑자기 눈이 정상 시력을 회복했어요.",
       "note": "단어: 专家(zhuānjiā, 전문가), 恢复(huīfù, 회복하다)\n문법: 进行(jìnxíng, ~을 진행하다)"
     },
@@ -1406,7 +1406,7 @@
       "start": 1925.2,
       "end": 1927.2,
       "zh": "我说的也都是一点可查的呀，你们家里要也是学医的。",
-      "pinyin": "wǒ shuō de yě dōu shì yīdiǎn kě chá de ya, nǐmen jiālǐ yào yěshì xuéyī de.",
+      "pinyin": "wǒ shuō de yě dōu shì yìdiǎn kě chá de ya, nǐmen jiālǐ yào yěshì xuéyī de.",
       "ko": "제가 말한 건 다 확인할 수 있는 거예요. 당신네 가족도 의학을 공부했잖아요.",
       "note": "단어: 可查(kěchá, 확인할 수 있는), 学医(xuéyī, 의학을 공부하다)\n문법: ~的 (강조)"
     },
@@ -1454,7 +1454,7 @@
       "start": 2107.44,
       "end": 2109.2,
       "zh": "超导研究中心也有一台。",
-      "pinyin": "Chāodǎo yánjiū zhōngxīn yě yǒu yī tái.",
+      "pinyin": "Chāodǎo yánjiū zhōngxīn yě yǒu yì tái.",
       "ko": "초전도 연구 센터에도 한 대 있습니다.",
       "note": "단어: 超导(chāodǎo, 초전도), 研究中心(yánjiū zhōngxīn, 연구 센터)\n문법: 也(또한) + 有(있다)"
     },
@@ -1622,7 +1622,7 @@
       "start": 2234.96,
       "end": 2236.0,
       "zh": "试一下。",
-      "pinyin": "Shì yīxià.",
+      "pinyin": "Shì yíxià.",
       "ko": "한번 해보세요.",
       "note": "문법: 동사 + 一下 (한번 ~해보다)\n회화: 가볍게 권유할 때 씁니다."
     },
@@ -1662,7 +1662,7 @@
       "start": 2252.04,
       "end": 2253.16,
       "zh": "试一下。",
-      "pinyin": "Shì yīxià.",
+      "pinyin": "Shì yíxià.",
       "ko": "한번 해보세요.",
       "note": "회화: 상대방에게 다시 한번 권유할 때 씁니다."
     },
@@ -1678,7 +1678,7 @@
       "start": 2257.32,
       "end": 2260.6,
       "zh": "你知道我们现在是全国唯一一家做纳米实验的吗？",
-      "pinyin": "Nǐ zhīdào wǒmen xiànzài shì quánguó wéiyī yī jiā zuò nàmǐ shíyàn de ma?",
+      "pinyin": "Nǐ zhīdào wǒmen xiànzài shì quánguó wéiyī yì jiā zuò nàmǐ shíyàn de ma?",
       "ko": "우리가 현재 전국에서 유일하게 나노 실험을 하는 곳인 거 아시나요?",
       "note": "단어: 全国(quánguó, 전국), 唯一(wéiyī, 유일한), 实验(shíyàn, 실험)"
     },
@@ -1686,7 +1686,7 @@
       "start": 2264.52,
       "end": 2267.6,
       "zh": "我知道我们现在的研究碰到了一些瓶颈。",
-      "pinyin": "Wǒ zhīdào wǒmen xiànzài de yánjiū pèngdào le yīxiē píngjǐng.",
+      "pinyin": "Wǒ zhīdào wǒmen xiànzài de yánjiū pèngdào le yìxiē píngjǐng.",
       "ko": "현재 우리 연구가 몇 가지 병목 현상에 부딪혔다는 건 압니다.",
       "note": "단어: 碰到(pèngdào, 부딪히다), 瓶颈(píngjǐng, 병목/난관)"
     },
@@ -1702,7 +1702,7 @@
       "start": 2271.88,
       "end": 2275.64,
       "zh": "就算不在我们手上解决，后面的人也会把它解决的。",
-      "pinyin": "Jiùsuàn bù zài wǒmen shǒushàng jiějué, hòumiàn de rén yě huì bǎ tā jiějué de.",
+      "pinyin": "Jiùsuàn bú zài wǒmen shǒushàng jiějué, hòumiàn de rén yě huì bǎ tā jiějué de.",
       "ko": "우리 손에서 해결되지 않더라도 나중 사람들이 해결할 겁니다.",
       "note": "문법: 把 + 목적어 + 동사 (목적어를 어떻게 하다)"
     },
@@ -1710,7 +1710,7 @@
       "start": 2275.64,
       "end": 2278.4,
       "zh": "但是我不会放弃，我当然希望在我手里把这个问题解决掉。",
-      "pinyin": "Dànshì wǒ bù huì fàngqì, wǒ dāngrán xīwàng zài wǒ shǒulǐ bǎ zhège wèntí jiějué diào.",
+      "pinyin": "Dànshì wǒ bú huì fàngqì, wǒ dāngrán xīwàng zài wǒ shǒulǐ bǎ zhège wèntí jiějué diào.",
       "ko": "하지만 전 포기하지 않을 겁니다. 당연히 제 손으로 이 문제를 해결하고 싶습니다.",
       "note": "단어: 放弃(fàngqì, 포기하다), 希望(xīwàng, 희망하다)"
     },

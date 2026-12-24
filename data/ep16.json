@@ -38,9 +38,9 @@
       "start": 134.0,
       "end": 136.48,
       "zh": "至于他们做的是什么，一无所知。",
-      "pinyin": "Zhìyú tāmen zuò de shì shénme, yīwúsuǒzhī.",
+      "pinyin": "Zhìyú tāmen zuò de shì shénme, yìwúsuǒzhī.",
       "ko": "그들이 무엇을 했는지는 전혀 몰라요.",
-      "note": "단어: 至于(zhìyú, ~에 관해서는), 一无所知(yīwúsuǒzhī, 전혀 모르다)\n회화: 一无所知는 '아무것도 모른다'는 뜻의 성어예요."
+      "note": "단어: 至于(zhìyú, ~에 관해서는), 一无所知(yìwúsuǒzhī, 전혀 모르다)\n회화: 一无所知는 '아무것도 모른다'는 뜻의 성어예요."
     },
     {
       "start": 136.48,
@@ -126,7 +126,7 @@
       "start": 733.16,
       "end": 735.04,
       "zh": "你一个小小星官，",
-      "pinyin": "Nǐ yīgè xiǎoxiǎo xīngguān,",
+      "pinyin": "Nǐ yígè xiǎoxiǎo xīngguān,",
       "ko": "너 같은 작은 성관이,",
       "note": "단어: 星官(xīngguān, 옛날의 천문 관직)\n문법: 一个(한 명의)를 사용하여 비하하는 느낌을 줍니다."
     },
@@ -198,7 +198,7 @@
       "start": 750.04,
       "end": 751.6,
       "zh": "当然只有一个太阳，",
-      "pinyin": "Dāngrán zhǐyǒu yīgè tàiyáng,",
+      "pinyin": "Dāngrán zhǐyǒu yígè tàiyáng,",
       "ko": "당연히 태양은 하나뿐이고,",
       "note": "단어: 当然(dāngrán, 당연히), 只有(zhǐyǒu, 오직 ~만 있다)"
     },
@@ -294,7 +294,7 @@
       "start": 819.8,
       "end": 823.2,
       "zh": "让我再去想一想，再算一算，",
-      "pinyin": "Ràng wǒ zài qù xiǎng yī xiǎng, zài suàn yī suàn,",
+      "pinyin": "Ràng wǒ zài qù xiǎng yì xiǎng, zài suàn yí suàn,",
       "ko": "다시 한번 생각해 보고, 다시 계산해 보게.",
       "note": "문법: 동사 + 一 + 동사(한번 ~해보다)는 가벼운 동작을 나타냅니다."
     },
@@ -302,7 +302,7 @@
       "start": 823.48,
       "end": 825.56,
       "zh": "我会，我会证实这一点的。",
-      "pinyin": "wǒ huì, wǒ huì zhèngshí zhè yīdiǎn de.",
+      "pinyin": "wǒ huì, wǒ huì zhèngshí zhè yìdiǎn de.",
       "ko": "제가, 제가 이 점을 증명하겠습니다.",
       "note": "단어: 证实(zhèngshí, 증명하다/확인하다)"
     },
@@ -382,7 +382,7 @@
       "start": 846.2,
       "end": 848.0,
       "zh": "牛顿学士偷了一匹快马，",
-      "pinyin": "Niúdùn xuéshì tōu le yī pǐ kuàimǎ,",
+      "pinyin": "Niúdùn xuéshì tōu le yì pǐ kuàimǎ,",
       "ko": "뉴턴 학사가 빠른 말을 훔쳐서,",
       "note": "단어: 牛顿(Niúdùn, 뉴턴), 学士(xuéshì, 학사), 偷(tōu, 훔치다)"
     },
@@ -462,7 +462,7 @@
       "start": 862.96,
       "end": 864.0,
       "zh": "请你挥一挥。",
-      "pinyin": "Qǐng nǐ huī yī huī.",
+      "pinyin": "Qǐng nǐ huī yì huī.",
       "ko": "한번 휘둘러 봐라.",
       "note": "단어: 挥(huī, 휘두르다)\n문법: 동사 + 一 + 동사(한번 ~해보다)는 가벼운 동작입니다."
     },
@@ -534,7 +534,7 @@
       "start": 1423.2,
       "end": 1423.84,
       "zh": "请你回一回。",
-      "pinyin": "Qǐng nǐ huí yī huí.",
+      "pinyin": "Qǐng nǐ huí yì huí.",
       "ko": "잠시 돌아가세요.",
       "note": "단어: 回(huí, 돌아가다)\n문법: 동사 + 一回: 잠시 ~하다\n회화: '잠시 ~하세요'는 '동사 + 一回'를 붙여보세요."
     },
@@ -622,7 +622,7 @@
       "start": 1754.04,
       "end": 1757.96,
       "zh": "我不确定它是否正确，但你的反应告诉我，它是。",
-      "pinyin": "Wǒ bù quèdìng tā shìfǒu zhèngquè, dàn nǐ de fǎnyìng gàosù wǒ, tā shì.",
+      "pinyin": "Wǒ bú quèdìng tā shìfǒu zhèngquè, dàn nǐ de fǎnyìng gàosù wǒ, tā shì.",
       "ko": "그게 맞는지 확신할 수 없었지만, 네 반응을 보니 맞는 것 같아.",
       "note": "단어: 确定(quèdìng, 확신하다), 反应(fǎnyìng, 반응)\n문법: 是否(shìfǒu, ~인지 아닌지)"
     },
@@ -670,7 +670,7 @@
       "start": 1782.84,
       "end": 1784.12,
       "zh": "你不是主。",
-      "pinyin": "Nǐ bùshì Zhǔ.",
+      "pinyin": "Nǐ búshì Zhǔ.",
       "ko": "넌 주(主)가 아니야.",
       "note": "문법: A 不是 B (A는 B가 아니다)"
     },
@@ -742,9 +742,9 @@
       "start": 1829.6,
       "end": 1830.6,
       "zh": "统帅站在哪一边？",
-      "pinyin": "Tǒngshuài zhànzài nǎ yībiān?",
+      "pinyin": "Tǒngshuài zhànzài nǎ yìbiān?",
       "ko": "통솔자는 어느 편에 서 있지?",
-      "note": "단어: 站在(zhànzài, ~에 서 있다), 一边(yībiān, 한쪽 편)"
+      "note": "단어: 站在(zhànzài, ~에 서 있다), 一边(yìbiān, 한쪽 편)"
     },
     {
       "start": 1832.0,
@@ -814,9 +814,9 @@
       "start": 1909.6,
       "end": 1911.2,
       "zh": "一直都找不到方向。",
-      "pinyin": "Yīzhí dōu zhǎobùdào fāngxiàng.",
+      "pinyin": "Yìzhí dōu zhǎobúdào fāngxiàng.",
       "ko": "계속 방향을 찾지 못했어.",
-      "note": "단어: 一直(yīzhí, 계속), 方向(fāngxiàng, 방향)\n문법: 동사 + 不 + 결과보어 (찾을 수 없다)"
+      "note": "단어: 一直(yìzhí, 계속), 方向(fāngxiàng, 방향)\n문법: 동사 + 不 + 결과보어 (찾을 수 없다)"
     },
     {
       "start": 1912.4,
@@ -830,7 +830,7 @@
       "start": 1914.0,
       "end": 1915.2,
       "zh": "我还不确定。",
-      "pinyin": "Wǒ hái bù quèdìng.",
+      "pinyin": "Wǒ hái bú quèdìng.",
       "ko": "아직 확신할 수 없어.",
       "note": "단어: 确定(quèdìng, 확신하다)"
     },
@@ -926,7 +926,7 @@
       "start": 1941.6,
       "end": 1942.4,
       "zh": "你不是主。",
-      "pinyin": "Nǐ bùshì Zhǔ.",
+      "pinyin": "Nǐ búshì Zhǔ.",
       "ko": "넌 주(主)가 아니야.",
       "note": "문법: A 不是 B (A는 B가 아니다)"
     },
@@ -1014,7 +1014,7 @@
       "start": 1982.0,
       "end": 1983.2,
       "zh": "卫成只走出了小小的这一步。",
-      "pinyin": "Wèi Chéng zhǐ zǒuchūle xiǎoxiǎo de zhè yī bù.",
+      "pinyin": "Wèi Chéng zhǐ zǒuchūle xiǎoxiǎo de zhè yí bù.",
       "ko": "웨이청은 작은 한 걸음을 내디뎠을 뿐이야.",
       "note": "단어: 走出(zǒuchū, 내디디다/나오다)"
     },
@@ -1230,9 +1230,9 @@
       "start": 2222.12,
       "end": 2223.76,
       "zh": "你曾经也是我们的一员，",
-      "pinyin": "nǐ céngjīng yěshì wǒmen de yīyuán,",
+      "pinyin": "nǐ céngjīng yěshì wǒmen de yìyuán,",
       "ko": "당신도 한때는 우리 일원이었는데,",
-      "note": "단어: 曾经(céngjīng, 한때/일찍이), 一员(yīyuán, 일원)\n회화: ~도 역시 ~였다는 표현입니다."
+      "note": "단어: 曾经(céngjīng, 한때/일찍이), 一员(yìyuán, 일원)\n회화: ~도 역시 ~였다는 표현입니다."
     },
     {
       "start": 2224.52,
@@ -1278,9 +1278,9 @@
       "start": 2238.8,
       "end": 2241.12,
       "zh": "我们都等不到主降临了。",
-      "pinyin": "wǒmen dōu děng bù dào zhǔ jiànglín le.",
+      "pinyin": "wǒmen dōu děng bú dào zhǔ jiànglín le.",
       "ko": "우리 둘 다 주님의 강림을 기다릴 수 없다는 걸요.",
-      "note": "단어: 降临(jiànglín, 강림하다)\n문법: 等不到(děng bù dào, 기다려도 ~할 수 없다) 결과 보어입니다."
+      "note": "단어: 降临(jiànglín, 강림하다)\n문법: 等不到(děng bú dào, 기다려도 ~할 수 없다) 결과 보어입니다."
     },
     {
       "start": 2242.08,
@@ -1446,9 +1446,9 @@
       "start": 2342.2,
       "end": 2344.64,
       "zh": "去创造一个全新的、",
-      "pinyin": "qù chuàngzào yīgè quánxīn de,",
+      "pinyin": "qù chuàngzào yígè quánxīn de,",
       "ko": "완전히 새로운,",
-      "note": "단어: 创造(chuàngzào, 창조하다), 全新(quánxīn, 완전히 새로운)\n문법: ~一个(yīgè, 하나의) 수량사입니다."
+      "note": "단어: 创造(chuàngzào, 창조하다), 全新(quánxīn, 완전히 새로운)\n문법: ~一个(yígè, 하나의) 수량사입니다."
     },
     {
       "start": 2345.2,
@@ -1494,9 +1494,9 @@
       "start": 2356.2,
       "end": 2357.64,
       "zh": "不就是我们的纲领吗？",
-      "pinyin": "bù jiùshì wǒmen de gānglǐng ma?",
+      "pinyin": "bú jiùshì wǒmen de gānglǐng ma?",
       "ko": "우리의 강령을 실현하는 거 아닌가요?",
-      "note": "단어: 纲领(gānglǐng, 강령)\n문법: ~不就是(bù jiùshì, ~이 아닌가?) 반어법입니다."
+      "note": "단어: 纲领(gānglǐng, 강령)\n문법: ~不就是(bú jiùshì, ~이 아닌가?) 반어법입니다."
     },
     {
       "start": 2358.2,
@@ -1710,9 +1710,9 @@
       "start": 2450.2,
       "end": 2451.64,
       "zh": "不过还好，",
-      "pinyin": "bùguò hái hǎo,",
+      "pinyin": "búguò hái hǎo,",
       "ko": "하지만 다행히도,",
-      "note": "단어: 不过(bùguò, 하지만), 还好(hái hǎo, 다행이다)\n회화: 안도감을 표현할 때 씁니다."
+      "note": "단어: 不过(búguò, 하지만), 还好(hái hǎo, 다행이다)\n회화: 안도감을 표현할 때 씁니다."
     },
     {
       "start": 2452.2,
@@ -1782,9 +1782,9 @@
       "start": 2468.2,
       "end": 2469.64,
       "zh": "才会把这一切视为是降临。",
-      "pinyin": "cáihuì bǎ zhè yīqiè shìwéi shì jiànglín.",
+      "pinyin": "cáihuì bǎ zhè yíqiè shìwéi shì jiànglín.",
       "ko": "이 모든 것을 강림으로 간주할 수 있어요.",
-      "note": "단어: 这一切(zhè yīqiè, 이 모든 것), 视为(shìwéi, ~로 간주하다), 降临(jiànglín, 강림)\n문법: 把 + 목적어 + 동사(목적어를 ~하다) 패턴입니다."
+      "note": "단어: 这一切(zhè yíqiè, 이 모든 것), 视为(shìwéi, ~로 간주하다), 降临(jiànglín, 강림)\n문법: 把 + 목적어 + 동사(목적어를 ~하다) 패턴입니다."
     },
     {
       "start": 2470.2,
@@ -2032,7 +2032,7 @@
       "zh": "It's only been one day.",
       "pinyin": "It's only been one day.",
       "ko": "겨우 하루 지났어요.",
-      "note": "단어: 一天(yītiān, 하루)\n문법: ~才(~cái, 겨우 ~이다) 강조 표현입니다."
+      "note": "단어: 一天(yìtiān, 하루)\n문법: ~才(~cái, 겨우 ~이다) 강조 표현입니다."
     }
   ]
 }

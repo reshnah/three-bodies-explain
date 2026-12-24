@@ -30,9 +30,9 @@
       "start": 111.92,
       "end": 113.44,
       "zh": "你闺女等了你一晚上。",
-      "pinyin": "Nǐ guīnǚ děng le nǐ yī wǎnshàng.",
+      "pinyin": "Nǐ guīnǚ děng le nǐ yì wǎnshàng.",
       "ko": "네 딸이 너를 밤새 기다렸어.",
-      "note": "단어: 闺女(guīnǚ, 딸), 一晚上(yī wǎnshàng, 밤새)\n문법: 동사+了+시간(동작의 지속 시간)"
+      "note": "단어: 闺女(guīnǚ, 딸), 一晚上(yì wǎnshàng, 밤새)\n문법: 동사+了+시간(동작의 지속 시간)"
     },
     {
       "start": 114.16,
@@ -70,7 +70,7 @@
       "start": 121.68,
       "end": 123.36,
       "zh": "不要让我自己去看农场主的事情。",
-      "pinyin": "Bùyào ràng wǒ zìjǐ qù kàn nóngchǎngzhǔ de shìqing.",
+      "pinyin": "Búyào ràng wǒ zìjǐ qù kàn nóngchǎngzhǔ de shìqing.",
       "ko": "나보고 혼자 농장주 문제를 보지 말라고 했잖아.",
       "note": "단어: 农场主(nóngchǎngzhǔ, 농장주), 事情(shìqing, 일/문제)\n문법: 不要+동사(하지 마라)"
     },
@@ -142,7 +142,7 @@
       "start": 671.36,
       "end": 673.48,
       "zh": "另一方面，我们必须现在采取行动。",
-      "pinyin": "Lìng yī fāngmiàn, wǒmen bìxū xiànzài cǎiqǔ xíngdòng.",
+      "pinyin": "Lìng yì fāngmiàn, wǒmen bìxū xiànzài cǎiqǔ xíngdòng.",
       "ko": "다른 한편으로는, 우리는 지금 당장 행동을 취해야 합니다.",
       "note": "단어: 必须(bìxū, 반드시 ~해야 한다), 행동(xíngdòng, 행동)\n문법: 必须 + 동사: 반드시 ~해야 한다\n회화: '采取行动'은 '조치를 취하다'라는 뜻의 격식 있는 표현이에요."
     },
@@ -158,7 +158,7 @@
       "start": 675.48,
       "end": 678.96,
       "zh": "你的战区是唯一一个在控制下的，对吧？",
-      "pinyin": "nǐ de zhànqū shì wéiyī yīgè zài kòngzhì xià de, duì ba?",
+      "pinyin": "nǐ de zhànqū shì wéiyī yígè zài kòngzhì xià de, duì ba?",
       "ko": "당신의 전구만이 유일하게 통제하에 있는 곳이죠, 맞습니까?",
       "note": "단어: 战区(zhànqū, 전구/전투 구역), 唯一(wéiyī, 유일한)\n문법: ~是~的: 강조 구문\n회화: '对吧?'는 '맞죠?'라고 확인하는 표현이에요."
     },
@@ -174,7 +174,7 @@
       "start": 680.8,
       "end": 684.52,
       "zh": "我不知道明天会不会也像你们一样。",
-      "pinyin": "Wǒ bù zhīdào míngtiān huì bù huì yě xiàng nǐmen yīyàng.",
+      "pinyin": "Wǒ bù zhīdào míngtiān huì bú huì yě xiàng nǐmen yíyàng.",
       "ko": "내일은 우리도 당신들과 같은 상황이 되지 않을지 모르겠습니다.",
       "note": "단어: 明天(míngtiān, 내일), 像(xiàng, ~와 같다)\n문법: 像 A 一样: A와 똑같다\n회화: '像你们一样'은 '당신들과 똑같이'라는 뜻이에요."
     },
@@ -182,9 +182,9 @@
       "start": 684.52,
       "end": 688.16,
       "zh": "我们的一举一动都暴露在敌人面前。",
-      "pinyin": "Wǒmen de yī jǔ yī dòng dōu bàolù zài dírén miànqián.",
+      "pinyin": "Wǒmen de yì jǔ yí dòng dōu bàolù zài dírén miànqián.",
       "ko": "우리의 일거수일투족이 모두 적에게 노출되어 있습니다.",
-      "note": "단어: 一举一动(yījǔyīdòng, 일거수일투족), 暴露(bàolù, 노출)\n문법: 都(dōu) + 동사: 모두 ~하다\n회화: '一举一动'은 아주 자주 쓰는 사자성어예요."
+      "note": "단어: 一举一动(yìjǔyídòng, 일거수일투족), 暴露(bàolù, 노출)\n문법: 都(dōu) + 동사: 모두 ~하다\n회화: '一举一动'은 아주 자주 쓰는 사자성어예요."
     },
     {
       "start": 688.16,
@@ -214,7 +214,7 @@
       "start": 697.52,
       "end": 703.12,
       "zh": "我宁可面对一场真正的战争，也不想像现在这样，做一只等待感恩节的火鸡。",
-      "pinyin": "Wǒ nìngkě miànduì yī chǎng zhēnzhèng de zhànzhēng, yě bùxiǎng xiàng xiànzài zhèyàng, zuò yī zhī děngdài gǎn'ēnjié de huǒjī.",
+      "pinyin": "Wǒ nìngkě miànduì yì chǎng zhēnzhèng de zhànzhēng, yě bùxiǎng xiàng xiànzài zhèyàng, zuò yì zhī děngdài gǎn'ēnjié de huǒjī.",
       "ko": "저는 차라리 진짜 전쟁을 마주하고 싶지, 지금처럼 추수감사절을 기다리는 칠면조가 되고 싶지는 않습니다.",
       "note": "단어: 宁可(nìngkě, 차라리 ~하겠다), 战争(zhànzhēng, 전쟁)\n문법: 宁可 A 也不 B: B하느니 차라리 A하겠다\n회화: '宁可'는 선택의 상황에서 아주 강한 의지를 보여줘요."
     },
@@ -246,9 +246,9 @@
       "start": 1075.68,
       "end": 1080.68,
       "zh": "所以我再问你一次，你是谁？",
-      "pinyin": "Suǒyǐ wǒ zài wèn nǐ yīcì, nǐ shì shéi?",
+      "pinyin": "Suǒyǐ wǒ zài wèn nǐ yícì, nǐ shì shéi?",
       "ko": "그래서 다시 한번 묻죠. 당신은 누구입니까?",
-      "note": "단어: 再(zài, 다시), 一次(yīcì, 한 번)\n문법: 再 + 동사 (다시 ~하다)"
+      "note": "단어: 再(zài, 다시), 一次(yícì, 한 번)\n문법: 再 + 동사 (다시 ~하다)"
     },
     {
       "start": 1080.68,
@@ -262,7 +262,7 @@
       "start": 1085.76,
       "end": 1091.0,
       "zh": "那不是你应该问的问题。",
-      "pinyin": "Nà bùshì nǐ yīnggāi wèn de wèntí.",
+      "pinyin": "Nà búshì nǐ yīnggāi wèn de wèntí.",
       "ko": "그건 당신이 물어야 할 질문이 아닙니다.",
       "note": "문법: 应该(yīnggāi, ~해야 한다)"
     },
@@ -302,7 +302,7 @@
       "start": 1111.56,
       "end": 1113.52,
       "zh": "从前，有一个农场。",
-      "pinyin": "Cóngqián, yǒu yī gè nóngchǎng.",
+      "pinyin": "Cóngqián, yǒu yí gè nóngchǎng.",
       "ko": "옛날에 농장이 하나 있었어요.",
       "note": "단어: 从前(cóngqián, 옛날에), 农场(nóngchǎng, 농장)"
     },
@@ -318,9 +318,9 @@
       "start": 1114.48,
       "end": 1116.28,
       "zh": "你是不是要告诉我",
-      "pinyin": "Nǐ shì bùshì yào gàosù wǒ",
+      "pinyin": "Nǐ shì búshì yào gàosù wǒ",
       "ko": "당신 나한테 말하려는 거죠?",
-      "note": "문법: 是不是(shì bù shì, ~인가요?)"
+      "note": "문법: 是不是(shì bú shì, ~인가요?)"
     },
     {
       "start": 1116.28,
@@ -334,7 +334,7 @@
       "start": 1117.96,
       "end": 1119.88,
       "zh": "或者是一只火鸡，对吧？",
-      "pinyin": "Huòzhě shì yī zhī huǒjī, duì ba?",
+      "pinyin": "Huòzhě shì yì zhī huǒjī, duì ba?",
       "ko": "아니면 칠면조라고 말이죠, 그렇죠?",
       "note": "단어: 或者(huòzhě, 혹은), 火鸡(huǒjī, 칠면조)"
     },
@@ -374,7 +374,7 @@
       "start": 1129.16,
       "end": 1131.72,
       "zh": "他也不会雇佣你这种笨火鸡去工作。",
-      "pinyin": "Tā yě bù huì gùyōng nǐ zhè zhǒng bèn huǒjī qù gōngzuò.",
+      "pinyin": "Tā yě bú huì gùyōng nǐ zhè zhǒng bèn huǒjī qù gōngzuò.",
       "ko": "당신 같은 멍청한 칠면조를 고용해서 일하게 하진 않을 겁니다.",
       "note": "단어: 雇佣(gùyōng, 고용하다), 笨(bèn, 멍청한)"
     },
@@ -438,7 +438,7 @@
       "start": 1141.56,
       "end": 1142.44,
       "zh": "你还不够格。",
-      "pinyin": "Nǐ hái bù gòugé.",
+      "pinyin": "Nǐ hái bú gòugé.",
       "ko": "당신은 자격이 없어요.",
       "note": "단어: 够格(gòugé, 자격이 되다)"
     },
@@ -630,7 +630,7 @@
       "start": 1672.84,
       "end": 1676.76,
       "zh": "我们不遗余力地观察和计算，攀登科技树，为了不被毁灭。",
-      "pinyin": "Wǒmen bùyíyúlì de guānchá hé jìsuàn, pāndēng kējìshù, wèile bù bèi huǐmiè.",
+      "pinyin": "Wǒmen bùyíyúlì de guānchá hé jìsuàn, pāndēng kējìshù, wèile bú bèi huǐmiè.",
       "ko": "우리는 전력을 다해 관찰하고 계산하며, 과학 기술을 발전시켜 멸망하지 않으려 하죠.",
       "note": "단어: 不遗余力(bùyíyúlì, 전력을 다하다), 毁灭(huǐmiè, 멸망하다)\n문법: 被(bèi)를 사용한 피동문입니다."
     },
@@ -662,9 +662,9 @@
       "start": 1740.92,
       "end": 1743.6,
       "zh": "你的问题，麻烦汪教授解释一下。",
-      "pinyin": "Nǐ de wèntí, máfan Wāng jiàoshòu jiěshì yīxià.",
+      "pinyin": "Nǐ de wèntí, máfan Wāng jiàoshòu jiěshì yíxià.",
       "ko": "당신의 질문은 왕 교수님께 설명해 달라고 부탁하세요.",
-      "note": "단어: 麻烦(máfán, 번거롭게 하다/부탁하다), 解释(jiěshì, 설명하다)\n문법: 동사 + 一下(yīxià, 잠시/한번)로 부탁을 부드럽게 합니다."
+      "note": "단어: 麻烦(máfán, 번거롭게 하다/부탁하다), 解释(jiěshì, 설명하다)\n문법: 동사 + 一下(yíxià, 잠시/한번)로 부탁을 부드럽게 합니다."
     },
     {
       "start": 1794.76,
@@ -678,7 +678,7 @@
       "start": 1806.4,
       "end": 1808.4,
       "zh": "我是谁并不重要。",
-      "pinyin": "Wǒ shì shéi bìng bù zhòngyào.",
+      "pinyin": "Wǒ shì shéi bìng bú zhòngyào.",
       "ko": "제가 누구인지는 중요하지 않습니다.",
       "note": "단어: 重要(zhòngyào, 중요하다)\n문법: 并不(bìng bù, 결코 ~않다)를 써서 강조합니다."
     },
@@ -694,7 +694,7 @@
       "start": 1831.6,
       "end": 1834.0,
       "zh": "从前，有一个农场。",
-      "pinyin": "Cóngqián, yǒu yīgè nóngchǎng.",
+      "pinyin": "Cóngqián, yǒu yígè nóngchǎng.",
       "ko": "옛날에 농장이 하나 있었어요.",
       "note": "단어: 从前(cóngqián, 옛날에), 农场(nóngchǎng, 농장)\n회화: 동화나 이야기를 시작할 때 쓰는 필수 표현입니다."
     },
@@ -718,9 +718,9 @@
       "start": 1909.2,
       "end": 1910.8,
       "zh": "如果我真的有嫌疑，我就不会坐在这儿。",
-      "pinyin": "Rúguǒ wǒ zhēnde yǒu xiányí, wǒ jiù bù huì zuò zài zhèr.",
+      "pinyin": "Rúguǒ wǒ zhēnde yǒu xiányí, wǒ jiù bú huì zuò zài zhèr.",
       "ko": "제가 정말 혐의가 있다면 여기 앉아 있지 않겠죠.",
-      "note": "단어: 嫌疑(xiányí, 혐의/의심)\n문법: 不会(bù huì, ~하지 않을 것이다)로 미래의 추측을 나타냅니다."
+      "note": "단어: 嫌疑(xiányí, 혐의/의심)\n문법: 不会(bú huì, ~하지 않을 것이다)로 미래의 추측을 나타냅니다."
     },
     {
       "start": 1913.6,
@@ -742,9 +742,9 @@
       "start": 1937.6,
       "end": 1939.6,
       "zh": "所以你也不用介意把名单交出去。",
-      "pinyin": "Suǒyǐ nǐ yě bùyòng jièyì bǎ míngdān jiāo chūqù.",
+      "pinyin": "Suǒyǐ nǐ yě búyòng jièyì bǎ míngdān jiāo chūqù.",
       "ko": "그러니 명단을 넘기는 걸 신경 쓰지 않아도 돼요.",
-      "note": "단어: 介意(jièyì, 신경 쓰다/괘념하다), 名单(míngdān, 명단)\n문법: 不用(bùyòng, ~할 필요 없다)는 아주 유용한 표현입니다."
+      "note": "단어: 介意(jièyì, 신경 쓰다/괘념하다), 名单(míngdān, 명단)\n문법: 不用(búyòng, ~할 필요 없다)는 아주 유용한 표현입니다."
     },
     {
       "start": 1955.2,
@@ -838,7 +838,7 @@
       "start": 3451.0,
       "end": 3454.0,
       "zh": "其实，是每一个人都应该做的。",
-      "pinyin": "Qíshí, shì měi yīgè rén dōu yīnggāi zuò de.",
+      "pinyin": "Qíshí, shì měi yígè rén dōu yīnggāi zuò de.",
       "ko": "사실, 모두가 당연히 해야 할 일이죠.",
       "note": "단어: 其实(qíshí, 사실), 应该(yīnggāi, ~해야 한다)\n문법: 每 + 양사 + 명사 (모든 ~)"
     },
@@ -870,7 +870,7 @@
       "start": 3507.0,
       "end": 3509.0,
       "zh": "是我非常欣赏的一点。",
-      "pinyin": "Shì wǒ fēicháng xīnshǎng de yīdiǎn.",
+      "pinyin": "Shì wǒ fēicháng xīnshǎng de yìdiǎn.",
       "ko": "제가 정말 높이 사는 점이에요.",
       "note": "단어: 欣赏(xīnshǎng, 감상하다/높이 평가하다)\n문법: ~的一点 (~한 점)"
     },
@@ -894,7 +894,7 @@
       "start": 3519.0,
       "end": 3522.0,
       "zh": "今后的谈话，你就不要录音了。",
-      "pinyin": "Jīnhòu de tánhuà, nǐ jiù bùyào lùyīnle.",
+      "pinyin": "Jīnhòu de tánhuà, nǐ jiù búyào lùyīnle.",
       "ko": "앞으로의 대화는 녹음하지 마세요.",
       "note": "단어: 今后(jīnhòu, 앞으로), 谈话(tánhuà, 대화), 录音(lùyīn, 녹음)\n문법: 不要 + 동사 (~하지 마라)"
     },
@@ -1094,7 +1094,7 @@
       "start": 3641.0,
       "end": 3643.0,
       "zh": "你们科学家不就爱这么说话吗？",
-      "pinyin": "Nǐmen kēxuéjiā bù jiù ài zhème shuōhuà ma?",
+      "pinyin": "Nǐmen kēxuéjiā bú jiù ài zhème shuōhuà ma?",
       "ko": "당신들 과학자들은 원래 이렇게 말하기 좋아하잖아요?",
       "note": "문법: 不就~吗 (원래 ~하지 않은가? - 반어법)\n회화: 상대방의 습관을 꼬집을 때 쓰는 표현입니다."
     },
@@ -1198,7 +1198,7 @@
       "start": 3719.0,
       "end": 3721.0,
       "zh": "作战中心一定是被人严密监视了。",
-      "pinyin": "zuòzhàn zhōngxīn yīdìng shì bèi rén yánmì jiānshìle.",
+      "pinyin": "zuòzhàn zhōngxīn yídìng shì bèi rén yánmì jiānshìle.",
       "ko": "작전 센터가 누군가에게 철저히 감시당하고 있는 게 분명해요.",
       "note": "단어: 作战中心(zuòzhàn zhōngxīn, 작전 센터), 严密(yánmì, 철저히), 监视(jiānshì, 감시하다)\n문법: 被 + 사람 + 동사 (피동형)"
     },
@@ -1206,7 +1206,7 @@
       "start": 3722.0,
       "end": 3724.0,
       "zh": "我们不要再被动了。",
-      "pinyin": "Wǒmen bùyào zài bèidòngle.",
+      "pinyin": "Wǒmen búyào zài bèidòngle.",
       "ko": "더 이상 수동적으로 있지 말아요.",
       "note": "단어: 被动(bèidòng, 수동적)\n문법: 不要 + 동사 (~하지 마라)"
     },
@@ -1230,7 +1230,7 @@
       "start": 3732.0,
       "end": 3733.0,
       "zh": "不怕他防着我？",
-      "pinyin": "bùpà tā fángzhe wǒ?",
+      "pinyin": "búpà tā fángzhe wǒ?",
       "ko": "그가 저를 경계할까 봐 걱정 안 되세요?",
       "note": "단어: 防(fáng, 경계하다/방비하다)\n회화: '防着'는 상대방이 나를 의심하거나 경계하는 상태를 말합니다."
     },
@@ -1246,7 +1246,7 @@
       "start": 3737.0,
       "end": 3739.0,
       "zh": "最重要的不是你泄不泄密。",
-      "pinyin": "Zuì zhòngyào de bùshì nǐ xiè bù xiè mì.",
+      "pinyin": "Zuì zhòngyào de búshì nǐ xiè bú xiè mì.",
       "ko": "가장 중요한 건 당신이 기밀을 누설하느냐 아니냐가 아니에요.",
       "note": "단어: 重要(zhòngyào, 중요하다), 泄密(xiè mì, 기밀 누설)\n문법: 不是 A 而是 B (A가 아니라 B이다)"
     },
@@ -1270,7 +1270,7 @@
       "start": 3746.0,
       "end": 3749.0,
       "zh": "但是为了安全起见，我还是得跟你一起去健身房，跟你聊聊。",
-      "pinyin": "Dànshì wèile ānquán qǐjiàn, wǒ háishì děi gēn nǐ yīqǐ qù jiànshēnfáng, gēn nǐ liáoliáo.",
+      "pinyin": "Dànshì wèile ānquán qǐjiàn, wǒ háishì děi gēn nǐ yìqǐ qù jiànshēnfáng, gēn nǐ liáoliáo.",
       "ko": "하지만 안전을 위해서, 제가 헬스장에 같이 가서 이야기 좀 나누죠.",
       "note": "단어: 安全起见(ānquán qǐjiàn, 안전을 위해), 健身房(jiànshēnfáng, 헬스장)\n문법: 为了~ ( ~를 위해서)"
     },

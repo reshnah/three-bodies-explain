@@ -22,7 +22,7 @@
       "start": 147.56,
       "end": 153.24,
       "zh": "我在最后一份报告，承认自己在这件事情上的无能为力。",
-      "pinyin": "Wǒ zài zuìhòu yī fèn bàogào, chéngrèn zìjǐ zài zhè jiàn shìqing shàng de wúnéngwéilì.",
+      "pinyin": "Wǒ zài zuìhòu yí fèn bàogào, chéngrèn zìjǐ zài zhè jiàn shìqing shàng de wúnéngwéilì.",
       "ko": "마지막 보고서에서 저는 이 일에 대해 제가 무력했다는 것을 인정했습니다.",
       "note": "단어: 承认(chéngrèn, 인정하다), 无能为力(wúnéngwéilì, 어찌할 도리가 없다)\n문법: 在~上: ~면에서/관점에서"
     },
@@ -30,7 +30,7 @@
       "start": 159.44,
       "end": 162.0,
       "zh": "这可是个展新的课题，能够开展研究本身就是一种进步。",
-      "pinyin": "Zhè kěshì gè zhǎnxīn de kètí, nénggòu kāizhǎn yánjiū běnshēn jiùshì yī zhǒng jìnbù.",
+      "pinyin": "Zhè kěshì gè zhǎnxīn de kètí, nénggòu kāizhǎn yánjiū běnshēn jiùshì yì zhǒng jìnbù.",
       "ko": "이건 아주 새로운 과제이니, 연구를 시작할 수 있다는 것 자체가 진보입니다.",
       "note": "단어: 课题(kètí, 과제), 进步(jìnbù, 진보/발전)\n문법: 本身: 그 자체"
     },
@@ -78,15 +78,15 @@
       "start": 225.84,
       "end": 227.4,
       "zh": "我们一直在帮叶文洁做研究。",
-      "pinyin": "Wǒmen yīzhí zài bāng Yè Wénjié zuò yánjiū.",
+      "pinyin": "Wǒmen yìzhí zài bāng Yè Wénjié zuò yánjiū.",
       "ko": "우리는 계속 예원지에의 연구를 돕고 있습니다.",
-      "note": "단어: 一直(yīzhí, 계속), 帮(bāng, 돕다)\n문법: 一直 + 동사: 계속 ~하다"
+      "note": "단어: 一直(yìzhí, 계속), 帮(bāng, 돕다)\n문법: 一直 + 동사: 계속 ~하다"
     },
     {
       "start": 229.8,
       "end": 231.6,
       "zh": "如果她有了突破，那功劳也有我们的一份。",
-      "pinyin": "Rúguǒ tā yǒu le tūpò, nà gōngláo yě yǒu wǒmen de yī fèn.",
+      "pinyin": "Rúguǒ tā yǒu le tūpò, nà gōngláo yě yǒu wǒmen de yí fèn.",
       "ko": "그녀가 돌파구를 찾으면, 그 공로도 우리 몫이 될 겁니다.",
       "note": "단어: 突破(tūpò, 돌파구/돌파), 功劳(gōngláo, 공로)\n문법: 如果 A, 就 B: 만약 A라면 B하다"
     },
@@ -102,7 +102,7 @@
       "start": 241.24,
       "end": 242.36,
       "zh": "当然，我们想法都一样。",
-      "pinyin": "Dāngrán, wǒmen xiǎngfǎ dōu yīyàng.",
+      "pinyin": "Dāngrán, wǒmen xiǎngfǎ dōu yíyàng.",
       "ko": "물론이죠, 우리 생각은 똑같습니다.",
       "note": "단어: 当然(dāngrán, 물론), 想法(xiǎngfǎ, 생각)\n문법: 跟 A 一样: A와 똑같다"
     },
@@ -150,7 +150,7 @@
       "start": 503.44,
       "end": 510.64,
       "zh": "我知道我可能有点啰嗦，但我有必要把这些话一字不落地告诉你。",
-      "pinyin": "wǒ zhīdào wǒ kěnéng yǒudiǎn luōsuo, dàn wǒ yǒu bìyào bǎ zhèxiē huà yīzìbùlù de gàosù nǐ.",
+      "pinyin": "wǒ zhīdào wǒ kěnéng yǒudiǎn luōsuo, dàn wǒ yǒu bìyào bǎ zhèxiē huà yízìbúlù de gàosù nǐ.",
       "ko": "제가 좀 장황했을지도 모르지만, 이 말들을 빠짐없이 전해드려야 할 필요가 있습니다.",
       "note": "단어: 啰嗦(luōsuo, 장황하다/잔소리가 많다), 必要(bìyào, 필요하다)\n문법: 把 + 목적어 + 동사: 목적어를 ~하다"
     },
@@ -166,7 +166,7 @@
       "start": 514.92,
       "end": 517.64,
       "zh": "我当时有过一个猜测。",
-      "pinyin": "wǒ dāngshí yǒuguò yīgè cāicè.",
+      "pinyin": "wǒ dāngshí yǒuguò yígè cāicè.",
       "ko": "그 당시 저는 한 가지 추측을 했었습니다.",
       "note": "단어: 当时(dāngshí, 그 당시), 猜测(cāicè, 추측)"
     },
@@ -190,7 +190,7 @@
       "start": 533.64,
       "end": 541.04,
       "zh": "这种连续的吸收和再发射过程非常漫长，毕竟一个光子脱离太阳可能需要一千年。",
-      "pinyin": "zhè zhǒng liánxù de xīshōu hé zài fāshè guòchéng fēicháng màncháng, bìjìng yīgè guāngzǐ tuōlí tàiyáng kěnéng xūyào yīqiān nián.",
+      "pinyin": "zhè zhǒng liánxù de xīshōu hé zài fāshè guòchéng fēicháng màncháng, bìjìng yígè guāngzǐ tuōlí tàiyáng kěnéng xūyào yìqiān nián.",
       "ko": "이런 연속적인 흡수와 재방출 과정은 매우 길어서, 결국 광자 하나가 태양을 벗어나는 데 1,000년이 걸릴 수도 있습니다.",
       "note": "단어: 连续(liánxù, 연속적인), 漫长(màncháng, 매우 길다), 毕竟(bìjìng, 어쨌든/결국)"
     },
@@ -214,7 +214,7 @@
       "start": 560.16,
       "end": 564.64,
       "zh": "你可以把它想成一个缓慢下滑的斜坡。",
-      "pinyin": "nǐ kěyǐ bǎ tā xiǎngchéng yīgè huǎnmàn xiàhuá de xiépō.",
+      "pinyin": "nǐ kěyǐ bǎ tā xiǎngchéng yígè huǎnmàn xiàhuá de xiépō.",
       "ko": "이것을 완만하게 내려가는 비탈길이라고 생각하면 됩니다.",
       "note": "단어: 缓慢(huǎnmàn, 완만한), 斜坡(xiépō, 비탈길)\n문법: 把 + 목적어 + 생각하다: ~를 ~라고 생각하다"
     },
@@ -222,7 +222,7 @@
       "start": 566.08,
       "end": 568.44,
       "zh": "但我的太阳结构数学模型，却产生了一个新的结果。",
-      "pinyin": "dàn wǒ de tàiyáng jiégòu shùxué móxíng, què chǎnshēngle yīgè xīn de jiéguǒ.",
+      "pinyin": "dàn wǒ de tàiyáng jiégòu shùxué móxíng, què chǎnshēngle yígè xīn de jiéguǒ.",
       "ko": "하지만 제 태양 구조 수학 모델은 새로운 결과를 낳았습니다.",
       "note": "단어: 结构(jiégòu, 구조), 数学模型(shùxué móxíng, 수학 모델), 结果(jiéguǒ, 결과)"
     },
@@ -238,7 +238,7 @@
       "start": 577.4,
       "end": 581.56,
       "zh": "就像一级一级向下的台阶。",
-      "pinyin": "jiù xiàng yījí yījí xiàngxià de táijiē.",
+      "pinyin": "jiù xiàng yìjí yìjí xiàngxià de táijiē.",
       "ko": "마치 한 계단 한 계단 내려가는 계단과 같습니다.",
       "note": "단어: 台阶(táijiē, 계단)\n회화: ~就像~: ~는 ~와 같다"
     },
@@ -246,7 +246,7 @@
       "start": 581.56,
       "end": 591.08,
       "zh": "辐射区由里向外，每越过一个界面，辐射频率就明显的下降一个等级。",
-      "pinyin": "fúshèqū yóulǐ xiàngwài, měi yuèguò yīgè jièmiàn, fúshè pínlǜ jiù míngxiǎn de xiàjiàng yīgè děngjí.",
+      "pinyin": "fúshèqū yóulǐ xiàngwài, měi yuèguò yígè jièmiàn, fúshè pínlǜ jiù míngxiǎn de xiàjiàng yígè děngjí.",
       "ko": "복사층은 안에서 밖으로, 경계면을 하나 넘을 때마다 복사 주파수가 뚜렷하게 한 단계씩 낮아집니다.",
       "note": "단어: 等级(děngjí, 등급/단계), 明显(míngxiǎn, 뚜렷한)"
     },
@@ -254,7 +254,7 @@
       "start": 591.08,
       "end": 592.28,
       "zh": "你是说辐射频率不是渐变的？",
-      "pinyin": "nǐ shì shuō fúshè pínlǜ bùshì jiànbiàn de?",
+      "pinyin": "nǐ shì shuō fúshè pínlǜ búshì jiànbiàn de?",
       "ko": "복사 주파수가 점진적으로 변하는 게 아니라는 말씀이신가요?",
       "note": "단어: 渐变(jiànbiàn, 점진적으로 변하다)\n회화: 你是说~: ~라는 말씀이신가요?"
     },
@@ -294,7 +294,7 @@
       "start": 613.04,
       "end": 620.6,
       "zh": "这一层层能量镜面，有许多奇妙的性质，其中最不可思议的是它的增益反射。",
-      "pinyin": "zhè yī céngcéng néngliàng jìngmiàn, yǒu xǔduō qímiào de xìngzhì, qízhōng zuì bùkěsīyì de shì tā de zēngyì fǎnshè.",
+      "pinyin": "zhè yì céngcéng néngliàng jìngmiàn, yǒu xǔduō qímiào de xìngzhì, qízhōng zuì bùkěsīyì de shì tā de zēngyì fǎnshè.",
       "ko": "이 층층이 쌓인 에너지 거울은 많은 신비로운 성질을 가지고 있는데, 그중 가장 놀라운 것은 증폭 반사입니다.",
       "note": "단어: 奇妙(qímiào, 신비롭다), 性质(xìngzhì, 성질), 增益(zēngyì, 증폭)"
     },
@@ -318,7 +318,7 @@
       "start": 642.24,
       "end": 647.64,
       "zh": "所以在太阳表面，你观察不到任何相应的扰动。",
-      "pinyin": "suǒyǐ zài tàiyáng biǎomiàn, nǐ guānchá bù dào rènhé xiāngyìng de rǎodòng.",
+      "pinyin": "suǒyǐ zài tàiyáng biǎomiàn, nǐ guānchá bú dào rènhé xiāngyìng de rǎodòng.",
       "ko": "그래서 태양 표면에서는 어떠한 상응하는 교란도 관찰할 수 없습니다.",
       "note": "단어: 表面(biǎomiàn, 표면), 观察(guānchá, 관찰하다), 扰动(rǎodòng, 교란)"
     },
@@ -382,7 +382,7 @@
       "start": 804.44,
       "end": 806.68,
       "zh": "超过一个阈值。",
-      "pinyin": "chāoguò yīgè yùzhí.",
+      "pinyin": "chāoguò yígè yùzhí.",
       "ko": "임계값을 넘어야 하죠.",
       "note": "단어: 超过(chāoguò, 초과하다), 阈值(yùzhí, 임계값)"
     },
@@ -406,9 +406,9 @@
       "start": 811.44,
       "end": 814.64,
       "zh": "都达不到这个阈值。",
-      "pinyin": "dōu dábùdào zhège yùzhí.",
+      "pinyin": "dōu dábúdào zhège yùzhí.",
       "ko": "모두 이 임계값에 도달하지 못합니다.",
-      "note": "문법: 达不到(dábùdào, 도달하지 못하다/불가능)"
+      "note": "문법: 达不到(dábúdào, 도달하지 못하다/불가능)"
     },
     {
       "start": 814.64,
@@ -462,7 +462,7 @@
       "start": 856.8,
       "end": 859.88,
       "zh": "但是有一个激动人心的可能性。",
-      "pinyin": "dànshì yǒu yīgè jīdòng rénxīn de kěnéngxìng.",
+      "pinyin": "dànshì yǒu yígè jīdòng rénxīn de kěnéngxìng.",
       "ko": "하지만 가슴 뛰는 가능성이 하나 있습니다.",
       "note": "단어: 激动人心(jīdòng rénxīn, 가슴 뛰게 하는), 可能性(kěnéngxìng, 가능성)"
     },
@@ -550,9 +550,9 @@
       "start": 901.32,
       "end": 903.6,
       "zh": "进一步的证实。",
-      "pinyin": "jìnyībù de zhèngshí.",
+      "pinyin": "jìnyíbù de zhèngshí.",
       "ko": "더 나아간 증명입니다.",
-      "note": "단어: 进一步(jìnyībù, 한 걸음 더/더 나아가), 证实(zhèngshí, 증명하다)"
+      "note": "단어: 进一步(jìnyíbù, 한 걸음 더/더 나아가), 证实(zhèngshí, 증명하다)"
     },
     {
       "start": 905.12,
@@ -614,7 +614,7 @@
       "start": 959.12,
       "end": 963.0,
       "zh": "有一个捷径。",
-      "pinyin": "yǒu yīgè jiéjìng.",
+      "pinyin": "yǒu yígè jiéjìng.",
       "ko": "지름길이 하나 있습니다.",
       "note": "단어: 捷径(jiéjìng, 지름길)"
     },
@@ -646,7 +646,7 @@
       "start": 975.0,
       "end": 977.88,
       "zh": "我怀疑雷政委不会同意。",
-      "pinyin": "wǒ huáiyí léi zhèngwěi bù huì tóngyì.",
+      "pinyin": "wǒ huáiyí léi zhèngwěi bú huì tóngyì.",
       "ko": "레이 정치위원이 동의하지 않을 것 같습니다.",
       "note": "단어: 怀疑(huáiyí, 의심하다), 同意(tóngyì, 동의하다)"
     },
@@ -670,7 +670,7 @@
       "start": 985.84,
       "end": 991.48,
       "zh": "以接收回波的方式，分析太阳电磁辐射的一些信息。",
-      "pinyin": "yǐ jiēshōu huíbō de fāngshì, fēnxī tàiyáng diàncírúshè de yīxiē xìnxī.",
+      "pinyin": "yǐ jiēshōu huíbō de fāngshì, fēnxī tàiyáng diàncírúshè de yìxiē xìnxī.",
       "ko": "반사파를 수신하는 방식으로 태양 전자기 복사의 정보를 분석하는 거죠.",
       "note": "단어: 回波(huíbō, 반사파/에코), 分析(fēnxī, 분석하다), 电磁辐射(diàncírúshè, 전자기 복사)"
     },
@@ -686,7 +686,7 @@
       "start": 994.96,
       "end": 1001.8,
       "zh": "而且与正在进行中的那些类地行星的探测雷达相比，技术上还要简单一些。",
-      "pinyin": "érqiě yǔ zhèngzài jìnxíng zhōng de nàxiē lèidì xíngxīng de tàncè léidá xiāngbǐ, jìshù shàng hái yào jiǎndān yīxiē.",
+      "pinyin": "érqiě yǔ zhèngzài jìnxíng zhōng de nàxiē lèidì xíngxīng de tàncè léidá xiāngbǐ, jìshù shàng hái yào jiǎndān yìxiē.",
       "ko": "게다가 현재 진행 중인 지구형 행성 탐사 레이더와 비교하면 기술적으로 훨씬 간단합니다.",
       "note": "단어: 类地行星(lèidì xíngxīng, 지구형 행성), 相比(xiāngbǐ, 비교하다), 简单(jiǎndān, 간단하다)"
     },
@@ -702,9 +702,9 @@
       "start": 1004.96,
       "end": 1006.0,
       "zh": "我想试一试。",
-      "pinyin": "wǒ xiǎng shì yī shì.",
+      "pinyin": "wǒ xiǎng shì yí shì.",
       "ko": "한번 시도해 보고 싶어요.",
-      "note": "회화: 试一试(shì yī shì, 한번 해보다)"
+      "note": "회화: 试一试(shì yí shì, 한번 해보다)"
     },
     {
       "start": 1006.0,
@@ -774,7 +774,7 @@
       "start": 1022.0,
       "end": 1024.0,
       "zh": "一旦被证实的话，",
-      "pinyin": "yīdàn bèi zhèngshí dehuà,",
+      "pinyin": "yídàn bèi zhèngshí dehuà,",
       "ko": "일단 증명되기만 하면,",
       "note": "문법: 一旦~的话(yīdàn~dehuà, 일단 ~하면)\n단어: 证实(zhèngshí, 증명하다)"
     },
@@ -790,7 +790,7 @@
       "start": 1026.0,
       "end": 1028.0,
       "zh": "这，一次，",
-      "pinyin": "zhè, yīcì,",
+      "pinyin": "zhè, yícì,",
       "ko": "이, 한 번,",
       "note": "회화: 강조할 때 쓰는 표현"
     },
@@ -814,7 +814,7 @@
       "start": 1032.0,
       "end": 1034.0,
       "zh": "就做一次，",
-      "pinyin": "jiù zuò yīcì,",
+      "pinyin": "jiù zuò yícì,",
       "ko": "딱 한 번만 하는 거예요,",
       "note": "회화: 딱 한 번만 부탁할 때"
     },
@@ -822,7 +822,7 @@
       "start": 1034.0,
       "end": 1036.0,
       "zh": "而且难度不大。",
-      "pinyin": "érqiě nándù bù dà.",
+      "pinyin": "érqiě nándù bú dà.",
       "ko": "게다가 난이도도 높지 않아요.",
       "note": "단어: 难度(nándù, 난이도)"
     },
@@ -902,7 +902,7 @@
       "start": 1054.0,
       "end": 1056.0,
       "zh": "咱们基地上上报的每一份报告，",
-      "pinyin": "zánmen jīdì shàng shàngbào de měi yī fèn bàogào,",
+      "pinyin": "zánmen jīdì shàng shàngbào de měi yí fèn bàogào,",
       "ko": "우리 기지에서 보고하는 모든 보고서를,",
       "note": "단어: 基地(jīdì, 기지), 上报(shàngbào, 보고하다), 报告(bàogào, 보고서)"
     },
@@ -942,15 +942,15 @@
       "start": 1064.0,
       "end": 1066.0,
       "zh": "这件事本身就不确定性。",
-      "pinyin": "zhè jiàn shì běnshēn jiù bù quèdìngxìng.",
+      "pinyin": "zhè jiàn shì běnshēn jiù bú quèdìngxìng.",
       "ko": "이 일 자체가 불확실성을 가지고 있어요.",
-      "note": "단어: 本身(běnshēn, 자체), 不确定性(bù quèdìngxìng, 불확실성)"
+      "note": "단어: 本身(běnshēn, 자체), 不确定性(bú quèdìngxìng, 불확실성)"
     },
     {
       "start": 1066.0,
       "end": 1068.0,
       "zh": "极大的不确定性。",
-      "pinyin": "jídà de bù quèdìngxìng.",
+      "pinyin": "jídà de bú quèdìngxìng.",
       "ko": "엄청난 불확실성이죠.",
       "note": "단어: 极大(jídà, 엄청난/극대한)"
     },
@@ -1182,7 +1182,7 @@
       "start": 1831.96,
       "end": 1836.4,
       "zh": "就算有回波，也太弱了，我们的无线电收不到。",
-      "pinyin": "jiùsuàn yǒu huíbō, yě tài ruò le, wǒmen de wúxiàndiàn shōu bù dào.",
+      "pinyin": "jiùsuàn yǒu huíbō, yě tài ruò le, wǒmen de wúxiàndiàn shōu bú dào.",
       "ko": "메아리가 있더라도 너무 약해서 우리 무전기로는 수신할 수 없어요.",
       "note": "문법: 就算~也~(jiùsuàn~yě~): 설령 ~하더라도 ~하다"
     },
@@ -1206,7 +1206,7 @@
       "start": 1845.88,
       "end": 1850.44,
       "zh": "它会把信号放大一亿倍。",
-      "pinyin": "tā huì bǎ xìnhào fàngdà yīyì bèi.",
+      "pinyin": "tā huì bǎ xìnhào fàngdà yíyì bèi.",
       "ko": "그것이 신호를 1억 배 증폭시킬 거예요.",
       "note": "문법: 把 + 목적어 + 동사 (把 + 신호 + 증폭시키다)"
     },
@@ -1262,7 +1262,7 @@
       "start": 2019.48,
       "end": 2027.48,
       "zh": "我把两张波形图叠在一起，如果它们吻合，就证明我的理论是正确的。",
-      "pinyin": "wǒ bǎ liǎng zhāng bōxíngtú dié zài yīqǐ, rúguǒ tāmen wěnhé, jiù zhèngmíng wǒ de lǐlùn shì zhèngquè de.",
+      "pinyin": "wǒ bǎ liǎng zhāng bōxíngtú dié zài yìqǐ, rúguǒ tāmen wěnhé, jiù zhèngmíng wǒ de lǐlùn shì zhèngquè de.",
       "ko": "두 장의 파형도를 겹쳐봤는데, 만약 일치한다면 제 이론이 맞다는 증거예요.",
       "note": "단어: 波形图(bōxíngtú, 파형도), 吻合(wěnhé, 일치하다), 证明(zhèngmíng, 증명하다)"
     },
@@ -1270,7 +1270,7 @@
       "start": 2048.68,
       "end": 2051.56,
       "zh": "做了一半，我就放弃了。",
-      "pinyin": "zuò le yībàn, wǒ jiù fàngqì le.",
+      "pinyin": "zuò le yíbàn, wǒ jiù fàngqì le.",
       "ko": "절반쯤 하다가 포기했어요.",
       "note": "단어: 放弃(fàngqì, 포기하다)"
     },
@@ -1310,7 +1310,7 @@
       "start": 2107.0,
       "end": 2121.92,
       "zh": "我不知道，在那一刻，地球文明发出的第一声啼哭，已经传遍了整个宇宙。",
-      "pinyin": "wǒ bù zhīdào, zài nà yīkè, dìqiú wénmíng fāchū de dì yī shēng tíkū, yǐjīng chuánbiàn le zhěnggè yǔzhòu.",
+      "pinyin": "wǒ bù zhīdào, zài nà yíkè, dìqiú wénmíng fāchū de dì yī shēng tíkū, yǐjīng chuánbiàn le zhěnggè yǔzhòu.",
       "ko": "저는 몰랐어요. 그 순간, 지구 문명이 내뱉은 첫 울음소리가 이미 온 우주에 퍼져나갔다는 것을요.",
       "note": "단어: 文明(wénmíng, 문명), 宇宙(yǔzhòu, 우주)"
     },
@@ -1318,7 +1318,7 @@
       "start": 2149.24,
       "end": 2165.28,
       "zh": "那道由太阳放大后的电波，像一道壮丽的潮汐，越过了木星轨道。",
-      "pinyin": "nà dào yóu tàiyáng fàngdà hòu de diànbō, xiàng yī dào zhuànglì de cháoxī, yuèguò le mùxīng guǐdào.",
+      "pinyin": "nà dào yóu tàiyáng fàngdà hòu de diànbō, xiàng yí dào zhuànglì de cháoxī, yuèguò le mùxīng guǐdào.",
       "ko": "태양에 의해 증폭된 그 전파는 장엄한 조수처럼 목성 궤도를 넘어갔어요.",
       "note": "단어: 壮丽(zhuànglì, 장엄하다), 轨道(guǐdào, 궤도)"
     },
@@ -1334,7 +1334,7 @@
       "start": 2200.08,
       "end": 2213.64,
       "zh": "当时我无法想象，那次发射，不过是一个美丽的肥皂泡，破灭之后，让我回到了平静的生活。",
-      "pinyin": "dāngshí wǒ wúfǎ xiǎngxiàng, nà cì fāshè, bùguò shì yīgè měilì de féizàopào, pòmiè zhīhòu, ràng wǒ huídào le píngjìng de shēnghuó.",
+      "pinyin": "dāngshí wǒ wúfǎ xiǎngxiàng, nà cì fāshè, búguò shì yígè měilì de féizàopào, pòmiè zhīhòu, ràng wǒ huídào le píngjìng de shēnghuó.",
       "ko": "당시 저는 상상할 수 없었어요. 그 발사가 아름다운 비눗방울에 불과했고, 터진 뒤에야 평온한 삶으로 돌아왔다는 것을요.",
       "note": "단어: 想象(xiǎngxiàng, 상상하다), 肥皂泡(féizàopào, 비눗방울), 平静(píngjìng, 평온하다)"
     },
@@ -1382,7 +1382,7 @@
       "start": 2301.52,
       "end": 2308.4,
       "zh": "我开始用理性的目光，审视那些曾经伤害过我的疯狂和仇恨，以及人类邪恶的一面。",
-      "pinyin": "Wǒ kāishǐ yòng lǐxìng de mùguāng, shěnshì nàxiē céngjīng shānghàiguò wǒ de fēngkuáng hé chóuhèn, yǐjí rénlèi xié'è de yīmiàn.",
+      "pinyin": "Wǒ kāishǐ yòng lǐxìng de mùguāng, shěnshì nàxiē céngjīng shānghàiguò wǒ de fēngkuáng hé chóuhèn, yǐjí rénlèi xié'è de yímiàn.",
       "ko": "저는 이성적인 시각으로 저를 상처 입혔던 광기와 증오, 그리고 인류의 사악한 면을 직시하기 시작했습니다.",
       "note": "단어: 理性(lǐxìng, 이성), 审视(shěnshì, 직시하다)\n문법: 曾经(céngjīng, 일찍이/한때)\n회화: 伤害过我(나를 상처 입혔다)는 과거 경험을 말할 때 씁니다."
     },
@@ -1406,9 +1406,9 @@
       "start": 2336.36,
       "end": 2339.44,
       "zh": "实际上，人类的非理性，一直在上演。",
-      "pinyin": "Shíjìshang, rénlèi de fēilǐxìng, yīzhí zài shàngyǎn.",
+      "pinyin": "Shíjìshang, rénlèi de fēilǐxìng, yìzhí zài shàngyǎn.",
       "ko": "사실, 인류의 비이성적인 모습은 계속해서 나타나고 있었습니다.",
-      "note": "단어: 实际上(shíjìshang, 사실), 非理性(fēilǐxìng, 비이성)\n문법: 一直(yīzhí, 계속)\n회화: 一直在上演(계속 상연 중이다/벌어지고 있다)는 비유적 표현입니다."
+      "note": "단어: 实际上(shíjìshang, 사실), 非理性(fēilǐxìng, 비이성)\n문법: 一直(yìzhí, 계속)\n회화: 一直在上演(계속 상연 중이다/벌어지고 있다)는 비유적 표현입니다."
     },
     {
       "start": 2362.8,
@@ -1422,9 +1422,9 @@
       "start": 2371.72,
       "end": 2374.48,
       "zh": "荒地一天天在增加。",
-      "pinyin": "Huāngdì yītiāntiān zài zēngjiā.",
+      "pinyin": "Huāngdì yìtiāntiān zài zēngjiā.",
       "ko": "황무지가 하루가 다르게 늘어났습니다.",
-      "note": "단어: 荒地(huāngdì, 황무지), 增加(zēngjiā, 증가하다)\n문법: 一天天(yītiāntiān, 하루하루)\n회화: 一天比一天(하루하루 갈수록)과 비슷합니다."
+      "note": "단어: 荒地(huāngdì, 황무지), 增加(zēngjiā, 증가하다)\n문법: 一天天(yìtiāntiān, 하루하루)\n회화: 一天比一天(하루하루 갈수록)과 비슷합니다."
     },
     {
       "start": 2374.48,
@@ -1462,9 +1462,9 @@
       "start": 2394.6,
       "end": 2397.84,
       "zh": "海底，核潜艇像幽灵一样在巡逻。",
-      "pinyin": "Hǎidǐ, héqiántǐng xiàng yōulíng yīyàng zài xúnluó.",
+      "pinyin": "Hǎidǐ, héqiántǐng xiàng yōulíng yíyàng zài xúnluó.",
       "ko": "해저에는 핵잠수함이 유령처럼 순찰하고 있었습니다.",
-      "note": "단어: 海底(hǎidǐ, 해저), 巡逻(xúnluó, 순찰)\n문법: 像~一样(xiàng~yīyàng, ~처럼)\n회화: 像幽灵一样(유령처럼)은 아주 좋은 비유입니다."
+      "note": "단어: 海底(hǎidǐ, 해저), 巡逻(xúnluó, 순찰)\n문법: 像~一样(xiàng~yíyàng, ~처럼)\n회화: 像幽灵一样(유령처럼)은 아주 좋은 비유입니다."
     },
     {
       "start": 2400.56,
@@ -1478,7 +1478,7 @@
       "start": 2406.68,
       "end": 2414.44,
       "zh": "一艘拉斐特级或者扬基级核潜艇，就足以摧毁几百座城市，杀害几亿人。",
-      "pinyin": "Yī sōu Lāfěitè jí huòzhě Yángjī jí héqiántǐng, jiù zúyǐ cuīhuǐ jǐbǎi zuò chéngshì, shāhài jǐyì rén.",
+      "pinyin": "Yì sōu Lāfěitè jí huòzhě Yángjī jí héqiántǐng, jiù zúyǐ cuīhuǐ jǐbǎi zuò chéngshì, shāhài jǐyì rén.",
       "ko": "라파예트급이나 양키급 핵잠수함 한 척이면 수백 개의 도시를 파괴하고 수억 명을 살해하기에 충분했습니다.",
       "note": "단어: 摧毁(cuīhuǐ, 파괴하다), 杀害(shāhài, 살해하다)\n문법: 足以(zúyǐ, ~하기에 충분하다)\n회화: 足以摧毁(파괴하기에 충분하다)는 강조 표현입니다."
     },
@@ -1486,9 +1486,9 @@
       "start": 2419.32,
       "end": 2423.88,
       "zh": "核武器，像恒星一样强大。",
-      "pinyin": "Héwǔqì, xiàng héngxīng yīyàng qiángdà.",
+      "pinyin": "Héwǔqì, xiàng héngxīng yíyàng qiángdà.",
       "ko": "핵무기는 항성처럼 강력합니다.",
-      "note": "단어: 恒星(héngxīng, 항성), 强大(qiángdà, 강력하다)\n문법: 像~一样(xiàng~yīyàng, ~처럼)\n회화: 像恒星一样强大(항성처럼 강력하다)는 멋진 비유입니다."
+      "note": "단어: 恒星(héngxīng, 항성), 强大(qiángdà, 강력하다)\n문법: 像~一样(xiàng~yíyàng, ~처럼)\n회화: 像恒星一样强大(항성처럼 강력하다)는 멋진 비유입니다."
     },
     {
       "start": 2425.52,
@@ -1502,15 +1502,15 @@
       "start": 2436.92,
       "end": 2441.8,
       "zh": "跟它们相比，热核炸弹，不过就是一个温柔的蜡烛。",
-      "pinyin": "Gēn tāmen xiāngbǐ, rèhé zhàdàn, bùguò jiùshì yīgè wēnróu de làzhú.",
+      "pinyin": "Gēn tāmen xiāngbǐ, rèhé zhàdàn, búguò jiùshì yígè wēnróu de làzhú.",
       "ko": "그것들에 비하면 열핵폭탄은 그저 부드러운 촛불에 불과합니다.",
-      "note": "단어: 相比(xiāngbǐ, 비교하다), 温柔(wēnróu, 부드러운)\n문법: 不过就是(bùguò jiùshì, ~에 불과하다)\n회화: 不过就是(그저 ~일 뿐이다)는 낮춰 말할 때 씁니다."
+      "note": "단어: 相比(xiāngbǐ, 비교하다), 温柔(wēnróu, 부드러운)\n문법: 不过就是(búguò jiùshì, ~에 불과하다)\n회화: 不过就是(그저 ~일 뿐이다)는 낮춰 말할 때 씁니다."
     },
     {
       "start": 2444.68,
       "end": 2448.76,
       "zh": "如果人类获得了那些力量中的一种，",
-      "pinyin": "Rúguǒ rénlèi huòdéle nàxiē lìliàng zhōng de yī zhǒng,",
+      "pinyin": "Rúguǒ rénlèi huòdéle nàxiē lìliàng zhōng de yì zhǒng,",
       "ko": "만약 인류가 그 힘 중 하나를 얻게 된다면,",
       "note": "단어: 获得(huòdé, 얻다), 力量(lìliàng, 힘)\n문법: 如果(rúguǒ, 만약)\n회화: 如果获得了(만약 얻게 된다면)은 가정법입니다."
     },
@@ -1534,15 +1534,15 @@
       "start": 2461.72,
       "end": 2467.2,
       "zh": "那时的我，陷入了一种奉献目标的缺失。",
-      "pinyin": "Nà shí de wǒ, xiànrùle yī zhǒng fèngxiàn mùbiāo de quēshī.",
+      "pinyin": "Nà shí de wǒ, xiànrùle yì zhǒng fèngxiàn mùbiāo de quēshī.",
       "ko": "그때의 저는 헌신할 목표가 없다는 상실감에 빠져 있었습니다.",
-      "note": "단어: 陷入(xiànrù, 빠지다), 缺失(quēshī, 결핍/상실)\n문법: 一种(yī zhǒng, 일종의)\n회화: 陷入了(빠졌다)는 부정적인 상황에 자주 씁니다."
+      "note": "단어: 陷入(xiànrù, 빠지다), 缺失(quēshī, 결핍/상실)\n문법: 一种(yì zhǒng, 일종의)\n회화: 陷入了(빠졌다)는 부정적인 상황에 자주 씁니다."
     },
     {
       "start": 2467.2,
       "end": 2472.16,
       "zh": "我是一个理想主义者，希望将自己的才华，奉献给一个伟大的目标。",
-      "pinyin": "Wǒ shì yīgè lǐxiǎng zhǔyì zhě, xīwàng jiāng zìjǐ de cáihuá, fèngxiàn gěi yīgè wěidà de mùbiāo.",
+      "pinyin": "Wǒ shì yígè lǐxiǎng zhǔyì zhě, xīwàng jiāng zìjǐ de cáihuá, fèngxiàn gěi yígè wěidà de mùbiāo.",
       "ko": "저는 이상주의자로서 제 재능을 위대한 목표에 헌신하고 싶었습니다.",
       "note": "단어: 理想主义者(lǐxiǎng zhǔyì zhě, 이상주의자), 奉献(fèngxiàn, 헌신하다)\n문법: 将(jiāng, ~을/를)\n회화: 奉献给(헌신하다)는 목표를 말할 때 씁니다."
     },
@@ -1550,9 +1550,9 @@
       "start": 2472.16,
       "end": 2475.44,
       "zh": "可那时，我发现自己以前做的一切，都毫无意义。",
-      "pinyin": "Kě nà shí, wǒ fāxiàn zìjǐ yǐqián zuò de yīqiè, dōu háowú yìyì.",
+      "pinyin": "Kě nà shí, wǒ fāxiàn zìjǐ yǐqián zuò de yíqiè, dōu háowú yìyì.",
       "ko": "하지만 그때, 저는 제가 이전에 했던 모든 것이 아무런 의미가 없다는 것을 깨달았습니다.",
-      "note": "단어: 发现(fāxiàn, 발견하다), 毫无意义(háowú yìyì, 아무런 의미가 없다)\n문법: 一切(yīqiè, 모든 것)\n회화: 毫无意义(아무런 의미가 없다)는 허무함을 표현합니다."
+      "note": "단어: 发现(fāxiàn, 발견하다), 毫无意义(háowú yìyì, 아무런 의미가 없다)\n문법: 一切(yíqiè, 모든 것)\n회화: 毫无意义(아무런 의미가 없다)는 허무함을 표현합니다."
     },
     {
       "start": 2475.44,
@@ -1574,9 +1574,9 @@
       "start": 2493.08,
       "end": 2494.64,
       "zh": "一切，都被改变了。",
-      "pinyin": "Yīqiè, dōu bèi gǎibiànle.",
+      "pinyin": "Yíqiè, dōu bèi gǎibiànle.",
       "ko": "모든 것이 바뀌었습니다.",
-      "note": "단어: 一切(yīqiè, 모든 것), 改变(gǎibiàn, 바꾸다)\n문법: 被(bèi, ~에 의해)\n회화: 被改变了(바뀌었다)는 수동태 표현입니다."
+      "note": "단어: 一切(yíqiè, 모든 것), 改变(gǎibiàn, 바꾸다)\n문법: 被(bèi, ~에 의해)\n회화: 被改变了(바뀌었다)는 수동태 표현입니다."
     },
     {
       "start": 2507.08,

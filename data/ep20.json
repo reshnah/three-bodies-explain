@@ -14,9 +14,9 @@
       "start": 119.08,
       "end": 123.0,
       "zh": "所以从那个时候开始，你就一直在研究三体问题。",
-      "pinyin": "Suǒyǐ cóng nàge shíhòu kāishǐ, nǐ jiù yīzhí zài yánjiū sāntǐ wèntí.",
+      "pinyin": "Suǒyǐ cóng nàge shíhòu kāishǐ, nǐ jiù yìzhí zài yánjiū sāntǐ wèntí.",
       "ko": "그래서 그때부터 당신은 계속 삼체 문제를 연구했군요.",
-      "note": "단어: 研究(yánjiū, 연구하다), 三体(sāntǐ, 삼체)\n문법: 一直(yīzhí, 줄곧/계속) + 동사: 계속 ~하다"
+      "note": "단어: 研究(yánjiū, 연구하다), 三体(sāntǐ, 삼체)\n문법: 一直(yìzhí, 줄곧/계속) + 동사: 계속 ~하다"
     },
     {
       "start": 125.6,
@@ -54,7 +54,7 @@
       "start": 138.96,
       "end": 140.4,
       "zh": "但是我又不敬仰大师，",
-      "pinyin": "Dànshì wǒ yòu bù jìngyǎng dàshī,",
+      "pinyin": "Dànshì wǒ yòu bú jìngyǎng dàshī,",
       "ko": "하지만 저는 대가를 숭배하지도 않고,",
       "note": "단어: 敬仰(jìngyǎng, 존경하고 우러러보다), 大师(dàshī, 대가/거장)"
     },
@@ -118,7 +118,7 @@
       "start": 154.48,
       "end": 156.0,
       "zh": "就是对三体下一时间段运动状态的正确预测。",
-      "pinyin": "Jiùshì duì sāntǐ xià yī shíjiānduàn yùndòng zhuàngtài de zhèngquè yùcè.",
+      "pinyin": "Jiùshì duì sāntǐ xià yì shíjiānduàn yùndòng zhuàngtài de zhèngquè yùcè.",
       "ko": "바로 삼체의 다음 시간대 운동 상태에 대한 정확한 예측입니다.",
       "note": "단어: 状态(zhuàngtài, 상태), 预测(yùcè, 예측하다)"
     },
@@ -158,7 +158,7 @@
       "start": 742.32,
       "end": 745.76,
       "zh": "当然不会，魏成，你的方法可以是一个突破。",
-      "pinyin": "dāngrán bù huì, Wèi Chéng, nǐ de fāngfǎ kěyǐ shì yīgè tūpò.",
+      "pinyin": "dāngrán bú huì, Wèi Chéng, nǐ de fāngfǎ kěyǐ shì yígè tūpò.",
       "ko": "당연히 아니지. 웨이청, 당신의 방법은 돌파구가 될 수 있어.",
       "note": "단어: 当然(dāngrán, 당연히), 突破(tūpò, 돌파구/돌파하다)\n문법: 可以是 (일 수 있다)\n회화: 没问题 (문제없어)"
     },
@@ -166,7 +166,7 @@
       "start": 749.12,
       "end": 754.48,
       "zh": "一大群科学家尝试了近似的方法，为了寻找三体问题的稳定解。",
-      "pinyin": "yī dà qún kēxuéjiā chángshì le jìnsì de fāngfǎ, wèile xúnzhǎo sāntǐ wèntí de wěndìng jiě.",
+      "pinyin": "yí dà qún kēxuéjiā chángshì le jìnsì de fāngfǎ, wèile xúnzhǎo sāntǐ wèntí de wěndìng jiě.",
       "ko": "수많은 과학자가 삼체 문제의 안정적인 해를 찾기 위해 근사법을 시도했지.",
       "note": "단어: 尝试(chángshì, 시도하다), 寻找(xúnzhǎo, 찾다)\n문법: 为了 (하기 위해서)\n회화: 试试看 (한번 해봐)"
     },
@@ -182,7 +182,7 @@
       "start": 761.56,
       "end": 767.48,
       "zh": "此后，人们一直热衷于寻找这种特殊的稳定构型，但到目前为止，只发现了三四种。",
-      "pinyin": "cǐhòu, rénmen yīzhí rèzhōng yú xúnzhǎo zhè zhǒng tèshū de wěndìng gòuxíng, dàn dào mùqián wéizhǐ, zhǐ fāxiàn le sān sì zhǒng.",
+      "pinyin": "cǐhòu, rénmen yìzhí rèzhōng yú xúnzhǎo zhè zhǒng tèshū de wěndìng gòuxíng, dàn dào mùqián wéizhǐ, zhǐ fāxiàn le sān sì zhǒng.",
       "ko": "그 후 사람들은 이런 특별한 안정적 구성을 찾으려 애썼지만, 지금까지 겨우 서너 개만 발견됐어.",
       "note": "단어: 热衷(rèzhōng, 열중하다), 特殊(tèshū, 특별한)\n문법: 到目前为止 (지금까지)\n회화: 真的吗? (정말?)"
     },
@@ -198,7 +198,7 @@
       "start": 771.68,
       "end": 779.76,
       "zh": "我不敢说更多，因为我只找到了100多种，但我的目标是建立一个数学模型，",
-      "pinyin": "wǒ bù gǎn shuō gèng duō, yīnwèi wǒ zhǐ zhǎodào le 100 duō zhǒng, dàn wǒ de mùbiāo shì jiànlì yīgè shùxué móxíng,",
+      "pinyin": "wǒ bù gǎn shuō gèng duō, yīnwèi wǒ zhǐ zhǎodào le 100 duō zhǒng, dàn wǒ de mùbiāo shì jiànlì yígè shùxué móxíng,",
       "ko": "더 많이 있다고는 못 하겠어. 100여 개밖에 못 찾았거든. 하지만 내 목표는 수학적 모델을 만드는 거야.",
       "note": "단어: 目标(mùbiāo, 목표), 建立(jiànlì, 세우다/구축하다)\n문법: 只 (겨우/오직)\n회화: 加油 (파이팅)"
     },
@@ -310,9 +310,9 @@
       "start": 1317.88,
       "end": 1321.96,
       "zh": "我一直认为如果没有我",
-      "pinyin": "wǒ yīzhí rènwéi rúguǒ méiyǒu wǒ",
+      "pinyin": "wǒ yìzhí rènwéi rúguǒ méiyǒu wǒ",
       "ko": "전 항상 저 없어도",
-      "note": "- 단어: 一直(yīzhí, 항상/계속), 认为(rènwéi, 생각하다), 如果(rúguǒ, 만약)\n- 문법: 如果~的话: 만약 ~라면"
+      "note": "- 단어: 一直(yìzhí, 항상/계속), 认为(rènwéi, 생각하다), 如果(rúguǒ, 만약)\n- 문법: 如果~的话: 만약 ~라면"
     },
     {
       "start": 1321.96,
@@ -486,9 +486,9 @@
       "start": 1410.92,
       "end": 1412.12,
       "zh": "应该不再需要神学",
-      "pinyin": "yīnggāi bùzài xūyào shénxué",
+      "pinyin": "yīnggāi búzài xūyào shénxué",
       "ko": "더 이상 신학은 필요 없을 텐데요",
-      "note": "- 단어: 应该(yīnggāi, ~해야 한다/당연히 ~하다), 不再(bùzài, 더 이상 ~않다), 神学(shénxué, 신학)"
+      "note": "- 단어: 应该(yīnggāi, ~해야 한다/당연히 ~하다), 不再(búzài, 더 이상 ~않다), 神学(shénxué, 신학)"
     },
     {
       "start": 1412.12,
@@ -518,9 +518,9 @@
       "start": 1417.84,
       "end": 1419.96,
       "zh": "那是不是就意味着你的主",
-      "pinyin": "nà shìbùshì jiù yìwèizhe nǐ de zhǔ",
+      "pinyin": "nà shìbúshì jiù yìwèizhe nǐ de zhǔ",
       "ko": "그럼 당신의 주께서",
-      "note": "- 단어: 是不是(shìbùshì, ~인가요?), 意味着(yìwèizhe, 의미하다), 主(zhǔ, 주/신)"
+      "note": "- 단어: 是不是(shìbúshì, ~인가요?), 意味着(yìwèizhe, 의미하다), 主(zhǔ, 주/신)"
     },
     {
       "start": 1419.96,
@@ -606,7 +606,7 @@
       "start": 1449.96,
       "end": 1452.6,
       "zh": "这是一个三体文明的纪念碑",
-      "pinyin": "zhè shì yīgè sāntǐ wénmíng de jìniànbēi",
+      "pinyin": "zhè shì yígè sāntǐ wénmíng de jìniànbēi",
       "ko": "이것은 삼체 문명의 기념비이자",
       "note": "- 단어: 三体(sāntǐ, 삼체), 文明(wénmíng, 문명), 纪念碑(jìniànbēi, 기념비)"
     },
@@ -614,7 +614,7 @@
       "start": 1452.6,
       "end": 1454.0,
       "zh": "也是一个墓碑",
-      "pinyin": "yěshì yīgè mùbēi",
+      "pinyin": "yěshì yígè mùbēi",
       "ko": "묘비이기도 합니다",
       "note": "- 단어: 墓碑(mùbēi, 묘비)"
     },
@@ -630,7 +630,7 @@
       "start": 1455.72,
       "end": 1456.32,
       "zh": "一个努力",
-      "pinyin": "yīgè nǔlì",
+      "pinyin": "yígè nǔlì",
       "ko": "한 노력의",
       "note": "- 단어: 努力(nǔlì, 노력)"
     },
@@ -638,7 +638,7 @@
       "start": 1456.32,
       "end": 1459.8,
       "zh": "一个延续了近200个文明的努力",
-      "pinyin": "yīgè yánxù le jìn 200 gè wénmíng de nǔlì",
+      "pinyin": "yígè yánxù le jìn 200 gè wénmíng de nǔlì",
       "ko": "거의 200개 문명을 이어온 노력의",
       "note": "- 단어: 延续(yánxù, 이어지다/계속되다), 近(jìn, 거의/가까이)"
     },
@@ -678,7 +678,7 @@
       "start": 1469.4,
       "end": 1473.2,
       "zh": "这是一份能够解决三体问题的数学模型",
-      "pinyin": "zhè shì yī fèn nénggòu jiějué sāntǐ wèntí de shùxué móxíng",
+      "pinyin": "zhè shì yí fèn nénggòu jiějué sāntǐ wèntí de shùxué móxíng",
       "ko": "이것은 삼체 문제를 해결할 수 있는 수학 모델입니다",
       "note": "- 단어: 能够(nénggòu, ~할 수 있다), 数学(shùxué, 수학), 模型(móxíng, 모델)"
     },
@@ -686,7 +686,7 @@
       "start": 1473.2,
       "end": 1477.0,
       "zh": "这个模型是一种全新的算法，或许能够成功",
-      "pinyin": "zhège móxíng shì yī zhǒng quánxīn de suànfǎ, huòxǔ nénggòu chénggōng",
+      "pinyin": "zhège móxíng shì yì zhǒng quánxīn de suànfǎ, huòxǔ nénggòu chénggōng",
       "ko": "이 모델은 완전히 새로운 알고리즘이라 아마 성공할 수 있을 겁니다",
       "note": "- 단어: 全新(quánxīn, 완전히 새로운), 算法(suànfǎ, 알고리즘), 或许(huòxǔ, 아마도)"
     },
@@ -742,9 +742,9 @@
       "start": 1495.6,
       "end": 1498.0,
       "zh": "其中一半以上要比这高明的多",
-      "pinyin": "qízhōng yībàn yǐshàng yào bǐ zhè gāomíng de duō",
+      "pinyin": "qízhōng yíbàn yǐshàng yào bǐ zhè gāomíng de duō",
       "ko": "그중 절반 이상이 이것보다 훨씬 뛰어납니다",
-      "note": "- 단어: 其中(qízhōng, 그중), 一半(yībàn, 절반), 高明(gāomíng, 뛰어나다)\n- 문법: A 比 B + 형용사 + 多: A가 B보다 훨씬 ~하다"
+      "note": "- 단어: 其中(qízhōng, 그중), 一半(yíbàn, 절반), 高明(gāomíng, 뛰어나다)\n- 문법: A 比 B + 형용사 + 多: A가 B보다 훨씬 ~하다"
     },
     {
       "start": 1498.0,
@@ -774,7 +774,7 @@
       "start": 1510.8,
       "end": 1512.8,
       "zh": "三体其实是一个混沌系统",
-      "pinyin": "sāntǐ qíshí shì yīgè hùndùn xìtǒng",
+      "pinyin": "sāntǐ qíshí shì yígè hùndùn xìtǒng",
       "ko": "삼체는 사실 혼돈 시스템이에요",
       "note": "- 단어: 其实(qíshí, 사실), 混沌(hùndùn, 혼돈), 系统(xìtǒng, 시스템)"
     },
@@ -838,7 +838,7 @@
       "start": 1551.56,
       "end": 1553.2,
       "zh": "那就还有这样一种希望",
-      "pinyin": "nà jiù hái yǒu zhèyàng yī zhǒng xīwàng",
+      "pinyin": "nà jiù hái yǒu zhèyàng yì zhǒng xīwàng",
       "ko": "그럼 이런 희망이 하나 더 있겠네요",
       "note": "- 단어: 希望(xīwàng, 희망)"
     },
@@ -846,7 +846,7 @@
       "start": 1553.2,
       "end": 1556.0,
       "zh": "随着文明的发展，文明要到达另外一个高度",
-      "pinyin": "suízhe wénmíng de fāzhǎn, wénmíng yào dàodá lìngwài yīgè gāodù",
+      "pinyin": "suízhe wénmíng de fāzhǎn, wénmíng yào dàodá lìngwài yígè gāodù",
       "ko": "문명이 발전함에 따라 문명은 또 다른 높이에 도달해야 해요",
       "note": "- 단어: 随着(suízhe, ~함에 따라), 发展(fāzhǎn, 발전), 到达(dàodá, 도달하다), 另外(lìngwài, 또 다른)"
     },
@@ -886,7 +886,7 @@
       "start": 1613.2,
       "end": 1618.8,
       "zh": "但是，它让我们意识到，这一想法是多么的天真",
-      "pinyin": "dànshì, tā ràng wǒmen yìshí dào, zhè yī xiǎngfǎ shì duōme de tiānzhēn",
+      "pinyin": "dànshì, tā ràng wǒmen yìshí dào, zhè yì xiǎngfǎ shì duōme de tiānzhēn",
       "ko": "하지만 그것은 이 생각이 얼마나 순진한 것인지 깨닫게 해 줍니다",
       "note": "- 단어: 意识到(yìshí dào, 깨닫다), 想法(xiǎngfǎ, 생각), 天真(tiānzhēn, 순진하다)"
     },
@@ -910,7 +910,7 @@
       "start": 1627.2,
       "end": 1628.8,
       "zh": "它已经不是一个月亮",
-      "pinyin": "tā yǐjīng bùshì yīgè yuèliàng",
+      "pinyin": "tā yǐjīng búshì yígè yuèliàng",
       "ko": "이건 더 이상 달이 아니에요",
       "note": "- 단어: 已经(yǐjīng, 이미)"
     },
@@ -918,7 +918,7 @@
       "start": 1630.4,
       "end": 1632.8,
       "zh": "它是这颗星球的一个伴星",
-      "pinyin": "tā shì zhè kē xīngqiú de yīgè bànxīng",
+      "pinyin": "tā shì zhè kē xīngqiú de yígè bànxīng",
       "ko": "이 행성의 동반성입니다",
       "note": "- 단어: 伴星(bànxīng, 동반성)"
     },
@@ -966,7 +966,7 @@
       "start": 1639.32,
       "end": 1641.28,
       "zh": "朝同一个方向运行。",
-      "pinyin": "cháo tóng yī gè fāngxiàng yùnxíng.",
+      "pinyin": "cháo tóng yí gè fāngxiàng yùnxíng.",
       "ko": "같은 방향으로 운행합니다.",
       "note": "단어: 方向(fāngxiàng, 방향), 运行(yùnxíng, 운행하다/움직이다)"
     },
@@ -990,7 +990,7 @@
       "start": 1643.72,
       "end": 1645.12,
       "zh": "最后也是最糟糕的一种是……",
-      "pinyin": "zuìhòu yěshì zuì zāogāo de yī zhǒng shì……",
+      "pinyin": "zuìhòu yěshì zuì zāogāo de yì zhǒng shì……",
       "ko": "마지막이자 가장 최악인 한 가지는……",
       "note": "단어: 最糟糕(zuì zāogāo, 최악이다)\n문법: 最(zuì) + 형용사: 가장 ~하다"
     },
@@ -1206,7 +1206,7 @@
       "start": 2074.36,
       "end": 2076.56,
       "zh": "找到一个新的家园。",
-      "pinyin": "zhǎodào yīgè xīn de jiāyuán.",
+      "pinyin": "zhǎodào yígè xīn de jiāyuán.",
       "ko": "새로운 보금자리를 찾아야 해.",
       "note": "단어: 找到(zhǎodào, 찾아내다), 家园(jiāyuán, 보금자리)"
     },

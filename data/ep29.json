@@ -54,9 +54,9 @@
       "start": 218.4,
       "end": 219.88,
       "zh": "好，这听起来不错。",
-      "pinyin": "hǎo, zhè tīng qǐlái bùcuò.",
+      "pinyin": "hǎo, zhè tīng qǐlái búcuò.",
       "ko": "좋아요, 괜찮게 들리네요.",
-      "note": "단어: 听起来(tīng qǐlái, ~게 들리다), 不错(bùcuò, 괜찮다)\n문법: ~起来 (~해 보이다/들리다)\n회화: 听起来不错 (괜찮은 생각이야)"
+      "note": "단어: 听起来(tīng qǐlái, ~게 들리다), 不错(búcuò, 괜찮다)\n문법: ~起来 (~해 보이다/들리다)\n회화: 听起来不错 (괜찮은 생각이야)"
     },
     {
       "start": 220.0,
@@ -150,7 +150,7 @@
       "start": 265.4,
       "end": 268.6,
       "zh": "现在我分配一下下一步的行动安排。",
-      "pinyin": "xiànzài wǒ fēnpèi yīxià xià yī bù de xíngdòng ānpái.",
+      "pinyin": "xiànzài wǒ fēnpèi yíxià xià yí bù de xíngdòng ānpái.",
       "ko": "이제 다음 단계의 행동 계획을 배분하겠습니다.",
       "note": "단어: 分配(fēnpèi, 배분하다), 行动(xíngdòng, 행동), 安排(ānpái, 계획/배치)\n문법: ~一下 (잠시 ~하다/가볍게 ~하다)\n회화: 계획을 짜다 (做安排)"
     },
@@ -318,7 +318,7 @@
       "start": 450.64,
       "end": 451.4,
       "zh": "不客气。",
-      "pinyin": "bù kèqì.",
+      "pinyin": "bú kèqì.",
       "ko": "천만에요.",
       "note": "회화: 고맙다는 말에 대한 가장 기본적인 대답입니다."
     },
@@ -326,7 +326,7 @@
       "start": 457.68,
       "end": 459.44,
       "zh": "壮观，不是吗？",
-      "pinyin": "zhuàngguān, bùshì ma?",
+      "pinyin": "zhuàngguān, búshì ma?",
       "ko": "장관이죠, 그렇지 않나요?",
       "note": "단어: 壮观(zhuàngguān, 장관이다)\n문법: ~不是吗? (~가 아닌가요?)\n회화: 정말 멋지네요 (太壮观了)"
     },
@@ -342,7 +342,7 @@
       "start": 471.0,
       "end": 473.84,
       "zh": "这几天，我有一个问题。",
-      "pinyin": "zhè jǐ tiān, wǒ yǒu yī gè wèntí.",
+      "pinyin": "zhè jǐ tiān, wǒ yǒu yí gè wèntí.",
       "ko": "요즘 며칠간, 질문이 하나 있습니다.",
       "note": "단어: 几天(jǐ tiān, 며칠), 问题(wèntí, 문제/질문)\n문법: 有(yǒu, 있다)\n회화: 질문 있어요 (有问题)"
     },
@@ -366,17 +366,17 @@
       "start": 479.36,
       "end": 482.08,
       "zh": "他们可能对这艘船一无所知。",
-      "pinyin": "tāmen kěnéng duì zhè sōu chuán yīwúsuǒzhī.",
+      "pinyin": "tāmen kěnéng duì zhè sōu chuán yìwúsuǒzhī.",
       "ko": "그들은 아마 이 배에 대해 아무것도 모를 겁니다.",
-      "note": "단어: 可能(kěnéng, 아마도), 一无所知(yīwúsuǒzhī, 아무것도 모르다)\n문법: 对~ (누구/무엇에 대해)\n회화: 아무것도 몰라요 (一无所知)"
+      "note": "단어: 可能(kěnéng, 아마도), 一无所知(yìwúsuǒzhī, 아무것도 모르다)\n문법: 对~ (누구/무엇에 대해)\n회화: 아무것도 몰라요 (一无所知)"
     },
     {
       "start": 482.56,
       "end": 484.16,
       "zh": "我们做了一系列的调查。",
-      "pinyin": "wǒmen zuòle yī xìliè de diàochá.",
+      "pinyin": "wǒmen zuòle yí xìliè de diàochá.",
       "ko": "우리는 일련의 조사를 했습니다.",
-      "note": "단어: 一系列(yī xìliè, 일련의), 调查(diàochá, 조사)\n문법: ~了 (과거형)\n회화: 조사했어요 (做了调查)"
+      "note": "단어: 一系列(yí xìliè, 일련의), 调查(diàochá, 조사)\n문법: ~了 (과거형)\n회화: 조사했어요 (做了调查)"
     },
     {
       "start": 484.16,
@@ -430,7 +430,7 @@
       "start": 498.64,
       "end": 500.24,
       "zh": "甚至包括一个老朋友。",
-      "pinyin": "shènzhì bāokuò yī gè lǎo péngyǒu.",
+      "pinyin": "shènzhì bāokuò yí gè lǎo péngyǒu.",
       "ko": "심지어 옛 친구 한 명도 포함되어 있습니다.",
       "note": "단어: 甚至(shènzhì, 심지어), 包括(bāokuò, 포함하다), 老朋友(lǎo péngyǒu, 옛 친구)\n문법: ~도 (也/甚至)\n회화: 옛 친구 (老朋友)"
     },
@@ -454,9 +454,9 @@
       "start": 505.76,
       "end": 507.36,
       "zh": "我们抓住了他们中的一打。",
-      "pinyin": "wǒmen zhuāzhùle tāmen zhōng de yī dá.",
+      "pinyin": "wǒmen zhuāzhùle tāmen zhōng de yì dá.",
       "ko": "우리는 그들 중 12명을 잡았습니다.",
-      "note": "단어: 抓住(zhuāzhù, 잡다), 一打(yī dá, 12개/한 다스)\n문법: ~了 (완료)\n회화: 잡았어요 (抓住了)"
+      "note": "단어: 抓住(zhuāzhù, 잡다), 一打(yì dá, 12개/한 다스)\n문법: ~了 (완료)\n회화: 잡았어요 (抓住了)"
     },
     {
       "start": 507.36,
@@ -526,7 +526,7 @@
       "start": 519.76,
       "end": 520.96,
       "zh": "他留下了一张纸条，",
-      "pinyin": "tā liúxiàle yī zhāng zhǐtiáo,",
+      "pinyin": "tā liúxiàle yì zhāng zhǐtiáo,",
       "ko": "그는 쪽지 하나를 남겼는데,",
       "note": "단어: 留下(liúxià, 남기다), 纸条(zhǐtiáo, 쪽지)\n문법: ~了 (완료)\n회화: 쪽지를 남겼어요 (留下了纸条)"
     },
@@ -574,7 +574,7 @@
       "start": 572.12,
       "end": 573.48,
       "zh": "一个七岁的女孩。",
-      "pinyin": "Yīgè qī suì de nǚhái.",
+      "pinyin": "Yígè qī suì de nǚhái.",
       "ko": "일곱 살 된 딸아이가 하나 있어요.",
       "note": "단어: 女孩(nǚhái, 여자아이/딸)\n문법: ~的(수식어 연결)\n회화: 她很可爱。(그녀는 아주 귀여워요.)"
     },
@@ -582,7 +582,7 @@
       "start": 575.72,
       "end": 577.88,
       "zh": "我敢说她一定又可爱又聪明。",
-      "pinyin": "Wǒ gǎn shuō tā yīdìng yòu kě'ài yòu cōngmíng.",
+      "pinyin": "Wǒ gǎn shuō tā yídìng yòu kě'ài yòu cōngmíng.",
       "ko": "그 아이는 분명 귀엽고 똑똑할 거예요.",
       "note": "단어: 聪明(cōngmíng, 똑똑하다)\n문법: 既/又 A 又 B(A이기도 하고 B이기도 하다)\n회화: 他又高又帅。(그는 키도 크고 잘생겼어요.)"
     },
@@ -590,7 +590,7 @@
       "start": 579.4,
       "end": 581.92,
       "zh": "我不知道ETO是怎么把这群罪犯凑到一起的。",
-      "pinyin": "Wǒ bù zhīdào ETO shì zěnme bǎ zhè qún zuìfàn còu dào yīqǐ de.",
+      "pinyin": "Wǒ bù zhīdào ETO shì zěnme bǎ zhè qún zuìfàn còu dào yìqǐ de.",
       "ko": "ETO가 어떻게 이 범죄자들을 한데 모았는지 모르겠어요.",
       "note": "단어: 罪犯(zuìfàn, 범죄자), 凑(còu, 모으다)\n문법: 把 + 목적어 + 동사\n회화: 把书放在桌子上。(책을 책상 위에 두세요.)"
     },
@@ -646,9 +646,9 @@
       "start": 1078.72,
       "end": 1084.04,
       "zh": "回过头来，我当时以为我是在见证历史，不过现在它只是沧海一粟。",
-      "pinyin": "huí guò tóu lái, wǒ dāngshí yǐwéi wǒ shì zài jiànzhèng lìshǐ, búguò xiànzài tā zhǐ shì cānghǎi yī sù.",
+      "pinyin": "huí guò tóu lái, wǒ dāngshí yǐwéi wǒ shì zài jiànzhèng lìshǐ, búguò xiànzài tā zhǐ shì cānghǎi yí sù.",
       "ko": "돌이켜보면, 난 당시 내가 역사를 목격하고 있다고 생각했어. 하지만 지금 이건 새발의 피일 뿐이야.",
-      "note": "- 단어: 见证(jiànzhèng, 목격하다), 沧海一粟(cānghǎi yī sù, 새발의 피 / 아주 작은 존재)"
+      "note": "- 단어: 见证(jiànzhèng, 목격하다), 沧海一粟(cānghǎi yí sù, 새발의 피 / 아주 작은 존재)"
     },
     {
       "start": 1128.36,
@@ -726,7 +726,7 @@
       "start": 1195.52,
       "end": 1202.8,
       "zh": "他躺一会儿趴下，那50厘米空当太大白，白天不管它是站着还是蹲着还是坐着，那",
-      "pinyin": "tā tǎng yīhuìr pā xià, nà wǔshí límǐ kōngdāng tài dà bái, báitiān bùguǎn tā shì zhànzhe háishi dūnzhe háishi zuòzhe, nà",
+      "pinyin": "tā tǎng yíhuìr pā xià, nà wǔshí límǐ kōngdāng tài dà bái, báitiān bùguǎn tā shì zhànzhe háishi dūnzhe háishi zuòzhe, nà",
       "ko": "잠깐 눕거나 엎드릴 때 50센티미터의 빈 공간은 너무 커. 낮에는 서 있든 쪼그리고 앉아 있든 앉아 있든 간에,",
       "note": "- 단어: 趴(pā, 엎드리다), 空当(kōngdāng, 빈틈 / 빈공간)\n- 문법: 不管 ~ 还是 …: ~이든 …이든 간에"
     },
@@ -942,7 +942,7 @@
       "start": 1366.12,
       "end": 1368.64,
       "zh": "现在我分配一下下一步的行动安排。",
-      "pinyin": "xiànzài wǒ fēnpèi yīxià xià yí bù de xíngdòng ānpái.",
+      "pinyin": "xiànzài wǒ fēnpèi yíxià xià yí bù de xíngdòng ānpái.",
       "ko": "이제 다음 단계의 행동 계획을 배분하겠습니다.",
       "note": "- 단어: 分配(fēnpèi, 배분하다), 行동(xíngdòng, 행동), 安排(ānpái, 안배하다 / 계획하다)"
     },
@@ -1622,7 +1622,7 @@
       "start": 2291.52,
       "end": 2293.24,
       "zh": "我一开始也这么认为。",
-      "pinyin": "Wǒ yī kāishǐ yě zhème rènwéi.",
+      "pinyin": "Wǒ yì kāishǐ yě zhème rènwéi.",
       "ko": "저도 처음엔 그렇게 생각했어요.",
       "note": "단어: 认为(rènwéi, 생각하다)\n문법: 一开始(처음에) + 주어 + 也(역시) + 동사"
     },
@@ -1646,7 +1646,7 @@
       "start": 2304.28,
       "end": 2308.0,
       "zh": "那28G的数据里有一个游戏客户端。",
-      "pinyin": "Nà èrshíbā G de shùjù lǐ yǒu yīgè yóuxì kèhùduān.",
+      "pinyin": "Nà èrshíbā G de shùjù lǐ yǒu yígè yóuxì kèhùduān.",
       "ko": "그 28기가 데이터 안에 게임 클라이언트가 하나 있어요.",
       "note": "단어: 数据(shùjù, 데이터), 客户端(kèhùduān, 클라이언트)"
     },
@@ -1654,7 +1654,7 @@
       "start": 2308.4,
       "end": 2312.16,
       "zh": "就像我们之前关掉的那个服务器里的游戏一样。",
-      "pinyin": "Jiù xiàng wǒmen zhīqián guāndiào de nàgè fúwùqì lǐ de yóuxì yīyàng.",
+      "pinyin": "Jiù xiàng wǒmen zhīqián guāndiào de nàgè fúwùqì lǐ de yóuxì yíyàng.",
       "ko": "우리가 예전에 껐던 그 서버 안의 게임이랑 똑같아요.",
       "note": "문법: 就像 A 一样 (A와 똑같다)\n단어: 关掉(guāndiào, 끄다/닫다), 服务器(fúwùqì, 서버)"
     },
@@ -1686,7 +1686,7 @@
       "start": 2332.6,
       "end": 2334.08,
       "zh": "我有一个请求。",
-      "pinyin": "Wǒ yǒu yīgè qǐngqiú.",
+      "pinyin": "Wǒ yǒu yígè qǐngqiú.",
       "ko": "부탁이 하나 있습니다.",
       "note": "단어: 请求(qǐngqiú, 요청/부탁)\n회화: 我有一个~ (제가 ~가 하나 있어요)"
     },
@@ -1790,7 +1790,7 @@
       "start": 2368.88,
       "end": 2370.08,
       "zh": "不是什么",
-      "pinyin": "bùshì shénme",
+      "pinyin": "búshì shénme",
       "ko": "별로",
       "note": "문법: 不是什么 (별거 아니다/무엇이 아니다)"
     },
@@ -1862,9 +1862,9 @@
       "start": 2615.92,
       "end": 2619.64,
       "zh": "三体人的寿命一般在七十万到八十万三体时之间。",
-      "pinyin": "sāntǐrén de shòumìng yībān zài qīshíwàn dào bāshíwàn sāntǐshí zhījiān.",
+      "pinyin": "sāntǐrén de shòumìng yìbān zài qīshíwàn dào bāshíwàn sāntǐshí zhījiān.",
       "ko": "삼체인의 수명은 보통 70만에서 80만 삼체시 사이입니다.",
-      "note": "- 단어: 寿命(shòumìng, 수명), 一般(yībān, 보통/일반적으로)\n- 문법: 在 A 到 B 之间 (A에서 B 사이)"
+      "note": "- 단어: 寿命(shòumìng, 수명), 一般(yìbān, 보통/일반적으로)\n- 문법: 在 A 到 B 之间 (A에서 B 사이)"
     },
     {
       "start": 2619.8,
@@ -1910,9 +1910,9 @@
       "start": 2633.96,
       "end": 2638.12,
       "zh": "我这一生，只有在监听站那小小的空间里，",
-      "pinyin": "wǒ zhè yīshēng, zhǐyǒu zài jiāntīngzhàn nà xiǎoxiǎo de kōngjiān lǐ,",
+      "pinyin": "wǒ zhè yìshēng, zhǐyǒu zài jiāntīngzhàn nà xiǎoxiǎo de kōngjiān lǐ,",
       "ko": "제 일생 동안, 감청 기지의 그 작은 공간에서만",
-      "note": "- 단어: 一生(yīshēng, 일생), 空间(kōngjiān, 공간)"
+      "note": "- 단어: 一生(yìshēng, 일생), 空间(kōngjiān, 공간)"
     },
     {
       "start": 2638.12,
@@ -1934,7 +1934,7 @@
       "start": 2641.0,
       "end": 2643.68,
       "zh": "也不愿失去那遥远的天堂。",
-      "pinyin": "yě bùyuàn shīqù nà yáoyuǎn de tiāntáng.",
+      "pinyin": "yě búyuàn shīqù nà yáoyuǎn de tiāntáng.",
       "ko": "그 먼 천국을 잃고 싶지 않았습니다.",
       "note": "- 단어: 失去(shīqù, 잃다), 遥远(yáoyuǎn, 멀다)"
     },
@@ -1966,7 +1966,7 @@
       "start": 2658.72,
       "end": 2660.92,
       "zh": "为了不虚度一生。",
-      "pinyin": "wèile bù xūdù yīshēng.",
+      "pinyin": "wèile bù xūdù yìshēng.",
       "ko": "일생을 헛되이 보내지 않기 위해서입니다.",
       "note": "- 단어: 虚度(xūdù, 헛되이 보내다)"
     },
@@ -1990,7 +1990,7 @@
       "start": 2667.72,
       "end": 2671.32,
       "zh": "但我给了地球文明一个生存的机会。",
-      "pinyin": "dàn wǒ gěi le dìqiú wénmíng yīgè shēngcún de jīhuì.",
+      "pinyin": "dàn wǒ gěi le dìqiú wénmíng yígè shēngcún de jīhuì.",
       "ko": "하지만 저는 지구 문명에게 생존의 기회를 주었습니다.",
       "note": "- 문법: 给 + 목적어 + 기회 (기회를 주다)"
     },
@@ -2014,7 +2014,7 @@
       "start": 2678.32,
       "end": 2680.32,
       "zh": "就像一个饥饿的人，",
-      "pinyin": "jiù xiàng yīgè jī'è de rén,",
+      "pinyin": "jiù xiàng yígè jī'è de rén,",
       "ko": "마치 굶주린 사람처럼",
       "note": "- 문법: 就像 A 一样 (마치 A와 같다)"
     },
@@ -2070,7 +2070,7 @@
       "start": 2696.96,
       "end": 2700.68,
       "zh": "消灭地球文明还有另一个理由。",
-      "pinyin": "xiāomiè dìqiú wénmíng hái yǒu lìng yīgè lǐyóu.",
+      "pinyin": "xiāomiè dìqiú wénmíng hái yǒu lìng yígè lǐyóu.",
       "ko": "지구 문명을 말살할 또 다른 이유가 있습니다.",
       "note": "- 단어: 消灭(xiāomiè, 말살하다/소멸시키다), 理由(lǐyóu, 이유)"
     },
@@ -2102,7 +2102,7 @@
       "start": 2707.6,
       "end": 2710.52,
       "zh": "当我们与他们共存于一个世界时。",
-      "pinyin": "dāng wǒmen yǔ tāmen gòngcún yú yīgè shìjiè shí.",
+      "pinyin": "dāng wǒmen yǔ tāmen gòngcún yú yígè shìjiè shí.",
       "ko": "우리가 그들과 한 세계에 공존할 때 말입니다.",
       "note": "- 단어: 共存(gòngcún, 공존하다)"
     },
@@ -2134,7 +2134,7 @@
       "start": 2720.4,
       "end": 2724.32,
       "zh": "地球人可以完全像以前一样生活。",
-      "pinyin": "dìqiúrén kěyǐ wánquán xiàng yǐqián yīyàng shēnghuó.",
+      "pinyin": "dìqiúrén kěyǐ wánquán xiàng yǐqián yíyàng shēnghuó.",
       "ko": "지구인들은 완전히 예전처럼 살 수 있습니다.",
       "note": "- 문법: 像 A 一样 (A와 똑같이)"
     },
@@ -2142,7 +2142,7 @@
       "start": 2724.32,
       "end": 2728.16,
       "zh": "只有一件事是永远禁止的，",
-      "pinyin": "zhǐyǒu yī jiàn shì shì yǒngyuǎn jìnzhǐ de,",
+      "pinyin": "zhǐyǒu yí jiàn shì shì yǒngyuǎn jìnzhǐ de,",
       "ko": "단 한 가지만은 영원히 금지됩니다.",
       "note": "- 단어: 永远(yǒngyuǎn, 영원히), 禁止(jìnzhǐ, 금지하다)"
     },
@@ -2174,7 +2174,7 @@
       "start": 2738.08,
       "end": 2742.4,
       "zh": "却对自己文明没有一点责任感。",
-      "pinyin": "què duì zìjǐ wénmíng méiyǒu yīdiǎn zérèngǎn.",
+      "pinyin": "què duì zìjǐ wénmíng méiyǒu yìdiǎn zérèngǎn.",
       "ko": "자신의 문명에 대해서는 조금의 책임감도 없군요.",
       "note": "- 단어: 责任感(zérèngǎn, 책임감)"
     },
@@ -2198,9 +2198,9 @@
       "start": 2745.64,
       "end": 2748.28,
       "zh": "一切都是为了文明的生存。",
-      "pinyin": "yīqiè dōu shì wèile wénmíng de shēngcún.",
+      "pinyin": "yíqiè dōu shì wèile wénmíng de shēngcún.",
       "ko": "모든 것은 문명의 생존을 위한 것입니다.",
-      "note": "- 단어: 一切(yīqiè, 모든 것)"
+      "note": "- 단어: 一切(yíqiè, 모든 것)"
     },
     {
       "start": 2748.28,
@@ -2238,7 +2238,7 @@
       "start": 2758.72,
       "end": 2761.24,
       "zh": "一切可能导致脆弱的精神，",
-      "pinyin": "yīqiè kěnéng dǎozhì cuìruò de jīngshén,",
+      "pinyin": "yíqiè kěnéng dǎozhì cuìruò de jīngshén,",
       "ko": "정신을 나약하게 만들 수 있는 모든 것은",
       "note": "- 단어: 脆弱(cuìruò, 나약하다/취약하다), 精神(jīngshén, 정신)"
     },
@@ -2318,7 +2318,7 @@
       "start": 2783.72,
       "end": 2787.92,
       "zh": "这一类文明是最脆弱的，最短命的。",
-      "pinyin": "zhè yī lèi wénmíng shì zuì cuìruò de, zuì duǎnmìng de.",
+      "pinyin": "zhè yí lèi wénmíng shì zuì cuìruò de, zuì duǎnmìng de.",
       "ko": "이런 문명은 가장 취약하고 가장 단명했습니다.",
       "note": "- 단어: 脆弱(cuìruò, 취약하다), 短命(duǎnmìng, 단명하다)"
     },
@@ -2342,7 +2342,7 @@
       "start": 2795.48,
       "end": 2797.68,
       "zh": "我是一个小人物，",
-      "pinyin": "wǒ shì yīgè xiǎo rénwù,",
+      "pinyin": "wǒ shì yígè xiǎo rénwù,",
       "ko": "저는 작은 인물일 뿐입니다.",
       "note": "- 단어: 小人物(xiǎo rénwù, 작은 인물/평범한 사람)"
     },
@@ -2350,7 +2350,7 @@
       "start": 2797.68,
       "end": 2800.64,
       "zh": "如果能整出一个自己爱上的，",
-      "pinyin": "rúguǒ néng zhěng chū yīgè zìjǐ àishàng de,",
+      "pinyin": "rúguǒ néng zhěng chū yígè zìjǐ àishàng de,",
       "ko": "만약 스스로 사랑에 빠질 수 있는",
       "note": "- 단어: 整出(zhěngchū, 만들어내다/꾸며내다)"
     },
@@ -2366,7 +2366,7 @@
       "start": 2803.16,
       "end": 2805.72,
       "zh": "那这一辈子至少没有白活。",
-      "pinyin": "nà zhè yī bèizi zhìshǎo méiyǒu báihuó.",
+      "pinyin": "nà zhè yí bèizi zhìshǎo méiyǒu báihuó.",
       "ko": "그렇다면 이번 생은 적어도 헛산 것은 아닐 겁니다.",
       "note": "- 단어: 辈子(bèizi, 평생), 至少(zhìshǎo, 적어도), 白活(báihuó, 헛살다)"
     },
@@ -2406,7 +2406,7 @@
       "start": 2814.32,
       "end": 2818.96,
       "zh": "三体法律现在重新定义了一个例外。",
-      "pinyin": "sāntǐ fǎlǜ xiànzài chóngxīn dìngyì le yīgè lìwài.",
+      "pinyin": "sāntǐ fǎlǜ xiànzài chóngxīn dìngyì le yígè lìwài.",
       "ko": "삼체 법률은 이제 예외를 재정의했습니다.",
       "note": "- 단어: 重新(chóngxīn, 다시/재-), 定义(dìngyì, 정의하다), 例外(lìwài, 예외)"
     },

@@ -14,7 +14,7 @@
       "start": 42.72,
       "end": 45.84,
       "zh": "我让你去调查她自杀前的一些事，你这查的什么呀？",
-      "pinyin": "Wǒ ràng nǐ qù diàochá tā zìshā qián de yīxiē shì, nǐ zhè chá de shénme ya?",
+      "pinyin": "Wǒ ràng nǐ qù diàochá tā zìshā qián de yìxiē shì, nǐ zhè chá de shénme ya?",
       "ko": "그녀가 자살하기 전에 했던 이상한 일들을 조사하라고 했더니, 도대체 뭘 조사한 거야?",
       "note": "단어: 调查(diàochá, 조사하다), 自杀(zìshā, 자살하다)\n문법: ~前(qián, ~전에)\n회화: '查的什么呀'는 '도대체 뭘 조사한 거야?'라는 불만 섞인 표현입니다."
     },
@@ -22,7 +22,7 @@
       "start": 45.84,
       "end": 47.6,
       "zh": "都是些筹备婚礼的一些事啊。",
-      "pinyin": "Dōu shì xiē chóubèi hūnlǐ de yīxiē shì a.",
+      "pinyin": "Dōu shì xiē chóubèi hūnlǐ de yìxiē shì a.",
       "ko": "전부 결혼식 준비에 관한 것들이에요.",
       "note": "단어: 筹备(chóubèi, 준비하다), 婚礼(hūnlǐ, 결혼식)\n문법: 都是(dōu shì, 모두 ~이다)\n회화: '筹备婚礼'는 '결혼식을 준비하다'라는 뜻으로 자주 쓰입니다."
     },
@@ -310,7 +310,7 @@
       "start": 654.52,
       "end": 655.52,
       "zh": "试一试。",
-      "pinyin": "shì yī shì.",
+      "pinyin": "shì yí shì.",
       "ko": "한번 해보세요.",
       "note": "문법: 동사+一+동사(시도해보다)\n회화: 试试看(shì shì kàn, 한번 해봐요)"
     },
@@ -350,7 +350,7 @@
       "start": 666.96,
       "end": 669.2,
       "zh": "我们的团队会立刻给你一个更新的时间表。",
-      "pinyin": "wǒmen de tuánduì huì lìkè gěi nǐ yīgè gēngxīn de shíjiānbiǎo.",
+      "pinyin": "wǒmen de tuánduì huì lìkè gěi nǐ yígè gēngxīn de shíjiānbiǎo.",
       "ko": "우리 팀이 즉시 업데이트된 시간표를 드릴게요.",
       "note": "단어: 团队(tuánduì, 팀), 立刻(lìkè, 즉시), 更新(gēngxīn, 업데이트)\n문법: 会(huì, ~할 것이다)\n회화: 马上(mǎshàng, 곧바로)"
     },
@@ -382,15 +382,15 @@
       "start": 1343.96,
       "end": 1345.84,
       "zh": "从一点到五点。",
-      "pinyin": "cóng yī diǎn dào wǔ diǎn.",
+      "pinyin": "cóng yì diǎn dào wǔ diǎn.",
       "ko": "새벽 1시부터 5시까지요.",
-      "note": "단어: 一点(yī diǎn, 1시), 五点(wǔ diǎn, 5시)\n문법: 从 A 到 B (A부터 B까지)\n회화: 시간 표현을 연습해 보세요."
+      "note": "단어: 一点(yì diǎn, 1시), 五点(wǔ diǎn, 5시)\n문법: 从 A 到 B (A부터 B까지)\n회화: 시간 표현을 연습해 보세요."
     },
     {
       "start": 1352.88,
       "end": 1354.76,
       "zh": "怎么了？脸色不太好。",
-      "pinyin": "zěnme le? liǎnsè bù tài hǎo.",
+      "pinyin": "zěnme le? liǎnsè bú tài hǎo.",
       "ko": "왜 그래요? 안색이 안 좋네요.",
       "note": "단어: 脸色(liǎnsè, 안색)\n문법: 怎么了(무슨 일이야?)\n회화: 상대방의 상태를 걱정할 때 쓰는 표현입니다."
     },
@@ -406,15 +406,15 @@
       "start": 1357.2,
       "end": 1358.36,
       "zh": "哭了一整晚。",
-      "pinyin": "kū le yī zhěng wǎn.",
+      "pinyin": "kū le yì zhěng wǎn.",
       "ko": "밤새도록 울었어요.",
-      "note": "단어: 一整晚(yī zhěng wǎn, 밤새도록)\n문법: ~了 (동작의 완료)\n회화: '밤새'를 강조할 때 씁니다."
+      "note": "단어: 一整晚(yì zhěng wǎn, 밤새도록)\n문법: ~了 (동작의 완료)\n회화: '밤새'를 강조할 때 씁니다."
     },
     {
       "start": 1358.8,
       "end": 1402.88,
       "zh": "我试着哄他，可是一点儿也没睡。",
-      "pinyin": "wǒ shìzhe hǒng tā, kěshì yīdiǎnr yě méi shuì.",
+      "pinyin": "wǒ shìzhe hǒng tā, kěshì yìdiǎnr yě méi shuì.",
       "ko": "달래보려고 했는데, 한숨도 못 잤어요.",
       "note": "단어: 哄(hǒng, 달래다)\n문법: 一点儿也没 (조금도 ~하지 않다)\n회화: '한숨도 못 잤다'는 표현으로 자주 쓰입니다."
     },
@@ -566,9 +566,9 @@
       "start": 1826.96,
       "end": 1829.4,
       "zh": "起初我以为她是一时兴起才喜欢这种音乐的，",
-      "pinyin": "qǐchū wǒ yǐwéi tā shì yīshí xīngqǐ cái xǐhuān zhè zhǒng yīnyuè de,",
+      "pinyin": "qǐchū wǒ yǐwéi tā shì yìshí xīngqǐ cái xǐhuān zhè zhǒng yīnyuè de,",
       "ko": "처음엔 그저 한때의 호기심으로 이 음악을 좋아하는 줄 알았는데,",
-      "note": "단어: 起初(qǐchū, 처음에), 一时兴起(yīshí xīngqǐ, 한때의 호기심/충동)\n문법: 以为(yǐwéi, ~라고 생각했다/착각했다)\n회화: '처음엔 ~인 줄 알았어요'는 起初以为~를 사용해요."
+      "note": "단어: 起初(qǐchū, 처음에), 一时兴起(yìshí xīngqǐ, 한때의 호기심/충동)\n문법: 以为(yǐwéi, ~라고 생각했다/착각했다)\n회화: '처음엔 ~인 줄 알았어요'는 起初以为~를 사용해요."
     },
     {
       "start": 1831.04,
@@ -598,7 +598,7 @@
       "start": 1837.2,
       "end": 1838.16,
       "zh": "一个巨人",
-      "pinyin": "yī gè jùrén",
+      "pinyin": "yí gè jùrén",
       "ko": "거인 하나가",
       "note": "단어: 巨人(jùrén, 거인)\n문법: 양사 个(gè)\n회화: '거인'은 巨人이라고 해요."
     },
@@ -606,7 +606,7 @@
       "start": 1838.28,
       "end": 1841.24,
       "zh": "在盖一座很大很复杂的房子。",
-      "pinyin": "zài gài yī zuò hěn dà hěn fùzá de fángzi.",
+      "pinyin": "zài gài yí zuò hěn dà hěn fùzá de fángzi.",
       "ko": "아주 크고 복잡한 집을 짓고 있는 걸요.",
       "note": "단어: 盖(gài, 짓다), 复杂(fùzá, 복잡하다)\n문법: 很大很复杂(아주 크고 아주 복잡하다)\n회화: '집을 짓다'는 盖房子라고 해요."
     },
@@ -614,7 +614,7 @@
       "start": 1841.76,
       "end": 1843.88,
       "zh": "一点一点地，慢慢地盖起来。",
-      "pinyin": "yīdiǎn yīdiǎn de, mànmàn de gài qǐlái.",
+      "pinyin": "yìdiǎn yìdiǎn de, mànmàn de gài qǐlái.",
       "ko": "조금씩, 천천히 지어 올리는 거죠.",
       "note": "단어: 一点一点(조금씩), 慢慢(천천히)\n문법: ~起来(동작의 시작/완성)\n회화: '조금씩'은 一点一点이라고 해요."
     },
@@ -678,9 +678,9 @@
       "start": 1878.48,
       "end": 1879.96,
       "zh": "一旦崩塌，",
-      "pinyin": "yīdàn bēngtā,",
+      "pinyin": "yídàn bēngtā,",
       "ko": "일단 무너지고 나니,",
-      "note": "단어: 一旦(yīdàn, 일단/만약), 崩塌(bēngtā, 무너지다)\n문법: 一旦~ (일단 ~하면)\n회화: '무너지다'는 崩塌라고 해요."
+      "note": "단어: 一旦(yídàn, 일단/만약), 崩塌(bēngtā, 무너지다)\n문법: 一旦~ (일단 ~하면)\n회화: '무너지다'는 崩塌라고 해요."
     },
     {
       "start": 1881.08,
@@ -742,9 +742,9 @@
       "start": 1907.96,
       "end": 1909.24,
       "zh": "不止她一个人",
-      "pinyin": "bùzhǐ tā yī gè rén",
+      "pinyin": "bùzhǐ tā yí gè rén",
       "ko": "그녀 혼자만이",
-      "note": "단어: 不止(bùzhǐ, ~뿐만이 아니다), 一个人(yī gè rén, 한 사람)\n문법: 不止(부정 부사)\n회화: '혼자'는 一个人이라고 해요."
+      "note": "단어: 不止(bùzhǐ, ~뿐만이 아니다), 一个人(yí gè rén, 한 사람)\n문법: 不止(부정 부사)\n회화: '혼자'는 一个人이라고 해요."
     },
     {
       "start": 1909.24,
@@ -766,7 +766,7 @@
       "start": 1914.88,
       "end": 1916.4,
       "zh": "女人应该像水一样，",
-      "pinyin": "nǚrén yīnggāi xiàng shuǐ yīyàng,",
+      "pinyin": "nǚrén yīnggāi xiàng shuǐ yíyàng,",
       "ko": "여자는 물처럼,",
       "note": "단어: 应该(yīnggāi, ~해야 한다), 像(xiàng, ~처럼)\n문법: 像~一样(~와 같다)\n회화: '물처럼'은 像水一样이라고 해요."
     },
@@ -782,9 +782,9 @@
       "start": 1920.36,
       "end": 1921.92,
       "zh": "一切。",
-      "pinyin": "yīqiè.",
+      "pinyin": "yíqiè.",
       "ko": "모든 것을.",
-      "note": "단어: 一切(yīqiè, 모든 것)\n문법: 명사\n회화: '모든 것'은 一切라고 해요."
+      "note": "단어: 一切(yíqiè, 모든 것)\n문법: 명사\n회화: '모든 것'은 一切라고 해요."
     },
     {
       "start": 2272.88,
@@ -822,9 +822,9 @@
       "start": 2279.56,
       "end": 2307.08,
       "zh": "你不用请我吃饭，所以你一定有什么别的事要告诉我，或者有什么事要问我，对吧？",
-      "pinyin": "Nǐ bùyòng qǐng wǒ chīfàn, suǒyǐ nǐ yīdìng yǒu shé me bié de shì yào gàosù wǒ, huòzhě yǒu shé me shì yào wèn wǒ, duì ba?",
+      "pinyin": "Nǐ búyòng qǐng wǒ chīfàn, suǒyǐ nǐ yídìng yǒu shé me bié de shì yào gàosù wǒ, huòzhě yǒu shé me shì yào wèn wǒ, duì ba?",
       "ko": "밥 안 사줘도 돼요. 그러니까 분명히 저한테 할 다른 말이 있거나, 물어볼 게 있는 거죠, 맞죠?",
-      "note": "단어: 不用(bùyòng, ~할 필요 없다), 一定(yīdìng, 분명히)\n문법: 或者(huòzhě, 또는/혹은)\n회화: '对吧?'는 '맞죠?'라는 확인 질문입니다."
+      "note": "단어: 不用(búyòng, ~할 필요 없다), 一定(yídìng, 분명히)\n문법: 或者(huòzhě, 또는/혹은)\n회화: '对吧?'는 '맞죠?'라는 확인 질문입니다."
     },
     {
       "start": 2307.08,
@@ -846,7 +846,7 @@
       "start": 2317.2,
       "end": 2317.76,
       "zh": "是一个队吗？",
-      "pinyin": "Shì yīgè duì ma?",
+      "pinyin": "Shì yígè duì ma?",
       "ko": "한 팀인가요?",
       "note": "단어: 队(duì, 팀/대)"
     },
@@ -862,9 +862,9 @@
       "start": 2319.04,
       "end": 2320.8,
       "zh": "这是赫尔辛基的天文观测队，一共九人。",
-      "pinyin": "Zhè shì Hè'ěrxīnjī de tiānwén guāncè duì, yīgòng jiǔ rén.",
+      "pinyin": "Zhè shì Hè'ěrxīnjī de tiānwén guāncè duì, yígòng jiǔ rén.",
       "ko": "헬싱키의 천문 관측팀으로, 총 9명입니다.",
-      "note": "단어: 天文(tiānwén, 천문), 观测(guāncè, 관측), 一共(yīgòng, 총/합계)"
+      "note": "단어: 天文(tiānwén, 천문), 观测(guāncè, 관측), 一共(yígòng, 총/합계)"
     },
     {
       "start": 2321.92,
@@ -926,7 +926,7 @@
       "start": 2344.52,
       "end": 2348.6,
       "zh": "这是一个赫尔辛基的物理研究团队，在进行加速器实验。",
-      "pinyin": "Zhè shì yīgè Hè'ěrxīnjī de wùlǐ yánjiū tuánduì, zài jìnxíng jiāsùqì shíyàn.",
+      "pinyin": "Zhè shì yígè Hè'ěrxīnjī de wùlǐ yánjiū tuánduì, zài jìnxíng jiāsùqì shíyàn.",
       "ko": "헬싱키의 물리 연구팀인데, 가속기 실험을 진행 중이었습니다.",
       "note": "단어: 物理(wùlǐ, 물리), 研究(yánjiū, 연구), 实验(shíyàn, 실험)"
     },
@@ -942,9 +942,9 @@
       "start": 2352.76,
       "end": 2354.0,
       "zh": "一天九名科学家。",
-      "pinyin": "Yītiān jiǔ míng kēxuéjiā.",
+      "pinyin": "Yìtiān jiǔ míng kēxuéjiā.",
       "ko": "하루에 과학자 9명이라니.",
-      "note": "단어: 一天(yītiān, 하루)"
+      "note": "단어: 一天(yìtiān, 하루)"
     },
     {
       "start": 2357.4,
@@ -958,7 +958,7 @@
       "start": 2359.72,
       "end": 2401.0,
       "zh": "为什么你偏偏要查杨冬的？我查了，你感兴趣吗？我不感兴趣，我对谁都不感兴趣，我已经跟你说过了，我只见过杨冬一面，对她的研究我大概知道，她也是所有出意外的科学家里面离我最近的，所以我反应很正常啊，这跟你查不查有什么关系吗？你烦那干嘛呀？你就不想知道申玉菲是怎么跟杨冬接触的吗？想知道吗？之前所有自杀的科学家，经过我的了解，都曾接触过杨冬，而她现在接触的人是你。",
-      "pinyin": "Wèishéme nǐ piānpiān yào chá Yáng Dōng de? Wǒ chále, nǐ gǎn xìngqù ma? Wǒ bù gǎn xìngqù, wǒ duì shéi dōu bù gǎn xìngqù, wǒ yǐjīng gēn nǐ shuōguò le, wǒ zhǐ jiànguò Yáng Dōng yīmiàn, duì tā de yánjiū wǒ dàgài zhīdào, tā yěshì suǒyǒu chū yìwài de kēxuéjiā lǐmiàn lí wǒ zuìjìn de, suǒyǐ wǒ fǎnyìng hěn zhèngcháng a, zhè gēn nǐ chá bù chá yǒu shé me guānxì ma? Nǐ fán nà gànmá ya? Nǐ jiù bùxiǎng zhīdào Shēn Yùfēi shì zěnme gēn Yáng Dōng jiēchù de ma? Xiǎng zhīdào ma? Zhīqián suǒyǒu zìshā de kēxuéjiā, jīngguò wǒ de liǎojiě, dōu céng jiēchùguò Yáng Dōng, ér tā xiànzài jiēchù de rén shì nǐ.",
+      "pinyin": "Wèishéme nǐ piānpiān yào chá Yáng Dōng de? Wǒ chále, nǐ gǎn xìngqù ma? Wǒ bù gǎn xìngqù, wǒ duì shéi dōu bù gǎn xìngqù, wǒ yǐjīng gēn nǐ shuōguò le, wǒ zhǐ jiànguò Yáng Dōng yímiàn, duì tā de yánjiū wǒ dàgài zhīdào, tā yěshì suǒyǒu chū yìwài de kēxuéjiā lǐmiàn lí wǒ zuìjìn de, suǒyǐ wǒ fǎnyìng hěn zhèngcháng a, zhè gēn nǐ chá bù chá yǒu shé me guānxì ma? Nǐ fán nà gànmá ya? Nǐ jiù bùxiǎng zhīdào Shēn Yùfēi shì zěnme gēn Yáng Dōng jiēchù de ma? Xiǎng zhīdào ma? Zhīqián suǒyǒu zìshā de kēxuéjiā, jīngguò wǒ de liǎojiě, dōu céng jiēchùguò Yáng Dōng, ér tā xiànzài jiēchù de rén shì nǐ.",
       "ko": "왜 하필 양둥을 조사하죠? 조사해 봤는데, 관심 있나요? 관심 없어요. 전 누구에게도 관심 없다고 이미 말했잖아요. 양둥은 딱 한 번 만났고, 그녀의 연구는 대략 알아요. 사고당한 과학자 중 저와 가장 가까웠으니 제 반응은 당연한 거죠. 이게 조사하는 거랑 무슨 상관이죠? 왜 그렇게 귀찮게 구나요? 션위페이가 어떻게 양둥과 접촉했는지 알고 싶지 않나요? 알고 싶나요? 자살한 모든 과학자는 제가 알아본 바로는 모두 양둥과 접촉했었고, 그녀가 지금 접촉하는 사람은 당신이에요.",
       "note": "단어: 偏偏(piānpiān, 하필), 正常(zhèngcháng, 정상적인), 关系(guānxì, 관계)\n문법: 怎么(zěnme, 어떻게), 为什么(wèishéme, 왜)\n회화: '你烦那干嘛呀?'는 '왜 그렇게 귀찮게 굴어요?'라는 뜻입니다."
     },
@@ -1086,7 +1086,7 @@
       "start": 2419.0,
       "end": 2420.0,
       "zh": "她说我就是一只火鸡。",
-      "pinyin": "Tā shuō wǒ jiùshì yī zhī huǒjī.",
+      "pinyin": "Tā shuō wǒ jiùshì yì zhī huǒjī.",
       "ko": "그녀는 제가 칠면조라고 했어요.",
       "note": "단어: 火鸡(huǒjī, 칠면조)"
     },
@@ -1102,7 +1102,7 @@
       "start": 2421.0,
       "end": 2422.0,
       "zh": "你也是一只火鸡。",
-      "pinyin": "Nǐ yěshì yī zhī huǒjī.",
+      "pinyin": "Nǐ yěshì yì zhī huǒjī.",
       "ko": "당신도 칠면조예요.",
       "note": "단어: 也(yě, ~도)"
     }

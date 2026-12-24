@@ -30,7 +30,7 @@
       "start": 145.28,
       "end": 147.28,
       "zh": "依我看，这很像我之前侦破过的一个传销组织。",
-      "pinyin": "yī wǒ kàn, zhè hěn xiàng wǒ zhīqián zhēnpòguò de yīgè chuánxiāo zǔzhī.",
+      "pinyin": "yì wǒ kàn, zhè hěn xiàng wǒ zhīqián zhēnpòguò de yígè chuánxiāo zǔzhī.",
       "ko": "제 생각엔, 제가 예전에 수사했던 다단계 조직이랑 아주 비슷해요.",
       "note": "단어: 侦破(zhēnpò, 수사하여 밝히다), 传销(chuánxiāo, 다단계)\n문법: 像 A: A와 비슷하다"
     },
@@ -46,9 +46,9 @@
       "start": 148.2,
       "end": 149.44,
       "zh": "你生于非，一定被洗脑了。",
-      "pinyin": "nǐ shēngyúfēi, yīdìng bèi xǐnǎo le.",
+      "pinyin": "nǐ shēngyúfēi, yídìng bèi xǐnǎo le.",
       "ko": "당신(선위비), 분명 세뇌당한 거예요.",
-      "note": "단어: 一定(yīdìng, 분명히), 洗脑(xǐnǎo, 세뇌하다)\n문법: 被 + 동사: ~당하다(피동)"
+      "note": "단어: 一定(yídìng, 분명히), 洗脑(xǐnǎo, 세뇌하다)\n문법: 被 + 동사: ~당하다(피동)"
     },
     {
       "start": 166.2,
@@ -78,7 +78,7 @@
       "start": 174.48,
       "end": 177.28,
       "zh": "好像快不自杀的时候，又自杀了。",
-      "pinyin": "hǎoxiàng kuài bù zìshā de shíhòu, yòu zìshā le.",
+      "pinyin": "hǎoxiàng kuài bú zìshā de shíhòu, yòu zìshā le.",
       "ko": "자살 안 하려나 싶을 때, 다시 자살했죠.",
       "note": "단어: 好像(hǎoxiàng, ~인 것 같다), 又(yòu, 다시/또)\n문법: 快~了: 곧 ~할 것이다"
     },
@@ -134,7 +134,7 @@
       "start": 192.6,
       "end": 193.96,
       "zh": "不能放过任何一个细节。",
-      "pinyin": "bùnéng fàngguò rènhé yīgè xìjié.",
+      "pinyin": "bùnéng fàngguò rènhé yígè xìjié.",
       "ko": "어떤 세부 사항도 놓치면 안 돼요.",
       "note": "단어: 放过(fàngguò, 놓아주다/넘어가다), 细节(xìjié, 세부 사항)\n문법: 不能: ~하면 안 된다"
     },
@@ -150,7 +150,7 @@
       "start": 197.64,
       "end": 198.6,
       "zh": "不太合适吧。",
-      "pinyin": "bù tài héshì ba.",
+      "pinyin": "bú tài héshì ba.",
       "ko": "별로 적절하지 않잖아요.",
       "note": "단어: 合适(héshì, 적절하다)\n문법: 不太: 별로 ~하지 않다"
     },
@@ -166,7 +166,7 @@
       "start": 200.48,
       "end": 201.64,
       "zh": "你又不认识他。",
-      "pinyin": "nǐ yòu bù rènshí tā.",
+      "pinyin": "nǐ yòu bú rènshí tā.",
       "ko": "당신은 그를 알지도 못하잖아요.",
       "note": "단어: 认识(rènshí, 알다/면식이 있다)\n문법: 又 + 부정: 또 ~하지 않다"
     },
@@ -190,9 +190,9 @@
       "start": 206.48,
       "end": 207.36,
       "zh": "这样，不用你。",
-      "pinyin": "zhèyàng, bùyòng nǐ.",
+      "pinyin": "zhèyàng, búyòng nǐ.",
       "ko": "그럼 이렇게 하죠, 당신은 안 가도 돼요.",
-      "note": "단어: 不用(bùyòng, ~할 필요 없다)\n회화: 이렇게 하죠(제안)"
+      "note": "단어: 不用(búyòng, ~할 필요 없다)\n회화: 이렇게 하죠(제안)"
     },
     {
       "start": 208.32,
@@ -264,7 +264,7 @@
       "zh": "行了，我说不过你。",
       "pinyin": "xíngle, wǒ shuōbuguò nǐ.",
       "ko": "됐어요, 당신을 당해낼 수가 없네요.",
-      "note": "문법: ~不过(bùguò, ~을 이길 수 없다/당해낼 수 없다)"
+      "note": "문법: ~不过(búguò, ~을 이길 수 없다/당해낼 수 없다)"
     },
     {
       "start": 597.56,
@@ -286,7 +286,7 @@
       "start": 600.28,
       "end": 601.36,
       "zh": "你真的只见过杨冬一次吗？",
-      "pinyin": "nǐ zhēnde zhǐ jiànguò Yáng Dōng yī cì ma?",
+      "pinyin": "nǐ zhēnde zhǐ jiànguò Yáng Dōng yí cì ma?",
       "ko": "정말 양둥을 한 번만 만난 건가요?",
       "note": "문법: ~过(guò, ~한 적이 있다)\n회화: 只(zhǐ, 단지/오직)"
     },
@@ -302,7 +302,7 @@
       "start": 602.36,
       "end": 604.24,
       "zh": "又重新梳理了一遍。",
-      "pinyin": "yòu chóngxīn shūlǐ le yī biàn.",
+      "pinyin": "yòu chóngxīn shūlǐ le yí biàn.",
       "ko": "다시 정리해 봤잖아요.",
       "note": "단어: 重新(chóngxīn, 다시/재차), 梳理(shūlǐ, 정리하다)"
     },
@@ -358,7 +358,7 @@
       "start": 621.52,
       "end": 624.12,
       "zh": "她选择了做一个无忧无虑的火鸡。",
-      "pinyin": "tā xuǎnzé le zuò yī gè wúyōuwúlǜ de huǒjī.",
+      "pinyin": "tā xuǎnzé le zuò yí gè wúyōuwúlǜ de huǒjī.",
       "ko": "그녀는 근심 걱정 없는 칠면조가 되기를 선택했습니다.",
       "note": "단어: 选择(xuǎnzé, 선택하다), 无忧无虑(wúyōuwúlǜ, 근심 걱정이 없다)"
     },
@@ -686,17 +686,17 @@
       "start": 826.36,
       "end": 828.16,
       "zh": "不论是宏观世界还是微观世界，",
-      "pinyin": "bùlùn shì hóngguān shìjiè háishì wēiguān shìjiè,",
+      "pinyin": "búlùn shì hóngguān shìjiè háishì wēiguān shìjiè,",
       "ko": "거시 세계든 미시 세계든 상관없이요.",
-      "note": "단어: 宏观(hóngguān, 거시적), 微观(wēiguān, 미시적)\n문법: 不论(bùlùn, ~든 상관없이)"
+      "note": "단어: 宏观(hóngguān, 거시적), 微观(wēiguān, 미시적)\n문법: 不论(búlùn, ~든 상관없이)"
     },
     {
       "start": 828.16,
       "end": 829.32,
       "zh": "能一样吗？",
-      "pinyin": "néng yīyàng ma?",
+      "pinyin": "néng yíyàng ma?",
       "ko": "같을 수 있나요?",
-      "note": "문법: 一样(yīyàng, 같다)"
+      "note": "문법: 一样(yíyàng, 같다)"
     },
     {
       "start": 829.32,
@@ -750,7 +750,7 @@
       "start": 841.04,
       "end": 842.88,
       "zh": "做一只无忧无虑的火鸡，对吗？",
-      "pinyin": "zuò yī zhī wúyōuwúlǜ de huǒjī, duì ma?",
+      "pinyin": "zuò yì zhī wúyōuwúlǜ de huǒjī, duì ma?",
       "ko": "근심 걱정 없는 칠면조가 되기를요, 맞나요?",
       "note": ""
     },
@@ -926,15 +926,15 @@
       "start": 889.04,
       "end": 890.88,
       "zh": "一书，",
-      "pinyin": "yī shū,",
+      "pinyin": "yì shū,",
       "ko": "책 한 권이",
-      "note": "단어: 一书(yī shū, 책 한 권)"
+      "note": "단어: 一书(yì shū, 책 한 권)"
     },
     {
       "start": 892.84,
       "end": 894.16,
       "zh": "一书应该是",
-      "pinyin": "yī shū yīnggāi shì",
+      "pinyin": "yì shū yīnggāi shì",
       "ko": "책 한 권은 아마도",
       "note": "문법: 应该(yīnggāi, ~해야 한다/아마도 ~일 것이다)"
     },
@@ -1102,7 +1102,7 @@
       "start": 959.32,
       "end": 961.2,
       "zh": "做一名老师，",
-      "pinyin": "zuò yī míng lǎoshī,",
+      "pinyin": "zuò yì míng lǎoshī,",
       "ko": "선생님이 되어,",
       "note": "단어: 老师(lǎoshī, 선생님)"
     },
@@ -1110,15 +1110,15 @@
       "start": 961.2,
       "end": 963.28,
       "zh": "然后就这么混完一辈子。",
-      "pinyin": "ránhòu jiù zhème hùnwán yī bèizi.",
+      "pinyin": "ránhòu jiù zhème hùnwán yí bèizi.",
       "ko": "그렇게 평생을 대충 보내는 것이죠.",
-      "note": "단어: 一辈子(yī bèizi, 평생)"
+      "note": "단어: 一辈子(yí bèizi, 평생)"
     },
     {
       "start": 963.28,
       "end": 965.72,
       "zh": "但是突然又有一天，",
-      "pinyin": "dànshì tūrán yòu yǒu yī tiān,",
+      "pinyin": "dànshì tūrán yòu yǒu yì tiān,",
       "ko": "그런데 갑자기 어느 날,",
       "note": "단어: 突然(tūrán, 갑자기)"
     },
@@ -1126,7 +1126,7 @@
       "start": 965.72,
       "end": 968.8,
       "zh": "我眼前又出现了一个倒计时，",
-      "pinyin": "wǒ yǎnqián yòu chūxiàn le yī gè dàojìshí,",
+      "pinyin": "wǒ yǎnqián yòu chūxiàn le yí gè dàojìshí,",
       "ko": "제 눈앞에 다시 카운트다운이 나타났고,",
       "note": "단어: 眼前(yǎnqián, 눈앞), 出现(chūxiàn, 나타나다)"
     },
@@ -1134,7 +1134,7 @@
       "start": 968.8,
       "end": 971.2,
       "zh": "或者其他一种什么震撼我的东西。",
-      "pinyin": "huòzhě qítā yī zhǒng shénme zhènhàn wǒ de dōngxi.",
+      "pinyin": "huòzhě qítā yì zhǒng shénme zhènhàn wǒ de dōngxi.",
       "ko": "혹은 저를 충격에 빠뜨릴 다른 무언가가 나타났습니다.",
       "note": "단어: 震撼(zhènhàn, 충격/감동을 주다)"
     },
@@ -1150,7 +1150,7 @@
       "start": 973.0,
       "end": 975.72,
       "zh": "这种震撼要达到一个什么量级，",
-      "pinyin": "zhè zhǒng zhènhàn yào dádào yī gè shénme liàngjí,",
+      "pinyin": "zhè zhǒng zhènhàn yào dádào yí gè shénme liàngjí,",
       "ko": "이런 충격이 어느 정도의 수준에 도달해야",
       "note": "단어: 达到(dádào, 도달하다), 量级(liàngjí, 수준/규모)"
     },
@@ -1214,7 +1214,7 @@
       "start": 991.2,
       "end": 993.28,
       "zh": "有一个非常奇怪的点，",
-      "pinyin": "yǒu yī gè fēicháng qíguài de diǎn,",
+      "pinyin": "yǒu yí gè fēicháng qíguài de diǎn,",
       "ko": "매우 이상한 점이 하나 있는데,",
       "note": "단어: 奇怪(qíguài, 이상하다)"
     },
@@ -1254,9 +1254,9 @@
       "start": 1001.2,
       "end": 1003.28,
       "zh": "这不对啊。",
-      "pinyin": "zhè bù duì ā.",
+      "pinyin": "zhè bú duì ā.",
       "ko": "이건 이상하네요.",
-      "note": "회화: 不对(bù duì, 이상하다/틀리다)"
+      "note": "회화: 不对(bú duì, 이상하다/틀리다)"
     },
     {
       "start": 1003.28,
@@ -1270,9 +1270,9 @@
       "start": 1005.72,
       "end": 1008.8,
       "zh": "这么不在意自己的女儿吗？",
-      "pinyin": "zhème bù zàiyì zìjǐ de nǚ'ér ma?",
+      "pinyin": "zhème bú zàiyì zìjǐ de nǚ'ér ma?",
       "ko": "이렇게 자신의 딸에게 무관심할 수 있나요?",
-      "note": "단어: 不在意(bù zàiyì, 무관심하다/신경 쓰지 않다), 女儿(nǚ'ér, 딸)"
+      "note": "단어: 不在意(bú zàiyì, 무관심하다/신경 쓰지 않다), 女儿(nǚ'ér, 딸)"
     },
     {
       "start": 1008.8,
@@ -1422,7 +1422,7 @@
       "start": 1082.76,
       "end": 1085.4,
       "zh": "他们可能在空中放了一个大屏幕，",
-      "pinyin": "tāmen kěnéng zài kōngzhōng fàng le yīgè dà píngmù,",
+      "pinyin": "tāmen kěnéng zài kōngzhōng fàng le yígè dà píngmù,",
       "ko": "그들이 공중에 큰 스크린을 설치했을지도 모른다고 했어요.",
       "note": "단어: 空中(kōngzhōng, 공중), 屏幕(píngmù, 스크린/화면)\n문법: 可能: ~일지도 모른다"
     },
@@ -1430,7 +1430,7 @@
       "start": 1085.56,
       "end": 1088.4,
       "zh": "就像放电影一样。",
-      "pinyin": "jiù xiàng fàng diànyǐng yīyàng.",
+      "pinyin": "jiù xiàng fàng diànyǐng yíyàng.",
       "ko": "마치 영화를 상영하는 것처럼요.",
       "note": "문법: 就像~一样: ~와 똑같다/마치 ~와 같다"
     },
@@ -1462,7 +1462,7 @@
       "start": 1104.12,
       "end": 1106.56,
       "zh": "放一个大屏幕在空中，就像放电影一样。",
-      "pinyin": "fàng yīgè dà píngmù zài kōngzhōng, jiù xiàng fàng diànyǐng yīyàng.",
+      "pinyin": "fàng yígè dà píngmù zài kōngzhōng, jiù xiàng fàng diànyǐng yíyàng.",
       "ko": "공중에 큰 스크린을 설치하는 건, 마치 영화를 상영하는 것과 같죠.",
       "note": "단어: 空中(kōngzhōng, 공중)"
     },
@@ -1478,7 +1478,7 @@
       "start": 1110.08,
       "end": 1113.68,
       "zh": "我唯一能反驳的是，人类做不到。",
-      "pinyin": "wǒ wéiyī néng fǎnbó de shì, rénlèi zuò bù dào.",
+      "pinyin": "wǒ wéiyī néng fǎnbó de shì, rénlèi zuò bú dào.",
       "ko": "제가 유일하게 반박할 수 있는 건, 인간은 할 수 없다는 거예요.",
       "note": "단어: 唯一(wéiyī, 유일한), 人类(rénlèi, 인류/인간)\n문법: 동사 + 不到: ~할 수 없다(능력 부족)"
     },
@@ -1518,7 +1518,7 @@
       "start": 1201.6,
       "end": 1206.0,
       "zh": "和我们一起探讨科学存在的意义。",
-      "pinyin": "hé wǒmen yīqǐ tàntǎo kēxué cúnzài de yìyì.",
+      "pinyin": "hé wǒmen yìqǐ tàntǎo kēxué cúnzài de yìyì.",
       "ko": "우리와 함께 과학이 존재하는 의미에 대해 토론해 봅시다.",
       "note": "단어: 探讨(tàntǎo, 토론하다/탐구하다), 意义(yìyì, 의미)"
     },
@@ -1638,7 +1638,7 @@
       "start": 1250.4,
       "end": 1253.2,
       "zh": "我把伊文斯带回去，你不介意吧？",
-      "pinyin": "wǒ bǎ yīwénsī dài huíqù, nǐ bù jièyì ba?",
+      "pinyin": "wǒ bǎ yīwénsī dài huíqù, nǐ bú jièyì ba?",
       "ko": "에반스를 데려가도 괜찮죠?",
       "note": "단어: 介意(jièyì, 개의하다/신경 쓰다)\n문법: 把 + 목적어 + 동사: ~을 ~하다"
     },
@@ -1726,7 +1726,7 @@
       "start": 1571.28,
       "end": 1572.2,
       "zh": "你真的一点感觉都没有吗？",
-      "pinyin": "nǐ zhēnde yīdiǎn gǎnjué dōu méiyǒu ma?",
+      "pinyin": "nǐ zhēnde yìdiǎn gǎnjué dōu méiyǒu ma?",
       "ko": "당신은 정말 아무런 느낌도 없나요?",
       "note": "문법: 一点 + 명사 + 都 + 没/不: 조금도 ~하지 않다"
     },
@@ -1742,7 +1742,7 @@
       "start": 1578.76,
       "end": 1579.48,
       "zh": "它就是一棵树。",
-      "pinyin": "tā jiùshì yī kē shù.",
+      "pinyin": "tā jiùshì yì kē shù.",
       "ko": "그건 그냥 나무 한 그루일 뿐이에요.",
       "note": "단어: 棵(kē, 나무를 세는 단위)"
     },
@@ -1782,7 +1782,7 @@
       "start": 2126.92,
       "end": 2129.68,
       "zh": "虽然它的指向一直在变，但从来没有连续地转动过。",
-      "pinyin": "Suīrán tā de zhǐxiàng yīzhí zài biàn, dàn cónglái méiyǒu liánxù de zhuàndòng guò.",
+      "pinyin": "Suīrán tā de zhǐxiàng yìzhí zài biàn, dàn cónglái méiyǒu liánxù de zhuàndòng guò.",
       "ko": "비록 방향은 계속 바뀌지만, 한 번도 연속적으로 돌아간 적은 없어요.",
       "note": "단어: 指向(zhǐxiàng, 방향), 连续(liánxù, 연속적)\n문법: 虽然 A, 但是 B: 비록 A이지만 B하다\n회화: 从来没有: 한 번도 ~한 적 없다"
     },
@@ -1798,9 +1798,9 @@
       "start": 2151.8,
       "end": 2154.08,
       "zh": "这天线并不是一直可见的。",
-      "pinyin": "Zhè tiānxiàn bìng bùshì yīzhí kějiàn de.",
+      "pinyin": "Zhè tiānxiàn bìng búshì yìzhí kějiàn de.",
       "ko": "이 안테나는 항상 보이는 게 아니에요.",
-      "note": "단어: 一直(yīzhí, 계속), 可见(kějiàn, 보일 수 있는)\n문법: 并不是: 결코 ~가 아니다 (강한 부정)\n회화: 一直可见: 계속 보이다"
+      "note": "단어: 一直(yìzhí, 계속), 可见(kějiàn, 보일 수 있는)\n문법: 并不是: 결코 ~가 아니다 (강한 부정)\n회화: 一直可见: 계속 보이다"
     },
     {
       "start": 2157.56,
@@ -1822,7 +1822,7 @@
       "start": 2218.6,
       "end": 2221.44,
       "zh": "那两个战士刚追一只鹿追到雷达峰脚下，就被哨兵开枪了。",
-      "pinyin": "Nà liǎng gè zhànshì gāng zhuī yī zhī lù zhuī dào Léidáfēng jiǎoxià, jiù bèi shàobīng kāiqiāng le.",
+      "pinyin": "Nà liǎng gè zhànshì gāng zhuī yì zhī lù zhuī dào Léidáfēng jiǎoxià, jiù bèi shàobīng kāiqiāng le.",
       "ko": "그 두 병사가 사슴을 쫓아 레이더 봉 아래까지 갔다가 초병에게 총을 맞았어요.",
       "note": "단어: 战士(zhànshì, 병사), 哨兵(shàobīng, 초병), 开枪(kāiqiāng, 총을 쏘다)\n문법: 被: ~에게 당하다 (피동문)\n회화: 刚~就~: 막 ~하자마자 바로 ~하다"
     },
@@ -1830,7 +1830,7 @@
       "start": 2231.64,
       "end": 2234.28,
       "zh": "幸好林子密，没伤着，不过其中一个吓尿了。",
-      "pinyin": "Xìnghǎo línzi mì, méi shāngzhe, bùguò qízhōng yīgè xiàniào le.",
+      "pinyin": "Xìnghǎo línzi mì, méi shāngzhe, búguò qízhōng yígè xiàniào le.",
       "ko": "다행히 숲이 울창해서 다치진 않았는데, 그중 한 명은 겁에 질려 오줌을 쌌어요.",
       "note": "단어: 幸好(xìnghǎo, 다행히), 密(mì, 빽빽하다), 吓尿(xiàniào, 겁먹어 오줌을 싸다)\n문법: 没~: ~하지 않았다\n회화: 幸好: 다행이다"
     },
@@ -1838,7 +1838,7 @@
       "start": 2246.44,
       "end": 2247.6,
       "zh": "我们被安排去发那一张警戒带。",
-      "pinyin": "Wǒmen bèi ānpái qù fā nà yī zhāng jǐngjièdài.",
+      "pinyin": "Wǒmen bèi ānpái qù fā nà yì zhāng jǐngjièdài.",
       "ko": "우리는 경계선을 치라는 지시를 받았어요.",
       "note": "단어: 安排(ānpái, 배치하다/지시하다), 警戒带(jǐngjièdài, 경계선/테이프)\n문법: 被: ~를 당하다 (지시를 받다)\n회화: 被安排: ~하라는 지시를 받다"
     },
@@ -1862,9 +1862,9 @@
       "start": 2406.72,
       "end": 2407.92,
       "zh": "我再抄一份。",
-      "pinyin": "Wǒ zài chāo yī fèn.",
+      "pinyin": "Wǒ zài chāo yí fèn.",
       "ko": "제가 한 부 더 베껴 쓸게요.",
-      "note": "단어: 抄(chāo, 베끼다/필사하다), 一份(yī fèn, 한 부)\n문법: 再 + 동사: 다시 ~하다\n회화: 抄一份: 한 부 베끼다"
+      "note": "단어: 抄(chāo, 베끼다/필사하다), 一份(yí fèn, 한 부)\n문법: 再 + 동사: 다시 ~하다\n회화: 抄一份: 한 부 베끼다"
     },
     {
       "start": 2439.32,
@@ -1982,7 +1982,7 @@
       "start": 2486.4,
       "end": 2487.6,
       "zh": "只是研究生不在招了。",
-      "pinyin": "Zhǐshì yánjiūshēng bù zài zhāo le.",
+      "pinyin": "Zhǐshì yánjiūshēng bú zài zhāo le.",
       "ko": "단지 대학원생을 더 이상 뽑지 않을 뿐이에요.",
       "note": "단어: 研究生(yánjiūshēng, 대학원생), 招(zhāo, 모집하다)\n문법: 不再: 더 이상 ~하지 않다\n회화: 不在招: 모집하지 않다"
     },

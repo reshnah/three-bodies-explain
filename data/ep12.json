@@ -22,7 +22,7 @@
       "start": 356.24,
       "end": 357.64,
       "zh": "你要长到一米八，你妈该着急了，走，下楼吃饭。",
-      "pinyin": "Nǐ yào zhǎng dào yī mǐ bā, nǐ mā gāi zhāojí le, zǒu, xià lóu chīfàn.",
+      "pinyin": "Nǐ yào zhǎng dào yì mǐ bā, nǐ mā gāi zhāojí le, zǒu, xià lóu chīfàn.",
       "ko": "180cm까지 크면 엄마가 걱정하시겠다. 가자, 내려가서 밥 먹자.",
       "note": "단어: 着急(zhāojí, 조급해하다/걱정하다)\n문법: 该 + 동사: '~해야 한다/할 때가 되었다'\n회화: 走吧! (가자!)"
     },
@@ -54,7 +54,7 @@
       "start": 391.2,
       "end": 393.6,
       "zh": "我就想在他的大脑里面做出这样一个简单的模型，方便我自己理解。",
-      "pinyin": "Wǒ jiù xiǎng zài tā de dànǎo lǐmiàn zuò chū zhèyàng yīgè jiǎndān de móxíng, fāngbiàn wǒ zìjǐ lǐjiě.",
+      "pinyin": "Wǒ jiù xiǎng zài tā de dànǎo lǐmiàn zuò chū zhèyàng yígè jiǎndān de móxíng, fāngbiàn wǒ zìjǐ lǐjiě.",
       "ko": "그의 뇌 속에 이런 간단한 모델을 만들어서 제가 이해하기 편하게 하고 싶었어요.",
       "note": "단어: 大脑(dànǎo, 뇌), 模型(móxíng, 모델/모형)\n문법: 方便 + 목적: '~하기 편하게/쉽게'"
     },
@@ -78,7 +78,7 @@
       "start": 403.6,
       "end": 406.0,
       "zh": "接下来，我们再做一个外层壳。",
-      "pinyin": "Jiē xiàlái, wǒmen zài zuò yīgè wàicéng ké.",
+      "pinyin": "Jiē xiàlái, wǒmen zài zuò yígè wàicéng ké.",
       "ko": "다음으로, 바깥쪽 껍질을 하나 더 만들게요.",
       "note": "단어: 接下来(jiē xiàlái, 다음으로/이어서)\n문법: 再 + 동사: '다시/또 ~하다'"
     },
@@ -86,7 +86,7 @@
       "start": 406.0,
       "end": 407.6,
       "zh": "上面有一个大洞，然后加上光。",
-      "pinyin": "Shàngmiàn yǒu yīgè dà dòng, ránhòu jiā shàng guāng.",
+      "pinyin": "Shàngmiàn yǒu yígè dà dòng, ránhòu jiā shàng guāng.",
       "ko": "위에는 큰 구멍이 하나 있고, 그다음 빛을 더해요.",
       "note": "단어: 然后(ránhòu, 그다음/그리고)\n문법: 加上: '~을 더하다/추가하다'"
     },
@@ -166,7 +166,7 @@
       "start": 428.0,
       "end": 430.0,
       "zh": "所以它就像穿透鸡蛋壳一样。",
-      "pinyin": "Suǒyǐ tā jiù xiàng chuāntòu jīdàn ké yīyàng.",
+      "pinyin": "Suǒyǐ tā jiù xiàng chuāntòu jīdàn ké yíyàng.",
       "ko": "그래서 마치 달걀 껍질을 뚫는 것과 같아요.",
       "note": "단어: 穿透(chuāntòu, 뚫고 지나가다), 鸡蛋(jīdàn, 달걀)\n문법: 像 ~ 一样: '~와 같다'"
     },
@@ -222,9 +222,9 @@
       "start": 525.04,
       "end": 526.24,
       "zh": "史队，让我解释一下。",
-      "pinyin": "Shǐ duì, ràng wǒ jiěshì yīxià.",
+      "pinyin": "Shǐ duì, ràng wǒ jiěshì yíxià.",
       "ko": "스 대장님, 제가 좀 설명할게요.",
-      "note": "단어: 史队(Shǐ duì, 스 대장님/팀장님), 解释(jiěshì, 설명하다)\n문법: ~一下(yīxià, ~해보다/잠시 ~하다)는 동사 뒤에 붙어 어감을 부드럽게 합니다."
+      "note": "단어: 史队(Shǐ duì, 스 대장님/팀장님), 解释(jiěshì, 설명하다)\n문법: ~一下(yíxià, ~해보다/잠시 ~하다)는 동사 뒤에 붙어 어감을 부드럽게 합니다."
     },
     {
       "start": 527.04,
@@ -238,7 +238,7 @@
       "start": 528.96,
       "end": 530.72,
       "zh": "是为了提供一个新突破点，",
-      "pinyin": "shì wèile tígōng yīgè xīn tūpòdiǎn,",
+      "pinyin": "shì wèile tígōng yígè xīn tūpòdiǎn,",
       "ko": "새로운 돌파구를 제공해서",
       "note": "단어: 为了(wèile, ~하기 위해서), 提供(tígōng, 제공하다), 突破点(tūpòdiǎn, 돌파구)\n문법: 为了 A, B (A를 위해 B하다)는 목적을 나타내는 필수 문법입니다."
     },
@@ -398,7 +398,7 @@
       "start": 575.76,
       "end": 577.08,
       "zh": "你知道一套多少钱吗？",
-      "pinyin": "nǐ zhīdào yī tào duōshǎo qián ma?",
+      "pinyin": "nǐ zhīdào yí tào duōshǎo qián ma?",
       "ko": "한 세트에 얼마인지 알아?",
       "note": "단어: 知道(zhīdào, 알다), 多少钱(duōshǎo qián, 얼마)\n문법: '얼마인가요?'는 '多少钱?'으로 묻습니다."
     },
@@ -446,7 +446,7 @@
       "start": 612.36,
       "end": 613.32,
       "zh": "我必须得问一下。",
-      "pinyin": "wǒ bìxū děi wèn yīxià.",
+      "pinyin": "wǒ bìxū děi wèn yíxià.",
       "ko": "꼭 물어봐야겠어요.",
       "note": "단어: 必须(bìxū, 반드시), 问(wèn, 묻다)\n문법: 必须 + 동사는 '반드시 ~해야 한다'는 강한 의무입니다."
     },
@@ -454,17 +454,17 @@
       "start": 613.68,
       "end": 614.76,
       "zh": "我建议你不要问",
-      "pinyin": "wǒ jiànyì nǐ bùyào wèn",
+      "pinyin": "wǒ jiànyì nǐ búyào wèn",
       "ko": "묻지 않는 게 좋을 거예요.",
-      "note": "단어: 建议(jiànyì, 제안하다), 不要(bùyào, ~하지 마라)\n문법: 建议 + 주어 + 不要 + 동사는 정중한 금지 제안입니다."
+      "note": "단어: 建议(jiànyì, 제안하다), 不要(búyào, ~하지 마라)\n문법: 建议 + 주어 + 不要 + 동사는 정중한 금지 제안입니다."
     },
     {
       "start": 615.84,
       "end": 616.92,
       "zh": "不必要的问题。",
-      "pinyin": "bù bìyào de wèntí.",
+      "pinyin": "bú bìyào de wèntí.",
       "ko": "불필요한 질문은요.",
-      "note": "단어: 不必要(bù bìyào, 불필요한)\n회화: '필요 없다'는 '没必要'라고도 자주 씁니다."
+      "note": "단어: 不必要(bú bìyào, 불필요한)\n회화: '필요 없다'는 '没必要'라고도 자주 씁니다."
     },
     {
       "start": 618.4,
@@ -494,9 +494,9 @@
       "start": 624.44,
       "end": 625.88,
       "zh": "联合在一起，",
-      "pinyin": "liánhé zài yīqǐ,",
+      "pinyin": "liánhé zài yìqǐ,",
       "ko": "하나로 뭉치면,",
-      "note": "단어: 联合(liánhé, 연합하다), 在一起(zài yīqǐ, 함께)\n회화: '뭉치다'는 '联合' 외에도 '团结'을 쓰기도 합니다."
+      "note": "단어: 联合(liánhé, 연합하다), 在一起(zài yìqǐ, 함께)\n회화: '뭉치다'는 '联合' 외에도 '团结'을 쓰기도 합니다."
     },
     {
       "start": 626.52,
@@ -510,7 +510,7 @@
       "start": 627.84,
       "end": 629.0,
       "zh": "他们就掩盖不住了。",
-      "pinyin": "tāmen jiù yǎngài bù zhù le.",
+      "pinyin": "tāmen jiù yǎngài bú zhù le.",
       "ko": "그들은 숨길 수 없게 돼.",
       "note": "단어: 掩盖(yǎngài, 숨기다/덮다), 住(zhù, 결과보어: 고정/유지)\n문법: 동사 + 不住는 '숨길 수 없다/막을 수 없다'는 뜻입니다."
     },
@@ -558,7 +558,7 @@
       "start": 649.68,
       "end": 653.28,
       "zh": "人们抵触的是科技带来的危害，并不是科技本身。",
-      "pinyin": "rénmen dǐchù de shì kējì dàilái de wēihài, bìng bùshì kējì běnshēn.",
+      "pinyin": "rénmen dǐchù de shì kējì dàilái de wēihài, bìng búshì kējì běnshēn.",
       "ko": "사람들이 거부하는 건 기술이 가져온 해악이지, 기술 자체가 아니에요.",
       "note": "단어: 带来(dàilái, 가져오다), 本身(běnshēn, 자체)\n문법: ~的是(de shì, ~하는 것은 ~이다)는 강조 구문입니다."
     },
@@ -590,7 +590,7 @@
       "start": 665.16,
       "end": 669.48,
       "zh": "当你把你们换成我们的时候，就不会问这个问题。",
-      "pinyin": "dāng nǐ bǎ nǐmen huànchéng wǒmen de shíhòu, jiù bù huì wèn zhège wèntí.",
+      "pinyin": "dāng nǐ bǎ nǐmen huànchéng wǒmen de shíhòu, jiù bú huì wèn zhège wèntí.",
       "ko": "너희를 우리로 바꾸면, 이런 질문은 안 하게 될 거야.",
       "note": "단어: 换成(huànchéng, ~로 바꾸다), 时候(shíhòu, ~할 때)\n문법: 把 + 목적어 + 동사 구문은 목적어를 처리하는 방식입니다."
     },
@@ -606,7 +606,7 @@
       "start": 1024.52,
       "end": 1026.76,
       "zh": "不像那些巫师、",
-      "pinyin": "Bù xiàng nàxiē wūshī,",
+      "pinyin": "Bú xiàng nàxiē wūshī,",
       "ko": "저런 무당이나,",
       "note": "단어: 像(xiàng, ~와 같다), 巫师(wūshī, 무당/마법사)\n문법: 不像 A: A와 같지 않다"
     },
@@ -686,7 +686,7 @@
       "start": 1051.0,
       "end": 1053.0,
       "zh": "并不是科技本身。",
-      "pinyin": "bìng bùshì kējì běnshēn.",
+      "pinyin": "bìng búshì kējì běnshēn.",
       "ko": "과학기술 자체가 아닙니다.",
       "note": "단어: 本身(běnshēn, 자체/본질)\n문법: 并不是: 결코 ~이 아니다"
     },
@@ -742,7 +742,7 @@
       "start": 1116.0,
       "end": 1120.0,
       "zh": "人们抵触的是科技带来的危害，并不是科技本身。",
-      "pinyin": "Rénmen dǐchù de shì kējì dàilái de wēihài, bìng bùshì kējì běnshēn.",
+      "pinyin": "Rénmen dǐchù de shì kējì dàilái de wēihài, bìng búshì kējì běnshēn.",
       "ko": "사람들이 거부감을 느끼는 건 과학기술이 가져온 위해이지, 과학기술 자체가 아닙니다.",
       "note": "단어: 带来(dàilái, 가져오다), 本身(běnshēn, 자체)\n문법: ~的是: ~하는 것은 바로 ~이다"
     },
@@ -774,7 +774,7 @@
       "start": 1128.0,
       "end": 1132.0,
       "zh": "当你们把你们换成我们的时候，就不会问这个问题。",
-      "pinyin": "Dāng nǐmen bǎ nǐmen huànchéng wǒmen de shíhòu, jiù bù huì wèn zhège wèntí.",
+      "pinyin": "Dāng nǐmen bǎ nǐmen huànchéng wǒmen de shíhòu, jiù bú huì wèn zhège wèntí.",
       "ko": "당신들이 '당신들'을 '우리'로 바꿀 때가 되면, 이런 질문은 하지 않게 될 겁니다.",
       "note": "단어: 换成(huànchéng, ~로 바꾸다), 问题(wèntí, 문제/질문)\n문법: 把 + 목적어 + 동사: ~을 ~하다"
     },
@@ -798,7 +798,7 @@
       "start": 1500.52,
       "end": 1504.12,
       "zh": "徐冰，你过来一下。",
-      "pinyin": "xú bīng, nǐ guòlái yīxià.",
+      "pinyin": "xú bīng, nǐ guòlái yíxià.",
       "ko": "쉬빙, 이리 좀 와봐요.",
       "note": "단어: 过来(guòlái, 이쪽으로 오다)\n문법: 동사 + 一下 (잠깐 ~하다)\n회화: '过来一下'는 상대방을 부를 때 아주 자연스러운 표현이에요."
     },
@@ -870,7 +870,7 @@
       "start": 1533.52,
       "end": 1536.2,
       "zh": "这不适合我这个年纪。",
-      "pinyin": "zhè bù shìhé wǒ zhège niánjì.",
+      "pinyin": "zhè bú shìhé wǒ zhège niánjì.",
       "ko": "이건 제 나이에 적합하지 않아요.",
       "note": "단어: 适合(shìhé, 적합하다/어울리다), 年纪(niánjì, 나이)\n문법: 不 + 동사 (부정문)\n회화: '不适合'는 옷이나 활동이 안 어울릴 때 써요."
     },
@@ -926,7 +926,7 @@
       "start": 1558.04,
       "end": 1560.84,
       "zh": "其实，我并不酷。",
-      "pinyin": "qíshí, wǒ bìng bù kù.",
+      "pinyin": "qíshí, wǒ bìng bú kù.",
       "ko": "사실, 난 멋진 사람이 아니에요.",
       "note": "단어: 其实(qíshí, 사실), 并(bìng, 결코/전혀)\n문법: 并不 + 형용사 (결코 ~하지 않다)\n회화: '其实'는 반전이 있는 말을 할 때 시작어로 좋아요."
     },
@@ -942,7 +942,7 @@
       "start": 1562.48,
       "end": 1564.24,
       "zh": "我不会让他去滑冰。",
-      "pinyin": "wǒ bù huì ràng tā qù huábīng.",
+      "pinyin": "wǒ bú huì ràng tā qù huábīng.",
       "ko": "난 그 애를 스케이트 타러 가게 하지 않았어요.",
       "note": "단어: 让(ràng, ~하게 하다/시키다)\n문법: 不会 + 동사 (하지 않을 것이다)\n회화: '让'은 사역 동사로 아주 많이 쓰여요."
     },
@@ -974,7 +974,7 @@
       "start": 1573.84,
       "end": 1575.76,
       "zh": "叔叔，不要在室内抽烟。",
-      "pinyin": "shūshu, bùyào zài shìnèi chōuyān.",
+      "pinyin": "shūshu, búyào zài shìnèi chōuyān.",
       "ko": "삼촌, 실내에서 담배 피우지 마세요.",
       "note": "단어: 室内(shìnèi, 실내), 抽烟(chōuyān, 담배를 피우다)\n문법: 不要 + 동사 (~하지 마세요)\n회화: '不要'는 금지를 나타내는 가장 쉬운 표현이에요."
     },
@@ -1062,7 +1062,7 @@
       "start": 2125.04,
       "end": 2127.52,
       "zh": "我建议你去看一些这方面的书籍和论文。",
-      "pinyin": "Wǒ jiànyì nǐ qù kàn yīxiē zhè fāngmiàn de shūjí hé lùnwén.",
+      "pinyin": "Wǒ jiànyì nǐ qù kàn yìxiē zhè fāngmiàn de shūjí hé lùnwén.",
       "ko": "이 분야의 책이나 논문을 좀 찾아보길 권해요.",
       "note": "단어: 建议(jiànyì, 제안하다), 书籍(shūjí, 서적), 论文(lùnwén, 논문)"
     },
@@ -1190,9 +1190,9 @@
       "start": 2155.76,
       "end": 2159.76,
       "zh": "你们玩这游戏也玩了一段时间了。",
-      "pinyin": "Nǐmen wán zhè yóuxì yě wán le yīduàn shíjiān le.",
+      "pinyin": "Nǐmen wán zhè yóuxì yě wán le yíduàn shíjiān le.",
       "ko": "여러분도 이 게임을 한 지 꽤 됐죠.",
-      "note": "문법: 一段时间(yīduàn shíjiān, 한동안/얼마간)"
+      "note": "문법: 一段时间(yíduàn shíjiān, 한동안/얼마간)"
     },
     {
       "start": 2200.64,
@@ -1238,7 +1238,7 @@
       "start": 2217.84,
       "end": 2221.72,
       "zh": "我就想在他的大脑里面做出这样一个简单的模型，方便让我自己理解。",
-      "pinyin": "Wǒ jiù xiǎng zài tā de dànǎo lǐmiàn zuò chū zhèyàng yīgè jiǎndān de móxíng, fāngbiàn ràng wǒ zìjǐ lǐjiě.",
+      "pinyin": "Wǒ jiù xiǎng zài tā de dànǎo lǐmiàn zuò chū zhèyàng yígè jiǎndān de móxíng, fāngbiàn ràng wǒ zìjǐ lǐjiě.",
       "ko": "그의 머릿속에 간단한 모델을 만들어 이해해 보려고 했어요.",
       "note": "단어: 大脑(dànǎo, 뇌), 模型(móxíng, 모델), 理解(lǐjiě, 이해하다)"
     },
@@ -1286,7 +1286,7 @@
       "start": 2233.04,
       "end": 2236.44,
       "zh": "接下来，我们再做一个外层壳。",
-      "pinyin": "Jiē xiàlái, wǒmen zài zuò yīgè wàicéng ké.",
+      "pinyin": "Jiē xiàlái, wǒmen zài zuò yígè wàicéng ké.",
       "ko": "다음으로 외층 껍질을 하나 더 만들게요.",
       "note": "단어: 接下来(jiē xiàlái, 다음으로), 外层(wàicéng, 외층)"
     },
@@ -1294,7 +1294,7 @@
       "start": 2237.24,
       "end": 2239.6,
       "zh": "上面有一个大洞，然后加上光。",
-      "pinyin": "Shàngmiàn yǒu yīgè dà dòng, ránhòu jiā shàng guāng.",
+      "pinyin": "Shàngmiàn yǒu yígè dà dòng, ránhòu jiā shàng guāng.",
       "ko": "위에는 큰 구멍이 하나 있고, 빛을 더하는 거예요.",
       "note": "단어: 大洞(dà dòng, 큰 구멍), 加上(jiā shàng, 더하다)"
     },

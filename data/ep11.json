@@ -62,7 +62,7 @@
       "start": 222.2,
       "end": 223.24,
       "zh": "哦，不用不用。",
-      "pinyin": "ó, bùyòng bùyòng.",
+      "pinyin": "ó, búyòng búyòng.",
       "ko": "아, 괜찮아요, 괜찮아요.",
       "note": "회화: 거절할 때 쓰는 가장 정중하고 쉬운 표현"
     },
@@ -142,7 +142,7 @@
       "start": 249.2,
       "end": 250.24,
       "zh": "我一定会把你的情况，",
-      "pinyin": "wǒ yīdìng huì bǎ nǐ de qíngkuàng,",
+      "pinyin": "wǒ yídìng huì bǎ nǐ de qíngkuàng,",
       "ko": "당신의 상황을 꼭",
       "note": "문법: 把 + 목적어 + 동사 (~을 ~하다)"
     },
@@ -158,7 +158,7 @@
       "start": 252.32,
       "end": 253.52,
       "zh": "你一定会得到帮助的。",
-      "pinyin": "nǐ yīdìng huì dédào bāngzhù de.",
+      "pinyin": "nǐ yídìng huì dédào bāngzhù de.",
       "ko": "당신은 꼭 도움을 받을 수 있을 거예요.",
       "note": "단어: 得到(dédào, 얻다), 帮助(bāngzhù, 도움)"
     },
@@ -166,7 +166,7 @@
       "start": 256.04,
       "end": 256.88,
       "zh": "不用了。",
-      "pinyin": "bùyòng le.",
+      "pinyin": "búyòng le.",
       "ko": "괜찮아요.",
       "note": "회화: 거절할 때 쓰는 표현"
     },
@@ -190,7 +190,7 @@
       "start": 264.96,
       "end": 266.48,
       "zh": "你是不是在逃避什么呀？",
-      "pinyin": "nǐ shìbùshì zài táobì shénme ya?",
+      "pinyin": "nǐ shìbúshì zài táobì shénme ya?",
       "ko": "혹시 뭔가로부터 도망치고 있는 건가요?",
       "note": "단어: 逃避(táobì, 도피하다/피하다)\n문법: 是不是 ~ (혹시 ~인가요?)"
     },
@@ -422,7 +422,7 @@
       "start": 968.52,
       "end": 971.08,
       "zh": "书不是我的，是你偷的！",
-      "pinyin": "shū bùshì wǒ de, shì nǐ tōu de!",
+      "pinyin": "shū búshì wǒ de, shì nǐ tōu de!",
       "ko": "책은 제 것이 아니에요, 당신이 훔친 거잖아요!",
       "note": "단어: 偷(tōu, 훔치다)\n문법: 不是~, 是~: ~가 아니라 ~이다\n회화: 你偷的: 당신이 훔친 거다"
     },
@@ -478,7 +478,7 @@
       "start": 1029.88,
       "end": 1031.4,
       "zh": "如果我不在场的话，",
-      "pinyin": "rúguǒ wǒ bù zàichǎng dehuà,",
+      "pinyin": "rúguǒ wǒ bú zàichǎng dehuà,",
       "ko": "만약 제가 그 자리에 없었다면,",
       "note": "단어: 在场(zàichǎng, 현장에 있다)\n문법: 如果~的话: 만약 ~라면"
     },
@@ -486,7 +486,7 @@
       "start": 1032.2,
       "end": 1034.36,
       "zh": "她一定会把责任推到我身上。",
-      "pinyin": "tā yīdìng huì bǎ zérèn tuī dào wǒ shēnshang.",
+      "pinyin": "tā yídìng huì bǎ zérèn tuī dào wǒ shēnshang.",
       "ko": "그녀는 분명히 모든 책임을 제게 떠넘겼을 거예요.",
       "note": "단어: 责任(zérèn, 책임), 推(tuī, 밀다/떠넘기다)\n문법: 把 + 책임 + 떠넘기다 + 대상: 책임을 ~에게 떠넘기다"
     },
@@ -526,7 +526,7 @@
       "start": 1191.76,
       "end": 1192.64,
       "zh": "等一下。",
-      "pinyin": "děng yīxià.",
+      "pinyin": "děng yíxià.",
       "ko": "잠시만요.",
       "note": "회화: 잠시만 기다려달라는 표현"
     },
@@ -654,9 +654,9 @@
       "start": 1329.0,
       "end": 1330.56,
       "zh": "不过说真的，",
-      "pinyin": "Bùguò shuō zhēn de,",
+      "pinyin": "Búguò shuō zhēn de,",
       "ko": "하지만 솔직히 말해서,",
-      "note": "단어: 不过(bùguò, 하지만), 真的(zhēn de, 정말로)"
+      "note": "단어: 不过(búguò, 하지만), 真的(zhēn de, 정말로)"
     },
     {
       "start": 1331.52,
@@ -678,9 +678,9 @@
       "start": 1337.4,
       "end": 1338.68,
       "zh": "但我们的态度是一样的。",
-      "pinyin": "Dàn wǒmen de tàidù shì yīyàng de.",
+      "pinyin": "Dàn wǒmen de tàidù shì yíyàng de.",
       "ko": "하지만 우리의 태도는 똑같아.",
-      "note": "단어: 态度(tàidù, 태도), 一样(yīyàng, 똑같다)"
+      "note": "단어: 态度(tàidù, 태도), 一样(yíyàng, 똑같다)"
     },
     {
       "start": 1338.68,
@@ -710,7 +710,7 @@
       "start": 1560.36,
       "end": 1567.64,
       "zh": "你接受正规的思想教育，公安部门对你的案子很重视，我来就是想了解一下你的态度。",
-      "pinyin": "Nǐ jiēshòu zhèngguī de sīxiǎng jiàoyù, gōng'ān bùmén duì nǐ de ànzi hěn zhòngshì, wǒ lái jiùshì xiǎng liǎojiě yīxià nǐ de tàidù.",
+      "pinyin": "Nǐ jiēshòu zhèngguī de sīxiǎng jiàoyù, gōng'ān bùmén duì nǐ de ànzi hěn zhòngshì, wǒ lái jiùshì xiǎng liǎojiě yíxià nǐ de tàidù.",
       "ko": "정규 사상 교육을 받으세요. 공안 부서에서 당신의 사건을 매우 중요하게 생각합니다. 제가 온 것은 당신의 태도를 좀 알아보려고 온 겁니다.",
       "note": "단어: 思想(sīxiǎng, 사상), 态度(tàidù, 태도)\n문법: 对~重视: ~을 중요하게 생각하다"
     },
@@ -726,7 +726,7 @@
       "start": 1573.76,
       "end": 1585.08,
       "zh": "你看这儿，四位证人已经签字了，签不签其实都一样，叶文洁，你可别后悔一辈子。",
-      "pinyin": "Nǐ kàn zhè'er, sì wèi zhèngrén yǐjīng qiānzì le, qiān bù qiān qíshí dōu yīyàng, Yè Wénjié, nǐ kě bié hòuhuǐ yī bèizi.",
+      "pinyin": "Nǐ kàn zhè'er, sì wèi zhèngrén yǐjīng qiānzì le, qiān bù qiān qíshí dōu yíyàng, Yè Wénjié, nǐ kě bié hòuhuǐ yí bèizi.",
       "ko": "여기 보세요. 네 명의 증인이 이미 서명했습니다. 서명하든 안 하든 사실 똑같아요. 예원제, 평생 후회하지 마세요.",
       "note": "단어: 证人(zhèngrén, 증인), 后悔(hòuhuǐ, 후회하다)\n문법: 别 + 동사: ~하지 마라"
     },
@@ -734,7 +734,7 @@
       "start": 1585.08,
       "end": 1595.8,
       "zh": "叶，看着一个年轻知识分子的前途就这样被毁掉，我心里很难受。",
-      "pinyin": "Yè, kànzhe yīgè niánqīng zhīshì fènzǐ de qiántú jiù zhèyàng bèi huǐdiào, wǒ xīnlǐ hěn nánshòu.",
+      "pinyin": "Yè, kànzhe yígè niánqīng zhīshì fènzǐ de qiántú jiù zhèyàng bèi huǐdiào, wǒ xīnlǐ hěn nánshòu.",
       "ko": "예, 한 젊은 지식인의 앞날이 이렇게 망가지는 것을 보니 제 마음이 너무 아픕니다.",
       "note": "단어: 知识分子(zhīshì fènzǐ, 지식인), 前途(qiántú, 앞날)\n문법: 被 + 동사: ~당하다(피동)"
     },
@@ -742,7 +742,7 @@
       "start": 1604.16,
       "end": 1606.52,
       "zh": "我真的是想帮你，你就配合一下。",
-      "pinyin": "Wǒ zhēn de shì xiǎng bāng nǐ, nǐ jiù pèihé yīxià.",
+      "pinyin": "Wǒ zhēn de shì xiǎng bāng nǐ, nǐ jiù pèihé yíxià.",
       "ko": "전 정말 당신을 돕고 싶어요. 협조 좀 해주세요.",
       "note": "단어: 配合(pèihé, 협조하다)\n회화: 配合一下: 좀 협조해 주세요"
     },
@@ -750,7 +750,7 @@
       "start": 1606.52,
       "end": 1610.08,
       "zh": "你看我，我像是一个会害你的人吗？",
-      "pinyin": "Nǐ kàn wǒ, wǒ xiàng shì yīgè huì hài nǐ de rén ma?",
+      "pinyin": "Nǐ kàn wǒ, wǒ xiàng shì yígè huì hài nǐ de rén ma?",
       "ko": "저를 보세요. 제가 당신을 해칠 사람처럼 보이나요?",
       "note": "단어: 像(xiàng, ~같다), 害(hài, 해치다)\n문법: 像~吗?: ~처럼 보이나요?"
     },
@@ -766,7 +766,7 @@
       "start": 1658.08,
       "end": 1666.48,
       "zh": "不，不是我写的。",
-      "pinyin": "Bù, bùshì wǒ xiě de.",
+      "pinyin": "Bù, búshì wǒ xiě de.",
       "ko": "아니요, 제가 쓴 게 아니에요.",
       "note": "문법: 不是~的: ~한 것이 아니다(강조)"
     },
@@ -822,7 +822,7 @@
       "start": 1700.4,
       "end": 1706.36,
       "zh": "是不是？前两天两张还跟我说了，说着修业平时吃啥亏，输了啥委屈，他都怎么那么扛着。",
-      "pinyin": "Shì bùshì? Qián liǎng tiān liǎng zhāng hái gēn wǒ shuō le, shuōzhe Xiūyè píngshí chī shá kuī, shū le shá wěiqu, tā dōu zěnme nàme kángzhe.",
+      "pinyin": "Shì búshì? Qián liǎng tiān liǎng zhāng hái gēn wǒ shuō le, shuōzhe Xiūyè píngshí chī shá kuī, shū le shá wěiqu, tā dōu zěnme nàme kángzhe.",
       "ko": "그렇지? 이틀 전에 두 장이 나한테 말했어. 수업이 평소에 무슨 손해를 보고 무슨 억울한 일을 당해도 어떻게 그렇게 참는지.",
       "note": "단어: 委屈(wěiqu, 억울하다), 扛(káng, 버티다/참다)"
     },
@@ -830,7 +830,7 @@
       "start": 1706.36,
       "end": 1710.8,
       "zh": "我是那知道员，我了解你那脾气性格，你肯定就是怕说出来就是连累人家，是不是？",
-      "pinyin": "Wǒ shì nà zhīdào yuán, wǒ liǎojiě nǐ nà píqì xìnggé, nǐ kěndìng jiùshì pà shuō chūlái jiùshì liánlěi rénjiā, shì bùshì?",
+      "pinyin": "Wǒ shì nà zhīdào yuán, wǒ liǎojiě nǐ nà píqì xìnggé, nǐ kěndìng jiùshì pà shuō chūlái jiùshì liánlěi rénjiā, shì búshì?",
       "ko": "나는 지도원이야. 네 성격 알지. 말하면 다른 사람에게 피해가 갈까 봐 그러는 거지, 그렇지?",
       "note": "단어: 性格(xìnggé, 성격), 连累(liánlěi, 연루시키다/피해를 주다)"
     },
@@ -838,7 +838,7 @@
       "start": 1710.8,
       "end": 1715.08,
       "zh": "咱这次来，咱就跟真张主任咱就实事求是的说，是不是？咱把这事说明白了，他就没事了，对吧？",
-      "pinyin": "Zán zhè cì lái, zán jiù gēn zhēn Zhāng zhǔrèn zán jiù shíshìqiúshì de shuō, shì bùshì? Zán bǎ zhè shì shuō míngbái le, tā jiù méishì le, duì ba?",
+      "pinyin": "Zán zhè cì lái, zán jiù gēn zhēn Zhāng zhǔrèn zán jiù shíshìqiúshì de shuō, shì búshì? Zán bǎ zhè shì shuō míngbái le, tā jiù méishì le, duì ba?",
       "ko": "이번에 와서 장 주임님께 사실대로 말하자. 이 일을 확실히 말하면 아무 일도 없을 거야, 그렇지?",
       "note": "단어: 实事求是(shíshìqiúshì, 사실대로/실사구시), 明白(míngbái, 확실히 알다)"
     },
@@ -862,7 +862,7 @@
       "start": 1720.56,
       "end": 1724.2,
       "zh": "我叶文杰同志，你知道这事这情况，和那性质，都不一样。",
-      "pinyin": "Wǒ Yè Wénjié tóngzhì, nǐ zhīdào zhè shì zhè qíngkuàng, hé nà xìngzhì, dōu bù yīyàng.",
+      "pinyin": "Wǒ Yè Wénjié tóngzhì, nǐ zhīdào zhè shì zhè qíngkuàng, hé nà xìngzhì, dōu bù yíyàng.",
       "ko": "예원제 동지, 당신도 알다시피 이 일의 상황과 성질은 완전히 달라요.",
       "note": "단어: 同志(tóngzhì, 동지), 情况(qíngkuàng, 상황), 性质(xìngzhì, 성질)"
     },
@@ -902,7 +902,7 @@
       "start": 1737.2,
       "end": 1740.2,
       "zh": "叶文杰，你知不知道诬蔑是罪加一等的？",
-      "pinyin": "Yè Wénjié, nǐ zhī bù zhīdào wūmiè shì zuì jiā yī děng de?",
+      "pinyin": "Yè Wénjié, nǐ zhī bù zhīdào wūmiè shì zuì jiā yì děng de?",
       "ko": "예원제, 무고하는 것은 죄가 더 무겁다는 거 알고 있나요?",
       "note": "단어: 诬蔑(wūmiè, 무고하다/비방하다), 罪(zuì, 죄)"
     },
@@ -934,7 +934,7 @@
       "start": 1750.2,
       "end": 1753.2,
       "zh": "不建观才不落泪啊，啊？",
-      "pinyin": "Bù jiàn guān cái bù luòlèi a, a?",
+      "pinyin": "Bú jiàn guān cái bú luòlèi a, a?",
       "ko": "관을 봐야 눈물을 흘리지, 응?",
       "note": "단어: 观(guān, 관), 泪(lèi, 눈물)\n회화: 不见棺材不落泪: 관을 봐야 눈물을 흘린다(끝까지 고집을 부리다)"
     },
@@ -974,7 +974,7 @@
       "start": 1764.2,
       "end": 1767.2,
       "zh": "此书名叫《寂静的春天》，出版于1962年的西方，一经出版在资本主义社会引起了渲染大波，而这一本，就是它的中文版。",
-      "pinyin": "Cǐ shū míng jiào 《Jìjìng de Chūntiān》, chūbǎn yú 1962 nián de xīfāng, yī jīng chūbǎn zài zīběn zhǔyì shèhuì yǐnqǐ le xuànrǎn dà bō, ér zhè yī běn, jiùshì tā de zhōngwén bǎn.",
+      "pinyin": "Cǐ shū míng jiào 《Jìjìng de Chūntiān》, chūbǎn yú 1962 nián de xīfāng, yì jīng chūbǎn zài zīběn zhǔyì shèhuì yǐnqǐ le xuànrǎn dà bō, ér zhè yì běn, jiùshì tā de zhōngwén bǎn.",
       "ko": "이 책의 이름은 '침묵의 봄'으로, 1962년 서구에서 출판되었습니다. 출판되자마자 자본주의 사회에 큰 파장을 일으켰고, 이것은 그 책의 중문판입니다.",
       "note": "단어: 出版(chūbǎn, 출판하다), 资本主义(zīběn zhǔyì, 자본주의)"
     },
@@ -1022,7 +1022,7 @@
       "start": 1782.2,
       "end": 1785.2,
       "zh": "这书不是我的。",
-      "pinyin": "Zhè shū bùshì wǒ de.",
+      "pinyin": "Zhè shū búshì wǒ de.",
       "ko": "이 책은 제 것이 아닙니다.",
       "note": "문법: 不是~的: ~한 것이 아니다"
     },
@@ -1038,7 +1038,7 @@
       "start": 1788.2,
       "end": 1791.2,
       "zh": "不是我偷的。",
-      "pinyin": "Bùshì wǒ tōu de.",
+      "pinyin": "Búshì wǒ tōu de.",
       "ko": "제가 훔친 게 아니에요.",
       "note": "문법: 不是~的: ~한 것이 아니다"
     },
@@ -1086,7 +1086,7 @@
       "start": 1806.2,
       "end": 1809.2,
       "zh": "如果今天我不在这儿的话，他一定会把责任全部推到我身上。",
-      "pinyin": "Rúguǒ jīntiān wǒ bù zài zhè'er de huà, tā yīdìng huì bǎ zérèn quánbù tuī dào wǒ shēnshang.",
+      "pinyin": "Rúguǒ jīntiān wǒ bú zài zhè'er de huà, tā yídìng huì bǎ zérèn quánbù tuī dào wǒ shēnshang.",
       "ko": "오늘 내가 여기 없었다면, 그는 분명히 모든 책임을 나에게 떠넘겼을 거야.",
       "note": "단어: 责任(zérèn, 책임), 推(tuī, 떠넘기다)"
     },
@@ -1118,7 +1118,7 @@
       "start": 1818.2,
       "end": 1821.2,
       "zh": "叶文杰，连理对你可是人知一尽了。",
-      "pinyin": "Yè Wénjié, lián lǐ duì nǐ kěshì rén zhī yī jìn le.",
+      "pinyin": "Yè Wénjié, lián lǐ duì nǐ kěshì rén zhī yí jìn le.",
       "ko": "예원제, 부대에서도 너에게 할 만큼 다 했어.",
       "note": "단어: 尽(jìn, 다하다)"
     },

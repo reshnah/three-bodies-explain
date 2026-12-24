@@ -14,7 +14,7 @@
       "start": 121.44,
       "end": 124.84,
       "zh": "你不是一直怀疑叶文洁吗？",
-      "pinyin": "Nǐ búshì yīzhí huáiyí Yè Wénjié ma?",
+      "pinyin": "Nǐ búshì yìzhí huáiyí Yè Wénjié ma?",
       "ko": "계속 예원지에를 의심하고 있었던 거 아니었나요?",
       "note": "단어: 怀疑(huáiyí, 의심하다)\n문법: 不是~吗? (~한 거 아니야? - 확인/반문)"
     },
@@ -46,7 +46,7 @@
       "start": 132.2,
       "end": 133.56,
       "zh": "不就个脱密档案吗？",
-      "pinyin": "Bù jiù gè tuōmì dàng'àn ma?",
+      "pinyin": "Bú jiù gè tuōmì dàng'àn ma?",
       "ko": "그깟 기밀 해제 파일 하나 가지고 그러는 거예요?",
       "note": "문법: 不就~吗? (겨우 ~일 뿐이잖아? - 대수롭지 않게 여길 때)"
     },
@@ -78,15 +78,15 @@
       "start": 145.36,
       "end": 147.6,
       "zh": "叶文洁和申玉菲明天都去海市，这很不正常。",
-      "pinyin": "Yè Wénjié hé Shēn Yùfēi míngtiān dōu qù Hǎishì, zhè hěn bù zhèngcháng.",
+      "pinyin": "Yè Wénjié hé Shēn Yùfēi míngtiān dōu qù Hǎishì, zhè hěn bú zhèngcháng.",
       "ko": "예원지에와 션위페이 둘 다 내일 하이시에 가는데, 이건 매우 비정상적이에요.",
-      "note": "단어: 正常(zhèngcháng, 정상), 不正常(bù zhèngcháng, 비정상적)\n문법: 都 (모두/둘 다)"
+      "note": "단어: 正常(zhèngcháng, 정상), 不正常(bú zhèngcháng, 비정상적)\n문법: 都 (모두/둘 다)"
     },
     {
       "start": 147.6,
       "end": 149.68,
       "zh": "明天我让汪淼陪我一起去调查。",
-      "pinyin": "Míngtiān wǒ ràng Wāng Miǎo péi wǒ yīqǐ qù diàochá.",
+      "pinyin": "Míngtiān wǒ ràng Wāng Miǎo péi wǒ yìqǐ qù diàochá.",
       "ko": "내일 왕먀오를 시켜서 저랑 같이 조사하러 갈 거예요.",
       "note": "단어: 陪(péi, 동행하다), 调查(diàochá, 조사하다)\n문법: 让 A B (A에게 B하게 시키다)"
     },
@@ -150,7 +150,7 @@
       "start": 167.8,
       "end": 169.6,
       "zh": "你就是不见棺材不落泪。",
-      "pinyin": "Nǐ jiùshì bùjiàn guāncai bù luòlèi.",
+      "pinyin": "Nǐ jiùshì bújiàn guāncai bú luòlèi.",
       "ko": "당신은 정말 끝까지 가봐야 정신을 차리는군요.",
       "note": "단어: 棺材(guāncai, 관), 落泪(luòlèi, 눈물을 흘리다)\n회화: 관을 보기 전까진 눈물을 흘리지 않는다 (끝까지 고집부리다)"
     },
@@ -262,9 +262,9 @@
       "start": 732.76,
       "end": 735.6,
       "zh": "沉默也是一种信息。",
-      "pinyin": "Chénmò yěshì yī zhǒng xìnxī.",
+      "pinyin": "Chénmò yěshì yì zhǒng xìnxī.",
       "ko": "침묵도 하나의 메시지입니다.",
-      "note": "단어: 沉默(chénmò, 침묵), 一种(yī zhǒng, 한 종류의)\n회화: 침묵도 대답이라는 뜻으로 자주 쓰이는 표현이에요."
+      "note": "단어: 沉默(chénmò, 침묵), 一种(yì zhǒng, 한 종류의)\n회화: 침묵도 대답이라는 뜻으로 자주 쓰이는 표현이에요."
     },
     {
       "start": 1039.48,
@@ -334,7 +334,7 @@
       "start": 1077.48,
       "end": 1078.68,
       "zh": "却不在车上。",
-      "pinyin": "què bù zài chē shàng.",
+      "pinyin": "què bú zài chē shàng.",
       "ko": "정작 기차에는 없네요.",
       "note": "문법: 却(què): ~하지만/그런데(반전)"
     },
@@ -366,7 +366,7 @@
       "start": 1085.64,
       "end": 1086.96,
       "zh": "昨天不是没打通吗？",
-      "pinyin": "Zuótiān bùshì méi dǎtōng ma?",
+      "pinyin": "Zuótiān búshì méi dǎtōng ma?",
       "ko": "어제는 연결이 안 됐었잖아요?",
       "note": "단어: 打通(dǎtōng, 연결되다/통화되다)\n문법: 不是~吗?: ~아니었나요?(확인)"
     },
@@ -414,7 +414,7 @@
       "start": 1108.68,
       "end": 1111.84,
       "zh": "我想当面跟您请教一下。",
-      "pinyin": "Wǒ xiǎng dāngmiàn gēn nín qǐngjiào yīxià.",
+      "pinyin": "Wǒ xiǎng dāngmiàn gēn nín qǐngjiào yíxià.",
       "ko": "직접 뵙고 여쭤보고 싶은 게 있습니다.",
       "note": "단어: 当面(dāngmiàn, 직접/대면하여), 请教(qǐngjiào, 가르침을 청하다)\n문법: ~一下: ~좀 하다(가볍게)"
     },
@@ -422,7 +422,7 @@
       "start": 1113.6,
       "end": 1115.12,
       "zh": "我不在北京。",
-      "pinyin": "Wǒ bù zài Běijīng.",
+      "pinyin": "Wǒ bú zài Běijīng.",
       "ko": "전 지금 베이징에 없어요.",
       "note": "문법: 不在 + 장소: ~에 없다"
     },
@@ -486,7 +486,7 @@
       "start": 1148.36,
       "end": 1154.6,
       "zh": "这样快一点，而且可以随时下车休息。",
-      "pinyin": "Zhèyàng kuài yīdiǎn, érqiě kěyǐ suíshí xiàchē xiūxí.",
+      "pinyin": "Zhèyàng kuài yìdiǎn, érqiě kěyǐ suíshí xiàchē xiūxí.",
       "ko": "이렇게 하면 좀 더 빠르고, 언제든 내려서 쉴 수 있으니까요.",
       "note": "단어: 随时(suíshí, 언제든지), 休息(xiūxí, 쉬다)"
     },
@@ -622,7 +622,7 @@
       "start": 1234.8,
       "end": 1236.6,
       "zh": "不过还是那种感觉，太巧合了。",
-      "pinyin": "Bùguò háishì nà zhǒng gǎnjué, tài qiǎohé le.",
+      "pinyin": "Búguò háishì nà zhǒng gǎnjué, tài qiǎohé le.",
       "ko": "그래도 여전히 그런 느낌이 드네요, 너무 우연이에요.",
       "note": "단어: 巧合(qiǎohé, 우연의 일치)"
     },
@@ -670,7 +670,7 @@
       "start": 1256.72,
       "end": 1259.6,
       "zh": "十几个小时也不算长，正好思考思考问题。",
-      "pinyin": "Shí jǐ gè xiǎoshí yě bù suàn cháng, zhènghǎo sīkǎo sīkǎo wèntí.",
+      "pinyin": "Shí jǐ gè xiǎoshí yě bú suàn cháng, zhènghǎo sīkǎo sīkǎo wèntí.",
       "ko": "10시간 남짓이면 긴 것도 아니니, 마침 문제들을 생각해 보기 좋네요.",
       "note": "단어: 思考(sīkǎo, 생각하다/고민하다)\n문법: 동사 + 동사: ~해 보다(가볍게)"
     },
@@ -686,7 +686,7 @@
       "start": 1305.6,
       "end": 1306.6,
       "zh": "那你睡一会，正好卧铺都空着。",
-      "pinyin": "Nà nǐ shuì yīhuì, zhènghǎo wòpù dōu kōngzhe.",
+      "pinyin": "Nà nǐ shuì yíhuì, zhènghǎo wòpù dōu kōngzhe.",
       "ko": "그럼 좀 자요, 마침 침대칸이 다 비어 있네요.",
       "note": "단어: 卧铺(wòpù, 침대칸), 空(kōng, 비어 있다)"
     },
@@ -726,7 +726,7 @@
       "start": 1407.8,
       "end": 1409.2,
       "zh": "我看你脸色不太高兴啊。",
-      "pinyin": "Wǒ kàn nǐ liǎnsè bù tài gāoxìng a.",
+      "pinyin": "Wǒ kàn nǐ liǎnsè bú tài gāoxìng a.",
       "ko": "안색이 별로 안 좋아 보이네요.",
       "note": "단어: 脸色(liǎnsè, 안색), 高兴(gāoxìng, 기쁘다)"
     },
@@ -790,7 +790,7 @@
       "start": 1423.44,
       "end": 1424.6,
       "zh": "我所谓自害一下。",
-      "pinyin": "Wǒ suǒwèi zìhài yīxià.",
+      "pinyin": "Wǒ suǒwèi zìhài yíxià.",
       "ko": "그냥 스스로를 좀 괴롭히는 거죠.",
       "note": "단어: 自害(zìhài, 스스로 해치다)"
     },
@@ -798,7 +798,7 @@
       "start": 1427.8,
       "end": 1429.2,
       "zh": "昨天我还特意查了一下。",
-      "pinyin": "Zuótiān wǒ hái tèyì chá le yīxià.",
+      "pinyin": "Zuótiān wǒ hái tèyì chá le yíxià.",
       "ko": "어제 제가 일부러 찾아봤거든요.",
       "note": "단어: 特意(tèyì, 일부러/특별히), 查(chá, 조사하다)"
     },
@@ -902,7 +902,7 @@
       "start": 1502.04,
       "end": 1504.4,
       "zh": "放心吧，有我呢，掉不下去。",
-      "pinyin": "Fàngxīn ba, yǒu wǒ ne, diào bù xiàqù.",
+      "pinyin": "Fàngxīn ba, yǒu wǒ ne, diào bú xiàqù.",
       "ko": "안심해요, 내가 있잖아요, 떨어지지 않아요.",
       "note": "단어: 放心(fàngxīn, 안심하다), 掉(diào, 떨어지다)"
     },
@@ -950,7 +950,7 @@
       "start": 1537.2,
       "end": 1539.8,
       "zh": "老常，搞不定军队，搞不定铁道部。",
-      "pinyin": "Lǎo Cháng, gǎobùdìng jūnduì, gǎobùdìng tiědàobù.",
+      "pinyin": "Lǎo Cháng, gǎobúdìng jūnduì, gǎobúdìng tiědàobù.",
       "ko": "라오창이 군대도, 철도부도 어떻게 못 하거든요.",
       "note": "단어: 军队(jūnduì, 군대), 铁道部(tiědàobù, 철도부)"
     },
@@ -974,7 +974,7 @@
       "start": 1549.6,
       "end": 1550.8,
       "zh": "是吧，那再搜一搜。",
-      "pinyin": "Shì ba, nà zài sōu yī sōu.",
+      "pinyin": "Shì ba, nà zài sōu yì sōu.",
       "ko": "그렇죠, 그럼 다시 한번 뒤져봐요.",
       "note": "문법: 동사 + 동사: ~해 보다(가볍게)"
     },
@@ -1038,7 +1038,7 @@
       "start": 1598.32,
       "end": 1607.55,
       "zh": "如果主不愿意和我们联系，而选择了降临派，那我们所做的一切都是徒劳的。",
-      "pinyin": "rúguǒ zhǔ bù yuànyì hé wǒmen liánxì, ér xuǎnzé le jiànglínpài, nà wǒmen suǒ zuò de yīqiè dōu shì túláo de.",
+      "pinyin": "rúguǒ zhǔ bú yuànyì hé wǒmen liánxì, ér xuǎnzé le jiànglínpài, nà wǒmen suǒ zuò de yíqiè dōu shì túláo de.",
       "ko": "만약 주가 우리와 연락하길 원치 않고 강림파를 선택했다면, 우리가 한 모든 것은 헛수고입니다.",
       "note": "단어: 选择(xuǎnzé, 선택하다), 徒劳(túláo, 헛수고)\n문법: 所 + 동사: ~한 바(것)\n회화: '헛수고'는 徒劳(túláo)라고 합니다."
     },
@@ -1046,7 +1046,7 @@
       "start": 1607.6,
       "end": 1609.2,
       "zh": "老常，车票身份证出示一下。",
-      "pinyin": "Lǎo Cháng, chēpiào shēnfènzhèng chūshì yīxià.",
+      "pinyin": "Lǎo Cháng, chēpiào shēnfènzhèng chūshì yíxià.",
       "ko": "라오창, 기차표랑 신분증 좀 보여주세요.",
       "note": "단어: 身份证(shēnfènzhèng, 신분증), 出示(chūshì, 제시하다)"
     },
@@ -1054,7 +1054,7 @@
       "start": 1613.0,
       "end": 1616.64,
       "zh": "如果他们也收不到主的信息，那也许我们该换换他们。",
-      "pinyin": "rúguǒ tāmen yě shōu bù dào zhǔ de xìnxī, nà yěxǔ wǒmen gāi huànhuàn tāmen.",
+      "pinyin": "rúguǒ tāmen yě shōu bú dào zhǔ de xìnxī, nà yěxǔ wǒmen gāi huànhuàn tāmen.",
       "ko": "만약 그들도 주의 메시지를 받지 못한다면, 어쩌면 우리가 그들을 바꿔야 할지도 모릅니다.",
       "note": "단어: 信息(xìnxī, 정보/메시지), 也许(yěxǔ, 어쩌면)\n문법: 收不到: 받을 수 없다(결과보어)\n회화: '어쩌면'은 也许(yěxǔ)를 씁니다."
     },
@@ -1070,9 +1070,9 @@
       "start": 1623.6,
       "end": 1624.6,
       "zh": "上一站上车。",
-      "pinyin": "Shàng yī zhàn shàng chē.",
+      "pinyin": "Shàng yí zhàn shàng chē.",
       "ko": "지난 역에서 탔어요.",
-      "note": "단어: 上一站(shàng yī zhàn, 지난 역)"
+      "note": "단어: 上一站(shàng yí zhàn, 지난 역)"
     },
     {
       "start": 1624.8,
@@ -1110,7 +1110,7 @@
       "start": 1637.28,
       "end": 1640.92,
       "zh": "别灰心，这不是坏事。",
-      "pinyin": "bié huīxīn, zhè bùshì huàishì.",
+      "pinyin": "bié huīxīn, zhè búshì huàishì.",
       "ko": "낙담하지 마세요, 나쁜 일이 아닙니다.",
       "note": "단어: 灰心(huīxīn, 낙담하다), 坏事(huàishì, 나쁜 일)\n문법: 别 + 동사: ~하지 마라\n회화: '낙담하지 마'는 别灰心(bié huīxīn)입니다."
     },
@@ -1118,7 +1118,7 @@
       "start": 1669.28,
       "end": 1674.32,
       "zh": "指挥官，解决了，接收系统会拆除，不会留下任何痕迹。",
-      "pinyin": "zhǐhuīguān, jiějué le, jiēshōu xìtǒng huì chāichú, bù huì liúxià rènhé hénjì.",
+      "pinyin": "zhǐhuīguān, jiějué le, jiēshōu xìtǒng huì chāichú, bú huì liúxià rènhé hénjì.",
       "ko": "지휘관님, 해결했습니다. 수신 시스템은 철거할 것이고, 어떤 흔적도 남기지 않을 겁니다.",
       "note": "단어: 指挥官(zhǐhuīguān, 지휘관), 拆除(chāichú, 철거하다), 痕迹(hénjì, 흔적)\n문법: 不会 + 동사: ~하지 않을 것이다\n회화: '흔적'은 痕迹(hénjì)입니다."
     },
@@ -1126,9 +1126,9 @@
       "start": 1678.68,
       "end": 1685.28,
       "zh": "你先回北京吧，汪淼很快就到了，最好不要让他看到我们在一起。",
-      "pinyin": "nǐ xiān huí běijīng ba, wāng miǎo hěn kuài jiù dào le, zuìhǎo bùyào ràng tā kàndào wǒmen zài yīqǐ.",
+      "pinyin": "nǐ xiān huí běijīng ba, wāng miǎo hěn kuài jiù dào le, zuìhǎo búyào ràng tā kàndào wǒmen zài yìqǐ.",
       "ko": "당신 먼저 베이징으로 돌아가세요. 왕묘가 곧 도착할 텐데, 우리가 같이 있는 걸 안 보는 게 좋습니다.",
-      "note": "단어: 最好(zuìhǎo, ~하는 것이 가장 좋다), 在一起(zài yīqǐ, 함께 있다)\n문법: 先 + 동사 + ba: 먼저 ~하세요\n회화: '같이 있다'는 在一起(zài yīqǐ)입니다."
+      "note": "단어: 最好(zuìhǎo, ~하는 것이 가장 좋다), 在一起(zài yìqǐ, 함께 있다)\n문법: 先 + 동사 + ba: 먼저 ~하세요\n회화: '같이 있다'는 在一起(zài yìqǐ)입니다."
     },
     {
       "start": 1697.64,
@@ -1174,7 +1174,7 @@
       "start": 1775.32,
       "end": 1778.84,
       "zh": "我去村委会了解一下申玉菲工厂的情况。",
-      "pinyin": "wǒ qù cūn wěihuì liǎojiě yīxià shēn yùfēi gōngchǎng de qíngkuàng.",
+      "pinyin": "wǒ qù cūn wěihuì liǎojiě yíxià shēn yùfēi gōngchǎng de qíngkuàng.",
       "ko": "저는 마을 위원회에 가서 신옥비 공장 상황을 좀 알아볼게요.",
       "note": "단어: 了解(liǎojiě, 알아보다/이해하다), 情况(qíngkuàng, 상황)\n문법: 동사 + 一下: ~를 좀 하다\n회화: '상황'은 情况(qíngkuàng)입니다."
     },
@@ -1246,7 +1246,7 @@
       "start": 1908.2,
       "end": 1914.0,
       "zh": "这样快一点，中间还可以随时能下车休息休息。",
-      "pinyin": "zhèyàng kuài yīdiǎn, zhōngjiān hái kěyǐ suíshí néng xiàchē xiūxi xiūxi.",
+      "pinyin": "zhèyàng kuài yìdiǎn, zhōngjiān hái kěyǐ suíshí néng xiàchē xiūxi xiūxi.",
       "ko": "이렇게 하면 조금 더 빠르고, 중간에 언제든 내려서 쉴 수도 있으니까요.",
       "note": "단어: 随时(suíshí, 언제든지), 休息(xiūxi, 쉬다)\n문법: ~一点: 조금 더 ~하다\n회화: '언제든지'는 随时(suíshí)입니다."
     },
@@ -1342,7 +1342,7 @@
       "start": 2022.4,
       "end": 2025.83,
       "zh": "警察都已经说了，那个人比我都要高，比我都要重，而且被人一吓，连脖子都断了。",
-      "pinyin": "jǐngchá dōu yǐjīng shuō le, nàgè rén bǐ wǒ dōu yào gāo, bǐ wǒ dōu yào zhòng, érqiě bèi rén yī xià, lián bózi dōu duàn le.",
+      "pinyin": "jǐngchá dōu yǐjīng shuō le, nàgè rén bǐ wǒ dōu yào gāo, bǐ wǒ dōu yào zhòng, érqiě bèi rén yí xià, lián bózi dōu duàn le.",
       "ko": "경찰이 이미 말했잖아요, 그 사람은 나보다 키도 크고 몸무게도 더 많이 나가는데, 사람한테 놀라서 목까지 부러졌다고요.",
       "note": "단어: 脖子(bózi, 목), 断(duàn, 부러지다)\n문법: A比B + 형용사: A가 B보다 ~하다\n회화: '목'은 脖子(bózi)입니다."
     },
@@ -1382,7 +1382,7 @@
       "start": 2035.2,
       "end": 2036.35,
       "zh": "不过还是那种感觉，太巧合了。",
-      "pinyin": "bùguò háishì nà zhǒng gǎnjué, tài qiǎohé le.",
+      "pinyin": "búguò háishì nà zhǒng gǎnjué, tài qiǎohé le.",
       "ko": "하지만 여전히 그런 느낌이 들어요, 너무 우연이에요.",
       "note": "단어: 感觉(gǎnjué, 느낌), 巧合(qiǎohé, 우연)\n문법: 太 + 형용사 + le: 너무 ~하다\n회화: '우연'은 巧合(qiǎohé)입니다."
     },
@@ -1446,9 +1446,9 @@
       "start": 2056.4,
       "end": 2057.71,
       "zh": "十几个小时也不算长，正好思考思考问题。",
-      "pinyin": "shí jǐ gè xiǎoshí yě bù suàn cháng, zhěnghǎo sīkǎo sīkǎo wèntí.",
+      "pinyin": "shí jǐ gè xiǎoshí yě bú suàn cháng, zhěnghǎo sīkǎo sīkǎo wèntí.",
       "ko": "10여 시간은 긴 것도 아니에요, 마침 문제들을 생각해 보죠.",
-      "note": "단어: 不算(bù suàn, ~라고 할 수 없다), 思考(sīkǎo, 생각하다/고찰하다)\n문법: 동사 중첩: 동작을 가볍게 함\n회화: '생각하다'는 思考(sīkǎo)입니다."
+      "note": "단어: 不算(bú suàn, ~라고 할 수 없다), 思考(sīkǎo, 생각하다/고찰하다)\n문법: 동사 중첩: 동작을 가볍게 함\n회화: '생각하다'는 思考(sīkǎo)입니다."
     },
     {
       "start": 2057.76,
@@ -1494,7 +1494,7 @@
       "start": 2105.6,
       "end": 2108.6,
       "zh": "那你就睡一会，正好把卧铺都空出来。",
-      "pinyin": "nà nǐ jiù shuì yīhuì, zhěnghǎo bǎ wòpù dōu kòng chūlái.",
+      "pinyin": "nà nǐ jiù shuì yíhuì, zhěnghǎo bǎ wòpù dōu kòng chūlái.",
       "ko": "그럼 좀 자요, 마침 침대칸도 다 비었으니까요.",
       "note": "단어: 睡(shuì, 자다), 卧铺(wòpù, 침대칸), 空(kòng, 비우다)\n문법: 把 + 목적어 + 동사: ~를 ~하다\n회화: '자다'는 睡(shuì)입니다."
     },
@@ -1614,7 +1614,7 @@
       "start": 2388.96,
       "end": 2390.56,
       "zh": "我不这么认为。",
-      "pinyin": "wǒ bù zhème rènwéi.",
+      "pinyin": "wǒ bú zhème rènwéi.",
       "ko": "전 그렇게 생각하지 않아요.",
       "note": "단어: 认为(rènwéi, 생각하다/여기다)\n문법: 不这么: 그렇게 ~하지 않다"
     },
@@ -1622,7 +1622,7 @@
       "start": 2390.56,
       "end": 2393.8,
       "zh": "我觉得如果你跟他说的太深的话，一定会影响……",
-      "pinyin": "wǒ juéde rúguǒ nǐ gēn tā shuō de tài shēn de huà, yīdìng huì yǐngxiǎng……",
+      "pinyin": "wǒ juéde rúguǒ nǐ gēn tā shuō de tài shēn de huà, yídìng huì yǐngxiǎng……",
       "ko": "제 생각에 만약 당신이 그에게 너무 깊게 말하면, 분명히 영향을 줄 거예요…",
       "note": "단어: 深(shēn, 깊다), 影响(yǐngxiǎng, 영향을 주다)\n문법: 如果 A 的话: 만약 A라면"
     },
@@ -1678,7 +1678,7 @@
       "start": 2423.52,
       "end": 2427.0,
       "zh": "我现在来向你说明一下监听部的工作内容。",
-      "pinyin": "wǒ xiànzài lái xiàng nǐ shuōmíng yīxià jiāntīngbù de gōngzuò nèiróng.",
+      "pinyin": "wǒ xiànzài lái xiàng nǐ shuōmíng yíxià jiāntīngbù de gōngzuò nèiróng.",
       "ko": "지금부터 모니터링 부서의 업무 내용을 설명해 드릴게요.",
       "note": "단어: 说明(shuōmíng, 설명하다), 内容(nèiróng, 내용)\n문법: 向 + 대상 + 동사: 대상에게 ~하다"
     },
@@ -1686,7 +1686,7 @@
       "start": 2427.84,
       "end": 2433.55,
       "zh": "简单的说呢，就是对敌人在太空中的一切行为，做一个监视。",
-      "pinyin": "jiǎndān de shuō ne, jiùshì duì dírén zài tàikōng zhōng de yīqiè xíngwéi, zuò yīgè jiānshì.",
+      "pinyin": "jiǎndān de shuō ne, jiùshì duì dírén zài tàikōng zhōng de yíqiè xíngwéi, zuò yígè jiānshì.",
       "ko": "간단히 말하자면, 적의 우주에서의 모든 행동을 감시하는 거예요.",
       "note": "단어: 敌人(dírén, 적), 太空(tàikōng, 우주), 行为(xíngwéi, 행동), 监视(jiānshì, 감시)\n문법: 就是: 바로 ~이다"
     },
@@ -1750,7 +1750,7 @@
       "start": 2457.2,
       "end": 2500.0,
       "zh": "我觉得你应该再慎重考虑一下，是不是要跟她说这些。",
-      "pinyin": "wǒ juéde nǐ yīnggāi zài shènzhòng kǎolǜ yīxià, shìbùshì yào gēn tā shuō zhèxiē.",
+      "pinyin": "wǒ juéde nǐ yīnggāi zài shènzhòng kǎolǜ yíxià, shìbúshì yào gēn tā shuō zhèxiē.",
       "ko": "당신이 좀 더 신중하게 고려해 봐야 할 것 같아요. 그녀에게 이런 말을 하는 게 맞는지요.",
       "note": "단어: 慎重(shènzhòng, 신중하다), 考虑(kǎolǜ, 고려하다)\n문법: 是不是: ~인지 아닌지"
     },

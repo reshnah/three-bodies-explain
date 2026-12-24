@@ -22,7 +22,7 @@
       "start": 46.32,
       "end": 47.8,
       "zh": "我认为这就是一个装置。",
-      "pinyin": "Wǒ rènwéi zhè jiùshì yīgè zhuāngzhì.",
+      "pinyin": "Wǒ rènwéi zhè jiùshì yígè zhuāngzhì.",
       "ko": "저는 이것이 하나의 장치라고 생각합니다.",
       "note": "단어: 装置(zhuāngzhì, 장치)\n문법: 就是 (바로 ~이다)\n회화: 这就是~ (이것이 바로 ~입니다)"
     },
@@ -38,7 +38,7 @@
       "start": 51.28,
       "end": 57.88,
       "zh": "你们可以在距离地面15万公里以外的太空，架设一块宽度超过30万公里的屏幕。",
-      "pinyin": "Nǐmen kěyǐ zài jùlí dìmiàn 15 wàn gōnglǐ yǐwài de tàikōng, jiàshè yīkuài kuāndù chāoguò 30 wàn gōnglǐ de píngmù.",
+      "pinyin": "Nǐmen kěyǐ zài jùlí dìmiàn 15 wàn gōnglǐ yǐwài de tàikōng, jiàshè yíkuài kuāndù chāoguò 30 wàn gōnglǐ de píngmù.",
       "ko": "당신들은 지면에서 15만 km 떨어진 우주에 너비가 30만 km가 넘는 스크린을 설치할 수 있습니다.",
       "note": "단어: 距离(jùlí, 거리), 屏幕(píngmù, 스크린)\n문법: 超过 (~을 넘다/초과하다)"
     },
@@ -62,7 +62,7 @@
       "start": 68.24,
       "end": 77.4,
       "zh": "同样，你们在贴近我瞳孔十分近的位置，架设一块尺度不超过2毫米的屏幕，一样可以把倒计时投射在我的眼前。",
-      "pinyin": "Tóngyàng, nǐmen zài tiējìn wǒ tóngkǒng shífēn jìn de wèizhì, jiàshè yīkuài chǐdù bù chāoguò 2 háomǐ de píngmù, yīyàng kěyǐ bǎ dàojìshí tóushè zài wǒ de yǎnqián.",
+      "pinyin": "Tóngyàng, nǐmen zài tiējìn wǒ tóngkǒng shífēn jìn de wèizhì, jiàshè yíkuài chǐdù bù chāoguò 2 háomǐ de píngmù, yíyàng kěyǐ bǎ dàojìshí tóushè zài wǒ de yǎnqián.",
       "ko": "마찬가지로, 당신들이 제 동공 아주 가까운 위치에 2mm가 넘지 않는 스크린을 설치하면, 똑같이 카운트다운을 제 눈앞에 투사할 수 있습니다.",
       "note": "단어: 瞳孔(tóngkǒng, 동공), 倒计时(dàojìshí, 카운트다운)\n문법: 一样 (똑같이)"
     },
@@ -78,7 +78,7 @@
       "start": 83.52,
       "end": 88.88,
       "zh": "一切超出科学认知范围的事情，一开始的时候，我都被说成是伪科学邪说。",
-      "pinyin": "Yīqiè chāochū kēxué rènzhī fànwéi de shìqíng, yī kāishǐ de shíhòu, wǒ dōu bèi shuō chéng shì wěikēxué xiéshuō.",
+      "pinyin": "Yíqiè chāochū kēxué rènzhī fànwéi de shìqíng, yì kāishǐ de shíhòu, wǒ dōu bèi shuō chéng shì wěikēxué xiéshuō.",
       "ko": "과학적 인지 범위를 벗어나는 모든 일은, 처음에는 다 사이비 과학 사설이라고 불렸죠.",
       "note": "단어: 认知(rènzhī, 인지), 范围(fànwéi, 범위)\n문법: 被 (피동문: ~당하다)"
     },
@@ -86,7 +86,7 @@
       "start": 106.36,
       "end": 111.64,
       "zh": "你做了这么多事情，就是想让我认为我自己是一只火鸡。",
-      "pinyin": "Nǐ zuò le zhème duō shìqíng, jiùshì xiǎng ràng wǒ rènwéi wǒ zìjǐ shì yī zhī huǒjī.",
+      "pinyin": "Nǐ zuò le zhème duō shìqíng, jiùshì xiǎng ràng wǒ rènwéi wǒ zìjǐ shì yì zhī huǒjī.",
       "ko": "당신은 이렇게 많은 일을 한 게, 저를 스스로 칠면조라고 생각하게 만들고 싶어서였군요.",
       "note": "단어: 火鸡(huǒjī, 칠면조)\n문법: 就是想 (~하고 싶을 뿐이다)\n회화: 做了这么多 (이렇게 많이 했다)"
     },
@@ -102,9 +102,9 @@
       "start": 120.52,
       "end": 122.88,
       "zh": "你能知道这一切吗？",
-      "pinyin": "Nǐ néng zhīdào zhè yīqiè ma?",
+      "pinyin": "Nǐ néng zhīdào zhè yíqiè ma?",
       "ko": "이 모든 걸 알 수 있나요?",
-      "note": "단어: 一切(yīqiè, 모든 것)\n문법: 能 (할 수 있다)"
+      "note": "단어: 一切(yíqiè, 모든 것)\n문법: 能 (할 수 있다)"
     },
     {
       "start": 125.16,
@@ -214,7 +214,7 @@
       "start": 242.12,
       "end": 245.48,
       "zh": "设置一块尺度不超过两毫米的屏幕。",
-      "pinyin": "shèzhì yī kuài chǐdù bù chāoguò liǎng háomǐ de píngmù.",
+      "pinyin": "shèzhì yí kuài chǐdù bù chāoguò liǎng háomǐ de píngmù.",
       "ko": "크기가 2mm를 넘지 않는 스크린을 설치하고 있어.",
       "note": "단어: 设置(shèzhì, 설치하다), 尺度(chǐdù, 크기, 척도), 毫米(háomǐ, 밀리미터)\n문법: 不超过: ~를 넘지 않다"
     },
@@ -222,7 +222,7 @@
       "start": 245.48,
       "end": 248.72,
       "zh": "一样，可以把倒计时投射在我的眼前。",
-      "pinyin": "yīyàng, kěyǐ bǎ dàojìshí tóushè zài wǒ de yǎnqián.",
+      "pinyin": "yíyàng, kěyǐ bǎ dàojìshí tóushè zài wǒ de yǎnqián.",
       "ko": "마찬가지로 카운트다운을 내 눈앞에 투사할 수 있지.",
       "note": "단어: 倒计时(dàojìshí, 카운트다운), 投射(tóushè, 투사하다)\n문법: 把 + 목적어 + 동사: 목적어를 ~하다"
     },
@@ -246,7 +246,7 @@
       "start": 256.44,
       "end": 260.6,
       "zh": "一切超出科学认知范围的事情，",
-      "pinyin": "yīqiè chāochū kēxué rènzhī fànwéi de shìqíng,",
+      "pinyin": "yíqiè chāochū kēxué rènzhī fànwéi de shìqíng,",
       "ko": "과학적 인지 범위를 벗어난 모든 일들은,",
       "note": "단어: 超出(chāochū, 초과하다), 认知(rènzhī, 인지), 范围(fànwéi, 범위)\n문법: 一切~的: 모든 ~한 것"
     },
@@ -254,15 +254,15 @@
       "start": 260.6,
       "end": 264.44,
       "zh": "一开始的时候，我都被说成是拜理邪说。",
-      "pinyin": "yī kāishǐ de shíhòu, wǒ dōu bèi shuō chéng shì bài lǐ xiéshuō.",
+      "pinyin": "yì kāishǐ de shíhòu, wǒ dōu bèi shuō chéng shì bài lǐ xiéshuō.",
       "ko": "처음에는 모두 이단적인 사소로 치부되었지.",
-      "note": "단어: 一开始(yī kāishǐ, 애초에, 처음), 邪说(xiéshuō, 사설, 邪说)\n문법: 一开始的时候: 처음 시작할 때"
+      "note": "단어: 一开始(yì kāishǐ, 애초에, 처음), 邪说(xiéshuō, 사설, 邪说)\n문법: 一开始的时候: 처음 시작할 때"
     },
     {
       "start": 264.44,
       "end": 269.84,
       "zh": "这就好像我现在进入一个连经验都没有的原始部落，",
-      "pinyin": "zhè jiù hǎoxiàng wǒ xiànzài jìnrù yī gè lián jīngyàn dōu méiyǒu de yuánshǐ bùluò,",
+      "pinyin": "zhè jiù hǎoxiàng wǒ xiànzài jìnrù yí gè lián jīngyàn dōu méiyǒu de yuánshǐ bùluò,",
       "ko": "이건 마치 내가 경험조차 없는 원시 부족에 들어온 것 같아,",
       "note": "단어: 经验(jīngyàn, 경험), 原始(yuánshǐ, 원시적), 部落(bùluò, 부족)\n문법: 就像~一样: ~와 똑같다, 마치 ~같다"
     },
@@ -270,7 +270,7 @@
       "start": 269.84,
       "end": 272.92,
       "zh": "我在那里给大家放一场露天电影。",
-      "pinyin": "wǒ zài nàlǐ gěi dàjiā fàng yī chǎng lùtiān diànyǐng.",
+      "pinyin": "wǒ zài nàlǐ gěi dàjiā fàng yì chǎng lùtiān diànyǐng.",
       "ko": "거기서 사람들에게 야외 영화를 틀어주는 거지.",
       "note": "단어: 露天(lùtiān, 야외), 电影(diànyǐng, 영화)\n문법: 给 + 대상 + 동사: ~에게 ~을 해주다"
     },
@@ -278,7 +278,7 @@
       "start": 272.92,
       "end": 281.08,
       "zh": "所有人看到这场露天电影之后，他们的反应会和我一样的震惊。",
-      "pinyin": "suǒyǒu rén kàn dào zhè chǎng lùtiān diànyǐng zhīhòu, tāmen de fǎnyīng huì hé wǒ yīyàng de zhènjīng.",
+      "pinyin": "suǒyǒu rén kàn dào zhè chǎng lùtiān diànyǐng zhīhòu, tāmen de fǎnyīng huì hé wǒ yíyàng de zhènjīng.",
       "ko": "모든 사람이 이 야외 영화를 본 후의 반응은 나와 똑같이 충격적일 거야.",
       "note": "단어: 反应(fǎnyīng, 반응), 震惊(zhènjīng, 충격을 받다)\n문법: 之后: ~후에 / 和...一样: …와 똑같이"
     },
@@ -302,7 +302,7 @@
       "start": 288.76,
       "end": 293.4,
       "zh": "无非就是想让我认为我自己是一只火箭。",
-      "pinyin": "wúfēi jiù shì xiǎng ràng wǒ rènwéi wǒ zìjǐ shì yī zhī huǒjiàn.",
+      "pinyin": "wúfēi jiù shì xiǎng ràng wǒ rènwéi wǒ zìjǐ shì yì zhī huǒjiàn.",
       "ko": "내가 나 자신을 로켓이라고 믿게 하려는 것뿐이잖아.",
       "note": "단어: 无非(wúfēi, 다름 아닌, ~뿐이다), 认为(rènwéi, 여기다, 생각하다), 火箭(huǒjiàn, 로켓)\n문법: 无非就是: 다름 아닌 ~일 뿐이다"
     },
@@ -318,7 +318,7 @@
       "start": 297.08,
       "end": 302.24,
       "zh": "那我这个火箭科学家现在很想知道，我到底在哪一个农场里？",
-      "pinyin": "nà wǒ zhège huǒjiàn kēxuéjiā xiànzài hěn xiǎng zhīdào, wǒ dàodǐ zài nǎ yī gè nóngchǎng lǐ?",
+      "pinyin": "nà wǒ zhège huǒjiàn kēxuéjiā xiànzài hěn xiǎng zhīdào, wǒ dàodǐ zài nǎ yí gè nóngchǎng lǐ?",
       "ko": "그럼 이 로켓 과학자인 난 지금 너무 알고 싶어, 내가 대체 어느 농장에 있는 거지?",
       "note": "단어: 科学家(kēxuéjiā, 과학자), 到底(dàodǐ, 대체), 农场(nóngchǎng, 농장)\n문법: 很想 + 동사: 매우 ~하고 싶다"
     },
@@ -334,9 +334,9 @@
       "start": 305.68,
       "end": 308.28,
       "zh": "加入你们科学边界我能知道这一切吗？",
-      "pinyin": "jiārù nǐmen kēxué biānjiè wǒ néng zhīdào zhè yīqiè ma?",
+      "pinyin": "jiārù nǐmen kēxué biānjiè wǒ néng zhīdào zhè yíqiè ma?",
       "ko": "너희 '과학 경계'에 가입하면 이 모든 걸 알 수 있나?",
-      "note": "단어: 加入(jiārù, 가입하다), 科学边界(kēxué biānjiè, 과학 경계), 一切(yīqiè, 모든 것)\n문법: 能 + 동사: ~할 수 있다"
+      "note": "단어: 加入(jiārù, 가입하다), 科学边界(kēxué biānjiè, 과학 경계), 一切(yíqiè, 모든 것)\n문법: 能 + 동사: ~할 수 있다"
     },
     {
       "start": 310.88,
@@ -398,7 +398,7 @@
       "start": 348.64,
       "end": 351.48,
       "zh": "我失败与否，不是你决定的。",
-      "pinyin": "wǒ shībài yǔ fǒu, bù shì nǐ juédìng de.",
+      "pinyin": "wǒ shībài yǔ fǒu, bú shì nǐ juédìng de.",
       "ko": "내 실패 여부는 네가 결정하는 게 아니야.",
       "note": "단어: 失败(shībài, 실패), 决定(juédìng, 결정하다)\n문법: ~与否: ~인지 아닌지 / 不是~而是~: ~가 아니라 ~이다"
     },
@@ -422,7 +422,7 @@
       "start": 357.76,
       "end": 359.32,
       "zh": "我们都是从这一步开始的。",
-      "pinyin": "wǒmen dōu shì cóng zhè yī bù kāishǐ de.",
+      "pinyin": "wǒmen dōu shì cóng zhè yí bù kāishǐ de.",
       "ko": "우리 모두 이 단계부터 시작했어.",
       "note": "문법: 从~开始: ~부터 시작하다"
     },
@@ -486,7 +486,7 @@
       "start": 648.44,
       "end": 653.24,
       "zh": "如果你愿意，你可以去农场的世界看一看。",
-      "pinyin": "rú guǒ nǐ yuàn yì, nǐ kě yǐ qù nóng chǎng de shì jiè kàn yī kàn.",
+      "pinyin": "rú guǒ nǐ yuàn yì, nǐ kě yǐ qù nóng chǎng de shì jiè kàn yí kàn.",
       "ko": "원하신다면 농장 세계에 가서 한번 보세요.",
       "note": "단어: 愿意(yuànyì, 원하다), 农场(nóngchǎng, 농장)\n문법: 看一看(한번 보다, 동사 중첩으로 가벼운 느낌)"
     },
@@ -566,7 +566,7 @@
       "start": 710.6,
       "end": 711.4,
       "zh": "等一下。",
-      "pinyin": "děng yī xià.",
+      "pinyin": "děng yí xià.",
       "ko": "잠시만요.",
       "note": "회화: 상대방을 멈추게 할 때 쓰는 필수 표현입니다."
     },
@@ -574,7 +574,7 @@
       "start": 711.92,
       "end": 713.6,
       "zh": "先生，请等一下。",
-      "pinyin": "xiān shēng, qǐng děng yī xià.",
+      "pinyin": "xiān shēng, qǐng děng yí xià.",
       "ko": "선생님, 잠시만 기다려 주세요.",
       "note": "단어: 先生(xiānsheng, 선생님/남성 존칭)\n문법: 请 + 동사 (정중한 부탁)"
     },
@@ -622,7 +622,7 @@
       "start": 728.76,
       "end": 729.96,
       "zh": "是一名独立的媒体人。",
-      "pinyin": "shì yī míng dú lì de méi tǐ rén.",
+      "pinyin": "shì yì míng dú lì de méi tǐ rén.",
       "ko": "독립 미디어 종사자입니다.",
       "note": "단어: 独立(dúlì, 독립), 媒体人(méitǐrén, 미디어 종사자)"
     },
@@ -726,7 +726,7 @@
       "start": 761.68,
       "end": 765.08,
       "zh": "这是一个把城市垃圾变成日常用品的实验。",
-      "pinyin": "zhè shì yī gè bǎ chéng shì lā jī biàn chéng rì cháng yòng pǐn de shí yàn.",
+      "pinyin": "zhè shì yí gè bǎ chéng shì lā jī biàn chéng rì cháng yòng pǐn de shí yàn.",
       "ko": "도시 쓰레기를 일상용품으로 바꾸는 실험입니다.",
       "note": "단어: 垃圾(lājī, 쓰레기), 日常用品(rìchángyòngpǐn, 일상용품)\n문법: 把 + 목적어 + 동사 (~를 ~하다)"
     },
@@ -734,7 +734,7 @@
       "start": 765.36,
       "end": 768.92,
       "zh": "为什么你一直没有联系媒体去推广中国田园计划呢？",
-      "pinyin": "wèi shén me nǐ yī zhí méi yǒu lián xì méi tǐ qù tuī guǎng zhōng guó tián yuán jì huà ne?",
+      "pinyin": "wèi shén me nǐ yì zhí méi yǒu lián xì méi tǐ qù tuī guǎng zhōng guó tián yuán jì huà ne?",
       "ko": "왜 계속 언론에 연락해서 '중국 전원 계획'을 홍보하지 않으셨나요?",
       "note": "단어: 联系(liánxì, 연락하다), 推广(tuīguǎng, 홍보하다)\n문법: 为什么(왜)"
     },
@@ -1094,7 +1094,7 @@
       "start": 1598.12,
       "end": 1601.4,
       "zh": "这两天，太阳一次都没升起来过。",
-      "pinyin": "zhè liǎng tiān, tàiyáng yīcì dōu méi shēng qǐlái guò.",
+      "pinyin": "zhè liǎng tiān, tàiyáng yícì dōu méi shēng qǐlái guò.",
       "ko": "이틀 동안, 태양이 한 번도 떠오르지 않았어.",
       "note": "단어: 太阳(tàiyáng, 태양), 升(shēng, 떠오르다)\n문법: 一次都没~(한 번도 ~하지 않았다)"
     },
@@ -1102,7 +1102,7 @@
       "start": 1601.4,
       "end": 1604.88,
       "zh": "地平线上连一点晨曦都没有。",
-      "pinyin": "dìpíngxiàn shàng lián yīdiǎn chénxī dōu méiyǒu.",
+      "pinyin": "dìpíngxiàn shàng lián yìdiǎn chénxī dōu méiyǒu.",
       "ko": "지평선 위로 새벽빛조차 전혀 없어.",
       "note": "단어: 地平线(dìpíngxiàn, 지평선), 晨曦(chénxī, 새벽빛)\n문법: 连~都~(심지어 ~조차도 ~하다)"
     },
@@ -1110,7 +1110,7 @@
       "start": 1604.88,
       "end": 1607.2,
       "zh": "看来太阳再也不会升起来了。",
-      "pinyin": "kànlái tàiyáng zài yě bù huì shēng qǐlái le.",
+      "pinyin": "kànlái tàiyáng zài yě bú huì shēng qǐlái le.",
       "ko": "태양이 다시는 떠오르지 않을 것 같아.",
       "note": "단어: 看来(kànlái, 보아하니), 再也(zài yě, 다시는)\n문법: 再也不会~(다시는 ~하지 않을 것이다)"
     },
@@ -1150,7 +1150,7 @@
       "start": 1621.56,
       "end": 1623.36,
       "zh": "看起来跟正常的太阳一样！",
-      "pinyin": "kàn qǐlái gēn zhèngcháng de tàiyáng yīyàng!",
+      "pinyin": "kàn qǐlái gēn zhèngcháng de tàiyáng yíyàng!",
       "ko": "정상적인 태양처럼 보여!",
       "note": "문법: 跟 A 一样(A와 똑같다)"
     },
@@ -1238,9 +1238,9 @@
       "start": 2004.86,
       "end": 2007.7,
       "zh": "极端的冷和热摧毁一切。",
-      "pinyin": "jíduān de lěng hé rè cuīhuǐ yīqiè.",
+      "pinyin": "jíduān de lěng hé rè cuīhuǐ yíqiè.",
       "ko": "극심한 추위와 더위가 모든 걸 파괴하지.",
-      "note": "단어: 极端(jíduān, 극단적), 摧毁(cuīhuǐ, 파괴하다), 一切(yīqiè, 모든 것)\n문법: A和B: A와 B"
+      "note": "단어: 极端(jíduān, 극단적), 摧毁(cuīhuǐ, 파괴하다), 一切(yíqiè, 모든 것)\n문법: A和B: A와 B"
     },
     {
       "start": 2007.7,
