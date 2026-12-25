@@ -686,7 +686,7 @@
       "start": 651.16,
       "end": 652.52,
       "zh": "我想请教你一个问题。",
-      "pinyin": "wǒ xiǎng qǐngjiào nǐ yígè wèntí",
+      "pinyin": "wǒ xiǎng qǐngjiào nǐ yíge wèntí",
       "ko": "질문 하나 드리고 싶습니다.",
       "note": "단어: 请教(qǐngjiào, 가르침을 청하다)\n문법: 想 + 동사(하고 싶다) + 목적어"
     },
@@ -1262,7 +1262,7 @@
       "start": 1754.2,
       "end": 1758.64,
       "zh": "它是一个倒计时，就在我眼前，一秒一秒地跳动着。",
-      "pinyin": "tā shì yígè dàojìshí, jiù zài wǒ yǎnqián, yì miǎo yì miǎo de tiàodòngzhe.",
+      "pinyin": "tā shì yíge dàojìshí, jiù zài wǒ yǎnqián, yì miǎo yì miǎo de tiàodòngzhe.",
       "ko": "그건 카운트다운이에요. 제 눈앞에서 1초씩 1초씩 움직이고 있어요.",
       "note": "단어: 倒计时(dàojìshí, 카운트다운), 眼前(yǎnqián, 눈앞)\n문법: ~着 (동작의 지속)"
     },
@@ -1270,7 +1270,7 @@
       "start": 1758.64,
       "end": 1807.2,
       "zh": "你想要知道心理压力怎么影响眼睛吗？上个月，我接诊了一个15岁的女孩，她在教室里突然看不见了，眼睛完全正常，经过一个月的心理治疗，突然就好了。",
-      "pinyin": "nǐ xiǎng yào zhīdào xīnlǐ yālì zěnme yǐngxiǎng yǎnjīng ma? shàng gè yuè, wǒ jiēzhěn le yígè 15 suì de nǚhái, tā zài jiàoshì lǐ tūrán kàn bújiàn le, yǎnjīng wánquán zhèngcháng, jīngguò yígè yuè de xīnlǐ zhìliáo, tūrán jiù hǎo le.",
+      "pinyin": "nǐ xiǎng yào zhīdào xīnlǐ yālì zěnme yǐngxiǎng yǎnjīng ma? shàng gè yuè, wǒ jiēzhěn le yíge 15 suì de nǚhái, tā zài jiàoshì lǐ tūrán kàn bújiàn le, yǎnjīng wánquán zhèngcháng, jīngguò yíge yuè de xīnlǐ zhìliáo, tūrán jiù hǎo le.",
       "ko": "심리적 스트레스가 어떻게 눈에 영향을 주는지 알고 싶으세요? 지난달에 15살 소녀를 진료했는데, 교실에서 갑자기 앞이 안 보인다고 했어요. 눈은 완전히 정상이었는데, 한 달간 심리 치료를 받고 갑자기 나았죠.",
       "note": "단어: 影响(yǐngxiǎng, 영향), 治疗(zhìliáo, 치료)\n문법: 怎么 + 동사 (어떻게 ~하는가)"
     },
@@ -1342,7 +1342,7 @@
       "start": 1900.2,
       "end": 1903.2,
       "zh": "就是这样一个倒计时，就在我的眼前，一秒一秒分毫不差地走着。",
-      "pinyin": "jiùshì zhèyàng yígè dàojìshí, jiù zài wǒ de yǎnqián, yì miǎo yì miǎo fēnháobùchā de zǒuzhe.",
+      "pinyin": "jiùshì zhèyàng yíge dàojìshí, jiù zài wǒ de yǎnqián, yì miǎo yì miǎo fēnháobùchā de zǒuzhe.",
       "ko": "그냥 이런 카운트다운이에요. 제 눈앞에서 1초 1초 오차 없이 움직이고 있어요.",
       "note": "단어: 倒计时(dàojìshí, 카운트다운), 分毫不差(fēnháobùchā, 오차 없이 정확하게)\n문법: ~着 (동작의 지속)"
     },
@@ -1366,7 +1366,7 @@
       "start": 1908.2,
       "end": 1912.2,
       "zh": "就在上个月，我们这里收治了一个女孩，15、16岁吧，她在教室里突然间什么都看不见了，完全是盲的。",
-      "pinyin": "jiù zài shàng gè yuè, wǒmen zhèlǐ shōuzhì le yígè nǚhái, 15, 16 suì ba, tā zài jiàoshì lǐ tūránjiān shénme dōu kàn bújiàn le, wánquán shì máng de.",
+      "pinyin": "jiù zài shàng gè yuè, wǒmen zhèlǐ shōuzhì le yíge nǚhái, 15, 16 suì ba, tā zài jiàoshì lǐ tūránjiān shénme dōu kàn bújiàn le, wánquán shì máng de.",
       "ko": "지난달에 우리 병원에서 15, 16살 정도 된 소녀를 받았는데, 교실에서 갑자기 아무것도 안 보인다고 했어요. 완전히 앞이 안 보이는 상태였죠.",
       "note": "단어: 收治(shōuzhì, 입원시켜 치료하다), 突然间(tūránjiān, 갑자기)\n문법: 什么都 + 부정 (아무것도 ~않다)"
     },
@@ -1382,7 +1382,7 @@
       "start": 1915.2,
       "end": 1920.2,
       "zh": "后来，精神科的专家对她进行了一个月的心理治疗，又是突然间，她的眼睛恢复了正常视力。",
-      "pinyin": "hòulái, jīngshénkē de zhuānjiā duì tā jìnxíng le yígè yuè de xīnlǐ zhìliáo, yòu shì tūránjiān, tā de yǎnjīng huīfù le zhèngcháng shìlì.",
+      "pinyin": "hòulái, jīngshénkē de zhuānjiā duì tā jìnxíng le yíge yuè de xīnlǐ zhìliáo, yòu shì tūránjiān, tā de yǎnjīng huīfù le zhèngcháng shìlì.",
       "ko": "나중에 정신과 전문의가 한 달간 심리 치료를 했는데, 또 갑자기 눈이 정상 시력을 회복했어요.",
       "note": "단어: 专家(zhuānjiā, 전문가), 恢复(huīfù, 회복하다)\n문법: 进行(jìnxíng, ~을 진행하다)"
     },

@@ -30,7 +30,7 @@
       "start": 132.52,
       "end": 141.6,
       "zh": "简单的说呢，就是对敌人在太空中的一切行为，做一个监视。",
-      "pinyin": "Jiǎndān de shuō ne, jiùshì duì dírén zài tàikōng zhōng de yíqiè xíngwéi, zuò yígè jiānshì.",
+      "pinyin": "Jiǎndān de shuō ne, jiùshì duì dírén zài tàikōng zhōng de yíqiè xíngwéi, zuò yíge jiānshì.",
       "ko": "간단히 말해서, 우주에 있는 적의 모든 행동을 감시하는 것입니다.",
       "note": "단어: 敌人(dírén, 적), 太空(tàikōng, 우주), 行为(xíngwéi, 행동)\n문법: 对 A 做 B: A에 대해 B를 하다"
     },
@@ -518,7 +518,7 @@
       "start": 881.52,
       "end": 884.4,
       "zh": "红岸，既不是一个攻击性武器，",
-      "pinyin": "hóng'àn, jì búshì yígè gōngjīxìng wǔqì,",
+      "pinyin": "hóng'àn, jì búshì yíge gōngjīxìng wǔqì,",
       "ko": "홍안은 공격용 무기도 아니고,",
       "note": "단어: 攻击性(gōngjīxìng, 공격성), 武器(wǔqì, 무기)\n문법: 既~又~: ~이기도 하고 ~이기도 하다"
     },
@@ -574,7 +574,7 @@
       "start": 909.8,
       "end": 910.84,
       "zh": "是一个好人。",
-      "pinyin": "shì yígè hǎorén.",
+      "pinyin": "shì yíge hǎorén.",
       "ko": "좋은 사람이었어.",
       "note": "단어: 好人(hǎorén, 좋은 사람)"
     },
@@ -678,7 +678,7 @@
       "start": 1024.0,
       "end": 1027.6,
       "zh": "那是一个令人难以置信的神话时代。",
-      "pinyin": "nà shì yígè lìng rén nányǐzhìxìn de shénhuà shídài.",
+      "pinyin": "nà shì yíge lìng rén nányǐzhìxìn de shénhuà shídài.",
       "ko": "그건 믿기 힘든 신화의 시대였어.",
       "note": "단어: 难以置信(nányǐzhìxìn, 믿기 힘들다), 神话(shénhuà, 신화)"
     },
@@ -838,7 +838,7 @@
       "start": 1150.84,
       "end": 1152.36,
       "zh": "几个北约国家，",
-      "pinyin": "Jǐ gè Běiyuē guójiā,",
+      "pinyin": "Jǐ ge Běiyuē guójiā,",
       "ko": "몇몇 북대서양조약기구 국가들은,",
       "note": "단어: 北约(Běiyuē, NATO)"
     },
@@ -886,7 +886,7 @@
       "start": 1172.8,
       "end": 1177.76,
       "zh": "先驱者10号和11号探测器将发射，每个探测器都携带一块金属板，上面有关于地球文明的信息。",
-      "pinyin": "Xiānqūzhě 10 hào hé 11 hào tàncèqì jiāng fāshè, měi gè tàncèqì dōu xiédài yí kuài jīnshǔbǎn, shàngmiàn yǒu guānyú dìqiú wénmíng de xìnxī.",
+      "pinyin": "Xiānqūzhě 10 hào hé 11 hào tàncèqì jiāng fāshè, měi ge tàncèqì dōu xiédài yí kuài jīnshǔbǎn, shàngmiàn yǒu guānyú dìqiú wénmíng de xìnxī.",
       "ko": "파이오니어 10호와 11호 탐사선이 발사될 예정이며, 각 탐사선은 지구 문명에 대한 정보가 담긴 금속판을 휴대합니다.",
       "note": "단어: 探测器(tàncèqì, 탐사선), 发射(fāshè, 발사하다), 携带(xiédài, 휴대하다)"
     },
@@ -902,7 +902,7 @@
       "start": 1182.04,
       "end": 1185.64,
       "zh": "他们发射了旅行者1号和2号，每个都携带了一张金属唱片。",
-      "pinyin": "tāmen fāshèle lǚxíngzhě 1 hào hé 2 hào, měi gè dōu xiédàile yì zhāng jīnshǔ chàngpiàn.",
+      "pinyin": "tāmen fāshèle lǚxíngzhě 1 hào hé 2 hào, měi ge dōu xiédàile yì zhāng jīnshǔ chàngpiàn.",
       "ko": "그들은 보이저 1호와 2호를 발사했고, 각각 금속 레코드판을 하나씩 휴대했습니다.",
       "note": "단어: 旅行者(lǚxíngzhě, 여행자/보이저), 唱片(chàngpiàn, 레코드판)"
     },
@@ -990,7 +990,7 @@
       "start": 1230.36,
       "end": 1235.4,
       "zh": "可你要知道，世界上任何一个国家，如果跟地外文明发生接触的话，",
-      "pinyin": "Kě nǐ yào zhīdào, shìjiè shàng rènhé yí gè guójiā, rúguǒ gēn dìwài wénmíng fāshēng jiēchù dehuà,",
+      "pinyin": "Kě nǐ yào zhīdào, shìjiè shàng rènhé yí ge guójiā, rúguǒ gēn dìwài wénmíng fāshēng jiēchù dehuà,",
       "ko": "하지만 알아두세요. 세계 어느 나라든 외계 문명과 접촉하게 된다면,",
       "note": "단어: 任何(rènhé, 어떤), 接触(jiēchù, 접촉하다)"
     },
@@ -1054,7 +1054,7 @@
       "start": 1259.6,
       "end": 1303.8,
       "zh": "从现在开始，你负责研制红岸自译解系统。具体地说，就是由宇宙间最通用的基本数学跟物理原理，建立一个基本的语言元码系。这个元码系可以被绝大多数文明所理解。只要他们掌握了基本代数、基本欧氏几何跟基本低速物理学原理就可以了。在这个基础上，创立新的语言系统，语种包括汉语、英语、世界语。你明白了吗？",
-      "pinyin": "cóng xiànzài kāishǐ, nǐ fùzé yánzhì Hóng'àn zìyìjiě xìtǒng. Jùtǐ de shuō, jiùshì yóu yǔzhòu jiān zuì tōngyòng de jīběn shùxué gēn wùlǐ yuánlǐ, jiànlì yí gè jīběn de yǔyán yuánmǎxì. Zhège yuánmǎxì kěyǐ bèi jué dà duōshù wénmíng suǒ lǐjiě. Zhǐyào tāmen zhǎngwòle jīběn dàishù, jīběn Ōushì jǐhé gēn jīběn dīsù wùlǐxué yuánlǐ jiù kěyǐle. Zài zhège jīchǔ shàng, chuànglì xīn de yǔyán xìtǒng, yǔzhǒng bāokuò Hànyǔ, Yīngyǔ, Shìjièyǔ. Nǐ míngbáile ma?",
+      "pinyin": "cóng xiànzài kāishǐ, nǐ fùzé yánzhì Hóng'àn zìyìjiě xìtǒng. Jùtǐ de shuō, jiùshì yóu yǔzhòu jiān zuì tōngyòng de jīběn shùxué gēn wùlǐ yuánlǐ, jiànlì yí ge jīběn de yǔyán yuánmǎxì. Zhège yuánmǎxì kěyǐ bèi jué dà duōshù wénmíng suǒ lǐjiě. Zhǐyào tāmen zhǎngwòle jīběn dàishù, jīběn Ōushì jǐhé gēn jīběn dīsù wùlǐxué yuánlǐ jiù kěyǐle. Zài zhège jīchǔ shàng, chuànglì xīn de yǔyán xìtǒng, yǔzhǒng bāokuò Hànyǔ, Yīngyǔ, Shìjièyǔ. Nǐ míngbáile ma?",
       "ko": "지금부터 당신은 홍안 자가 번역 시스템 개발을 맡으세요. 구체적으로 말하자면, 우주에서 가장 통용되는 기본 수학과 물리 원리를 통해 기본적인 언어 원시 코드 시스템을 구축하는 것입니다. 이 원시 코드 시스템은 대다수 문명이 이해할 수 있을 것입니다. 그들이 기본 대수학, 기본 유클리드 기하학, 기본 저속 물리학 원리만 파악하고 있다면 충분합니다. 이 기초 위에 새로운 언어 시스템을 창조하세요. 언어 종류에는 중국어, 영어, 에스페란토가 포함됩니다. 이해했나요?",
       "note": "단어: 负责(fùzé, 책임지다), 研制(yánzhì, 개발하다), 建立(jiànlì, 구축하다), 理解(lǐjiě, 이해하다)\n문법: 只要~就~ (오직 ~하기만 하면 ~하다)"
     },
@@ -1198,9 +1198,9 @@
       "start": 1338.0,
       "end": 1340.0,
       "zh": "每个国家，",
-      "pinyin": "měi gè guójiā,",
+      "pinyin": "měi ge guójiā,",
       "ko": "모든 국가는,",
-      "note": "단어: 每个(měi gè, 모든/각각의)"
+      "note": "단어: 每个(měi ge, 모든/각각의)"
     },
     {
       "start": 1340.0,
@@ -1310,7 +1310,7 @@
       "start": 1366.0,
       "end": 1368.0,
       "zh": "不过就是一个温柔的蜡烛。",
-      "pinyin": "búguò jiùshì yí gè wēnróu de làzhú.",
+      "pinyin": "búguò jiùshì yí ge wēnróu de làzhú.",
       "ko": "그저 부드러운 촛불일 뿐입니다.",
       "note": "단어: 부드러운, 촛불"
     },
@@ -1502,7 +1502,7 @@
       "start": 1414.0,
       "end": 1416.0,
       "zh": "那个年代的技术，",
-      "pinyin": "nàgè niándài de jìshù,",
+      "pinyin": "nàge niándài de jìshù,",
       "ko": "그 시대의 기술은,",
       "note": "단어: 시대, 기술"
     },
@@ -1846,7 +1846,7 @@
       "start": 1566.64,
       "end": 1569.48,
       "zh": "读完以下信息，你们应该会对地球文明有一个基本的了解。",
-      "pinyin": "dúwán yǐxià xìnxī, nǐmen yīnggāi huì duì dìqiú wénmíng yǒu yígè jīběn de liǎojiě.",
+      "pinyin": "dúwán yǐxià xìnxī, nǐmen yīnggāi huì duì dìqiú wénmíng yǒu yíge jīběn de liǎojiě.",
       "ko": "다음 정보를 읽으시면 지구 문명에 대해 기본적인 이해를 하실 수 있을 것입니다.",
       "note": "단어: 读完(dúwán, 다 읽다), 信息(xìnxī, 정보), 了解(liǎojiě, 이해)\n문법: 동사 + 完 (다 ~하다)\n회화: 读完 (다 읽으셨나요?)"
     },
@@ -1854,7 +1854,7 @@
       "start": 1569.48,
       "end": 1573.48,
       "zh": "人类经过漫长的劳动和创造，建立了一个灿烂的文明，并呈现出多元的文化。",
-      "pinyin": "rénlèi jīngguò màncháng de láodòng hé chuàngzào, jiànlì le yígè cànlàn de wénmíng, bìng chéngxiàn chū duōyuán de wénhuà.",
+      "pinyin": "rénlèi jīngguò màncháng de láodòng hé chuàngzào, jiànlì le yíge cànlàn de wénmíng, bìng chéngxiàn chū duōyuán de wénhuà.",
       "ko": "인류는 긴 노동과 창조를 거쳐 찬란한 문명을 건설했고, 다양한 문화를 보여주고 있습니다.",
       "note": "단어: 漫长(màncháng, 아주 긴), 灿烂(cànlàn, 찬란한), 多元(duōyuán, 다원적인)\n문법: 经过 A, 建立 B (A를 거쳐 B를 건설하다)"
     },
@@ -1910,7 +1910,7 @@
       "start": 1595.8,
       "end": 1601.88,
       "zh": "努力为地球文明创造一个良好的未来，发送该信息的国家所从事的事业，就是这种努力的一部分。",
-      "pinyin": "nǔlì wèi dìqiú wénmíng chuàngzào yígè liánghǎo de wèilái, fāsòng gāi xìnxī de guójiā suǒ cóngshì de shìyè, jiùshì zhèzhǒng nǔlì de yí bùfèn.",
+      "pinyin": "nǔlì wèi dìqiú wénmíng chuàngzào yíge liánghǎo de wèilái, fāsòng gāi xìnxī de guójiā suǒ cóngshì de shìyè, jiùshì zhèzhǒng nǔlì de yí bùfèn.",
       "ko": "지구 문명을 위해 좋은 미래를 창조하려고 노력하며, 이 정보를 보낸 국가가 종사하는 사업이 바로 이러한 노력의 일부입니다.",
       "note": "단어: 创造(chuàngzào, 창조하다), 良好(liánghǎo, 좋은), 从事(cóngshì, 종사하다)\n문법: 为 A + 동사 (A를 위해 ~하다)\n회화: 创造未来 (미래를 창조하다)"
     },
@@ -1918,7 +1918,7 @@
       "start": 1601.88,
       "end": 1607.2,
       "zh": "我们致力于建立一个理想的社会，使每个人类的劳动和价值都得到充分尊重。",
-      "pinyin": "wǒmen zhìlì yú jiànlì yígè lǐxiǎng de shèhuì, shǐ měi gè rénlèi de láodòng hé jiàzhí dōu dédào chōngfèn zūnzhòng.",
+      "pinyin": "wǒmen zhìlì yú jiànlì yíge lǐxiǎng de shèhuì, shǐ měi ge rénlèi de láodòng hé jiàzhí dōu dédào chōngfèn zūnzhòng.",
       "ko": "저희는 이상적인 사회를 건설하기 위해 노력하며, 모든 인류의 노동과 가치가 충분히 존중받도록 합니다.",
       "note": "단어: 致力于(zhìlìyú, ~에 전념하다), 理想(lǐxiǎng, 이상적인), 充分(chōngfèn, 충분히)\n문법: 使 A + 동사 (A가 ~하게 하다)\n회화: 得到尊重 (존중받다)"
     },
@@ -1934,7 +1934,7 @@
       "start": 1612.08,
       "end": 1616.84,
       "zh": "使地球文明成为一个更加完美的文明。",
-      "pinyin": "shǐ dìqiú wénmíng chéngwéi yígè gèngjiā wánměi de wénmíng.",
+      "pinyin": "shǐ dìqiú wénmíng chéngwéi yíge gèngjiā wánměi de wénmíng.",
       "ko": "지구 문명을 더욱 완벽한 문명으로 만듭니다.",
       "note": "단어: 更加(gèngjiā, 더욱), 完美(wánměi, 완벽한)\n문법: 成为 (되다)\n회화: 更加完美 (더욱 완벽하다)"
     },
@@ -2030,7 +2030,7 @@
       "start": 1653.4,
       "end": 1656.64,
       "zh": "红岸基地在那个领域的探索发现，也就算是一个边缘化的基础学科。",
-      "pinyin": "hóng'àn jīdì zài nàgè lǐngyù de tànsuǒ fāxiàn, yě jiù suàn shì yígè biānyuánhuà de jīchǔ xuékē.",
+      "pinyin": "hóng'àn jīdì zài nàge lǐngyù de tànsuǒ fāxiàn, yě jiù suàn shì yíge biānyuánhuà de jīchǔ xuékē.",
       "ko": "홍안 기지의 그 분야 탐색 발견은 변두리 기초 학문으로 간주되었습니다.",
       "note": "단어: 领域(lǐngyù, 분야), 探索(tànsuǒ, 탐색), 边缘化(biānyuánhuà, 변두리화)\n문법: ~算是 (~로 간주되다)\n회화: 边缘化 (변두리화되다)"
     },
@@ -2086,7 +2086,7 @@
       "start": 1676.6,
       "end": 1680.6,
       "zh": "毕竟那个时候发出的电波，就算到今天，在宇宙里面其实也没有走多远。",
-      "pinyin": "bìjìng nàgè shíhòu fāchū de diànbō, jiùsuàn dào jīntiān, zài yǔzhòu lǐmiàn qíshí yě méiyǒu zǒu duō yuǎn.",
+      "pinyin": "bìjìng nàge shíhòu fāchū de diànbō, jiùsuàn dào jīntiān, zài yǔzhòu lǐmiàn qíshí yě méiyǒu zǒu duō yuǎn.",
       "ko": "어쨌든 그때 발사된 전파는 오늘날까지도 우주에서 사실 그리 멀리 가지 못했습니다.",
       "note": "단어: 毕竟(bìjìng, 어쨌든), 电波(diànbō, 전파), 宇宙(yǔzhòu, 우주)\n문법: 就算 (설령 ~하더라도)\n회화: 没有走多远 (그리 멀리 가지 못했다)"
     },
@@ -2214,7 +2214,7 @@
       "start": 1751.6,
       "end": 1757.6,
       "zh": "理论上，这可能是一个永远没有结论的问题。",
-      "pinyin": "lǐlùn shàng, zhè kěnéng shì yígè yǒngyuǎn méiyǒu jiélùn de wèntí.",
+      "pinyin": "lǐlùn shàng, zhè kěnéng shì yíge yǒngyuǎn méiyǒu jiélùn de wèntí.",
       "ko": "이론적으로는 이것이 영원히 결론이 나지 않을 문제일 수도 있습니다.",
       "note": "단어: 理论(lǐlùn, 이론), 永远(yǒngyuǎn, 영원히), 结论(jiélùn, 결론)\n문법: ~上 (~상에서)\n회화: 没有结论 (결론이 없다)"
     },
@@ -2222,7 +2222,7 @@
       "start": 1757.6,
       "end": 1765.6,
       "zh": "但感觉上，我，还有每个接触过红岸的人，都认同这一点啊。",
-      "pinyin": "dàn gǎnjué shàng, wǒ, hái yǒu měi gè jiēchùguò hóng'àn de rén, dōu rèntóng zhè yìdiǎn a.",
+      "pinyin": "dàn gǎnjué shàng, wǒ, hái yǒu měi ge jiēchùguò hóng'àn de rén, dōu rèntóng zhè yìdiǎn a.",
       "ko": "하지만 느낌상 저와 홍안을 접했던 모든 사람들은 이 점에 동의합니다.",
       "note": "단어: 感觉(gǎnjué, 느낌), 接触(jiēchù, 접하다), 认同(rèntóng, 동의하다)\n문법: 都 (모두)\n회화: 认同这一点 (이 점에 동의하다)"
     },
@@ -2294,7 +2294,7 @@
       "start": 1803.6,
       "end": 1807.6,
       "zh": "基地警卫兵力，只剩下一个无人保卫组。",
-      "pinyin": "jīdì jǐngwèi bīnglì, zhǐ shèng xià yígè wúrén bǎowèi zǔ.",
+      "pinyin": "jīdì jǐngwèi bīnglì, zhǐ shèng xià yíge wúrén bǎowèi zǔ.",
       "ko": "기지 경비 병력은 무인 경비조 하나만 남았습니다.",
       "note": "단어: 警卫(jǐngwèi, 경비), 兵力(bīnglì, 병력), 保卫(bǎowèi, 보위/경비)\n문법: 只剩下 (오직 ~만 남다)\n회화: 只剩下一个 (하나만 남았다)"
     },
@@ -2318,7 +2318,7 @@
       "start": 1816.6,
       "end": 1819.6,
       "zh": "那你的很多研究成果，就是那个时候做出来的？",
-      "pinyin": "nà nǐ de hěnduō yánjiū chéngguǒ, jiùshì nàgè shíhòu zuò chūlái de?",
+      "pinyin": "nà nǐ de hěnduō yánjiū chéngguǒ, jiùshì nàge shíhòu zuò chūlái de?",
       "ko": "그럼 당신의 많은 연구 성과는 그때 만들어진 것인가요?",
       "note": "단어: 研究(yánjiū, 연구), 成果(chéngguǒ, 성과), 时候(shíhòu, 때)\n문법: 就是 ~ (바로 ~이다)\n회화: 研究成果 (연구 성과)"
     },
@@ -2366,7 +2366,7 @@
       "start": 1839.6,
       "end": 1842.6,
       "zh": "没错了，我们建立的太阳电磁活动数学模型，在当时那个领域是领先的。",
-      "pinyin": "méicuò le, wǒmen jiànlì de tàiyáng diàncí huódòng shùxué móxíng, zài dāngshí nàgè lǐngyù shì lǐngxiān de.",
+      "pinyin": "méicuò le, wǒmen jiànlì de tàiyáng diàncí huódòng shùxué móxíng, zài dāngshí nàge lǐngyù shì lǐngxiān de.",
       "ko": "맞습니다. 저희가 구축한 태양 전자기 활동 수학 모델은 당시 그 분야에서 선두였습니다.",
       "note": "단어: 数学模型(shùxué móxíng, 수학 모델), 领域(lǐngyù, 분야), 领先(lǐngxiān, 선두)\n문법: ~是~ (A는 B이다)\n회화: 数学模型 (수학 모델)"
     },
@@ -2462,7 +2462,7 @@
       "start": 1911.4,
       "end": 1916.36,
       "zh": "理论上，可能永远不会有一个确切的答案。",
-      "pinyin": "lǐlùn shàng, kěnéng yǒngyuǎn bú huì yǒu yí gè quèqiè de dá'àn.",
+      "pinyin": "lǐlùn shàng, kěnéng yǒngyuǎn bú huì yǒu yí ge quèqiè de dá'àn.",
       "ko": "이론적으로는 영원히 확실한 답을 얻지 못할 수도 있습니다.",
       "note": "단어: 理论(lǐlùn, 이론), 永远(yǒngyuǎn, 영원히), 确切(quèqiè, 확실한)\n문법: ~上: ~상(이론상, 사실상)\n회화: '确切的答案'는 '확실한 답'이라는 뜻으로 자주 쓰여요."
     },
@@ -2486,7 +2486,7 @@
       "start": 1940.36,
       "end": 1942.36,
       "zh": "那是一个伟大的事业。",
-      "pinyin": "nà shì yí gè wěidà de shìyè.",
+      "pinyin": "nà shì yí ge wěidà de shìyè.",
       "ko": "그것은 위대한 사업이었습니다.",
       "note": "단어: 伟大(wěidà, 위대한), 事业(shìyè, 사업)\n회화: '伟大的事业'는 '위대한 일'이라는 뜻으로 격식 있는 자리에서 쓰기 좋아요."
     },

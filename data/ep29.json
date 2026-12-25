@@ -342,7 +342,7 @@
       "start": 471.0,
       "end": 473.84,
       "zh": "这几天，我有一个问题。",
-      "pinyin": "Zhè jǐ tiān, wǒ yǒu yígè wèntí.",
+      "pinyin": "Zhè jǐ tiān, wǒ yǒu yíge wèntí.",
       "ko": "요즘 며칠간, 질문이 하나 있습니다.",
       "note": "단어: 几天(jǐ tiān, 며칠), 问题(wèntí, 문제/질문)\n문법: 有(yǒu, 있다)\n회화: 질문 있어요 (有问题)"
     },
@@ -430,7 +430,7 @@
       "start": 498.64,
       "end": 500.24,
       "zh": "甚至包括一个老朋友。",
-      "pinyin": "shènzhì bāokuò yí gè lǎo péngyǒu.",
+      "pinyin": "shènzhì bāokuò yí ge lǎo péngyǒu.",
       "ko": "심지어 옛 친구 한 명도 포함되어 있습니다.",
       "note": "단어: 甚至(shènzhì, 심지어), 包括(bāokuò, 포함하다), 老朋友(lǎo péngyǒu, 옛 친구)\n문법: ~도 (也/甚至)\n회화: 옛 친구 (老朋友)"
     },
@@ -486,9 +486,9 @@
       "start": 511.36,
       "end": 513.76,
       "zh": "他在我家附近潜伏了几个月。",
-      "pinyin": "tā zài wǒ jiā fùjìn qiánfúle jǐ gè yuè.",
+      "pinyin": "tā zài wǒ jiā fùjìn qiánfúle jǐ ge yuè.",
       "ko": "그는 우리 집 근처에서 몇 달 동안 잠복했습니다.",
-      "note": "단어: 附近(fùjìn, 근처), 潜伏(qiánfú, 잠복하다), 几个月(jǐ gè yuè, 몇 달)\n문법: ~了 (완료)\n회화: 잠복했어요 (潜伏了)"
+      "note": "단어: 附近(fùjìn, 근처), 潜伏(qiánfú, 잠복하다), 几个月(jǐ ge yuè, 몇 달)\n문법: ~了 (완료)\n회화: 잠복했어요 (潜伏了)"
     },
     {
       "start": 513.76,
@@ -574,7 +574,7 @@
       "start": 572.12,
       "end": 573.48,
       "zh": "一个七岁的女孩。",
-      "pinyin": "Yígè qī suì de nǚhái.",
+      "pinyin": "Yíge qī suì de nǚhái.",
       "ko": "일곱 살 된 딸아이가 하나 있어요.",
       "note": "단어: 女孩(nǚhái, 여자아이/딸)\n문법: ~的(수식어 연결)\n회화: 她很可爱。(그녀는 아주 귀여워요.)"
     },
@@ -702,7 +702,7 @@
       "start": 1179.8,
       "end": 1183.48,
       "zh": "如果按这个计划，两个纳米丝之间的间距，最小要50厘米。",
-      "pinyin": "rúguǒ àn zhè gè jìhuà, liǎng gè nàmǐ sī zhījiān de jiànjù, zuìxiǎo yào wǔshí límǐ.",
+      "pinyin": "rúguǒ àn zhè ge jìhuà, liǎng gè nàmǐ sī zhījiān de jiànjù, zuìxiǎo yào wǔshí límǐ.",
       "ko": "이 계획대로라면 두 나노 실 사이의 간격은 최소 50센티미터여야 해.",
       "note": "- 단어: 间距(jiànjù, 간격), 厘米(límǐ, 센티미터)\n- 문법: 如果 ~: 만약 ~라면"
     },
@@ -766,7 +766,7 @@
       "start": 1235.12,
       "end": 1243.68,
       "zh": "所以,我建议每一个纳米丝, 在岸上连接一段普通钢丝, 每一个柱子的第一端, 和活动的角接连接.",
-      "pinyin": "suǒyǐ, wǒ jiànyì měi yí gè nàmǐ sī, zài àn shàng liánjiē yí duàn pǔtōng gāngsī, měi yí gè zhùzi de dì yī duān, hé huódòng de jiǎojiē liánjiē.",
+      "pinyin": "suǒyǐ, wǒ jiànyì měi yí ge nàmǐ sī, zài àn shàng liánjiē yí duàn pǔtōng gāngsī, měi yí ge zhùzi de dì yī duān, hé huódòng de jiǎojiē liánjiē.",
       "ko": "그래서 저는 각 나노 실을 뭍에서 일반 강철 와이어 한 가닥과 연결하고, 각 기둥의 한쪽 끝을 가동 부위와 연결할 것을 제안합니다.",
       "note": "- 단어: 建议(jiànyì, 제안하다), 连接(liánjiē, 연결하다), 钢丝(gāngsī, 강철 와이어)"
     },
@@ -822,7 +822,7 @@
       "start": 1275.12,
       "end": 1283.4,
       "zh": "所以 我建议 每一个纳米丝 咋案上连接一段普通的钢丝 每一个柱子的第一端 和活动的交接连接",
-      "pinyin": "suǒyǐ wǒ jiànyì měi yí gè nàmǐ sī zě àn shàng liánjiē yí duàn pǔtōng de gāngsī měi yí gè zhùzi de dì yī duān hé huódòng de jiāojiē liánjiē",
+      "pinyin": "suǒyǐ wǒ jiànyì měi yí ge nàmǐ sī zě àn shàng liánjiē yí duàn pǔtōng de gāngsī měi yí ge zhùzi de dì yī duān hé huódòng de jiāojiē liánjiē",
       "ko": "그래서 저는 각 나노 실을 뭍에서 일반 강철 와이어 한 가닥과 연결하고, 각 기둥의 첫 번째 끝을 가동 부위와 연결할 것을 제안합니다.",
       "note": "- 단어: 建议(jiànyì, 제안하다), 钢丝(gāngsī, 강철 와이어)"
     },
@@ -1646,7 +1646,7 @@
       "start": 2304.28,
       "end": 2308.0,
       "zh": "那28G的数据里有一个游戏客户端。",
-      "pinyin": "Nà èrshíbā G de shùjù lǐ yǒu yígè yóuxì kèhùduān.",
+      "pinyin": "Nà èrshíbā G de shùjù lǐ yǒu yíge yóuxì kèhùduān.",
       "ko": "그 28기가 데이터 안에 게임 클라이언트가 하나 있어요.",
       "note": "단어: 数据(shùjù, 데이터), 客户端(kèhùduān, 클라이언트)"
     },
@@ -1654,7 +1654,7 @@
       "start": 2308.4,
       "end": 2312.16,
       "zh": "就像我们之前关掉的那个服务器里的游戏一样。",
-      "pinyin": "Jiù xiàng wǒmen zhīqián guāndiào de nàgè fúwùqì lǐ de yóuxì yíyàng.",
+      "pinyin": "Jiù xiàng wǒmen zhīqián guāndiào de nàge fúwùqì lǐ de yóuxì yíyàng.",
       "ko": "우리가 예전에 껐던 그 서버 안의 게임이랑 똑같아요.",
       "note": "문법: 就像 A 一样 (A와 똑같다)\n단어: 关掉(guāndiào, 끄다/닫다), 服务器(fúwùqì, 서버)"
     },
@@ -1670,7 +1670,7 @@
       "start": 2322.4,
       "end": 2326.76,
       "zh": "听说那个文件里连三体人长什么样都没有记录。",
-      "pinyin": "Tīngshuō nàgè wénjiàn lǐ lián Sāntǐrén zhǎng shénme yàng dōu méiyǒu jìlù.",
+      "pinyin": "Tīngshuō nàge wénjiàn lǐ lián Sāntǐrén zhǎng shénme yàng dōu méiyǒu jìlù.",
       "ko": "그 파일엔 삼체인이 어떻게 생겼는지조차 기록이 없다면서요.",
       "note": "문법: 连 A 都 B (A조차 B하다)\n단어: 记录(jìlù, 기록)"
     },
@@ -1686,7 +1686,7 @@
       "start": 2332.6,
       "end": 2334.08,
       "zh": "我有一个请求。",
-      "pinyin": "Wǒ yǒu yígè qǐngqiú.",
+      "pinyin": "Wǒ yǒu yíge qǐngqiú.",
       "ko": "부탁이 하나 있습니다.",
       "note": "단어: 请求(qǐngqiú, 요청/부탁)\n회화: 我有一个~ (제가 ~가 하나 있어요)"
     },
@@ -1990,7 +1990,7 @@
       "start": 2667.72,
       "end": 2671.32,
       "zh": "但我给了地球文明一个生存的机会。",
-      "pinyin": "dàn wǒ gěi le dìqiú wénmíng yígè shēngcún de jīhuì.",
+      "pinyin": "dàn wǒ gěi le dìqiú wénmíng yíge shēngcún de jīhuì.",
       "ko": "하지만 저는 지구 문명에게 생존의 기회를 주었습니다.",
       "note": "- 문법: 给 + 목적어 + 기회 (기회를 주다)"
     },
@@ -2014,7 +2014,7 @@
       "start": 2678.32,
       "end": 2680.32,
       "zh": "就像一个饥饿的人，",
-      "pinyin": "Jiù xiàng yígè jī'è de rén,",
+      "pinyin": "Jiù xiàng yíge jī'è de rén,",
       "ko": "마치 굶주린 사람처럼",
       "note": "- 문법: 就像 A 一样 (마치 A와 같다)"
     },
@@ -2038,7 +2038,7 @@
       "start": 2684.32,
       "end": 2688.32,
       "zh": "绝不可能与地球人分享那个世界，",
-      "pinyin": "jué bù kěnéng yǔ dìqiúrén fēnxiǎng nàgè shìjiè,",
+      "pinyin": "jué bù kěnéng yǔ dìqiúrén fēnxiǎng nàge shìjiè,",
       "ko": "지구인과 그 세계를 공유하는 것은 절대 불가능하며,",
       "note": "- 단어: 分享(fēnxiǎng, 공유하다), 绝不可能(jué bù kěnéng, 절대 불가능하다)"
     },
@@ -2046,7 +2046,7 @@
       "start": 2688.32,
       "end": 2694.12,
       "zh": "只会毫不犹豫地摧毁地球文明，并彻底占据那个行星系的生存空间。",
-      "pinyin": "zhǐ huì háobù yóuyù de cuīhuǐ dìqiú wénmíng, bìng chèdǐ zhànjù nàgè hángxīngxì de shēngcún kōngjiān.",
+      "pinyin": "zhǐ huì háobù yóuyù de cuīhuǐ dìqiú wénmíng, bìng chèdǐ zhànjù nàge hángxīngxì de shēngcún kōngjiān.",
       "ko": "망설임 없이 지구 문명을 파괴하고 그 행성계의 생존 공간을 완전히 차지할 것입니다.",
       "note": "- 단어: 毫不犹豫(háobù yóuyù, 망설임 없이), 摧毁(cuīhuǐ, 파괴하다), 占据(zhànjù, 차지하다)"
     },
@@ -2070,7 +2070,7 @@
       "start": 2696.96,
       "end": 2700.68,
       "zh": "消灭地球文明还有另一个理由。",
-      "pinyin": "xiāomiè dìqiú wénmíng hái yǒu lìng yígè lǐyóu.",
+      "pinyin": "xiāomiè dìqiú wénmíng hái yǒu lìng yíge lǐyóu.",
       "ko": "지구 문명을 말살할 또 다른 이유가 있습니다.",
       "note": "- 단어: 消灭(xiāomiè, 말살하다/소멸시키다), 理由(lǐyóu, 이유)"
     },
@@ -2102,7 +2102,7 @@
       "start": 2707.6,
       "end": 2710.52,
       "zh": "当我们与他们共存于一个世界时。",
-      "pinyin": "dāng wǒmen yǔ tāmen gòngcún yú yígè shìjiè shí.",
+      "pinyin": "dāng wǒmen yǔ tāmen gòngcún yú yíge shìjiè shí.",
       "ko": "우리가 그들과 한 세계에 공존할 때 말입니다.",
       "note": "- 단어: 共存(gòngcún, 공존하다)"
     },
@@ -2342,7 +2342,7 @@
       "start": 2795.48,
       "end": 2797.68,
       "zh": "我是一个小人物，",
-      "pinyin": "wǒ shì yígè xiǎo rénwù,",
+      "pinyin": "wǒ shì yíge xiǎo rénwù,",
       "ko": "저는 작은 인물일 뿐입니다.",
       "note": "- 단어: 小人物(xiǎo rénwù, 작은 인물/평범한 사람)"
     },
@@ -2350,7 +2350,7 @@
       "start": 2797.68,
       "end": 2800.64,
       "zh": "如果能整出一个自己爱上的，",
-      "pinyin": "rúguǒ néng zhěng chū yígè zìjǐ àishàng de,",
+      "pinyin": "rúguǒ néng zhěng chū yíge zìjǐ àishàng de,",
       "ko": "만약 스스로 사랑에 빠질 수 있는",
       "note": "- 단어: 整出(zhěngchū, 만들어내다/꾸며내다)"
     },
@@ -2406,7 +2406,7 @@
       "start": 2814.32,
       "end": 2818.96,
       "zh": "三体法律现在重新定义了一个例外。",
-      "pinyin": "sāntǐ fǎlǜ xiànzài chóngxīn dìngyì le yígè lìwài.",
+      "pinyin": "sāntǐ fǎlǜ xiànzài chóngxīn dìngyì le yíge lìwài.",
       "ko": "삼체 법률은 이제 예외를 재정의했습니다.",
       "note": "- 단어: 重新(chóngxīn, 다시/재-), 定义(dìngyì, 정의하다), 例外(lìwài, 예외)"
     },
