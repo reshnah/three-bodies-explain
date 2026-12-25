@@ -12,7 +12,7 @@
   "items": [
     {
       "start": 96.48,
-      "end": 113.4,
+      "end": 113.35,
       "zh": "♪团结就是力量，团结就是力量。这力量是铁，这力量是钢。比铁还硬，比钢还强。♪",
       "pinyin": "♪Tuánjié jiùshì lìliàng, tuánjié jiùshì lìliàng. Zhè lìliàng shì tiě, zhè lìliàng shì gāng. Bǐ tiě hái yìng, bǐ gāng hái qiáng.♪",
       "ko": "♪단결은 곧 힘이다, 단결은 곧 힘이다. 이 힘은 철이요, 이 힘은 강철이라네. 철보다 단단하고 강철보다 강하다네.♪",
@@ -28,7 +28,7 @@
     },
     {
       "start": 151.72,
-      "end": 154.96,
+      "end": 154.91,
       "zh": "各机组单元组认真填写工作日志。",
       "pinyin": "Gè jīzǔ dānyuán zǔ rènzhēn tiánxiě gōngzuò rìzhì.",
       "ko": "각 기계 유닛 조는 작업 일지를 성실히 작성하십시오.",
@@ -36,7 +36,7 @@
     },
     {
       "start": 154.96,
-      "end": 158.72,
+      "end": 158.67,
       "zh": "各小组长到会议室参加例会。完毕。",
       "pinyin": "Gè xiǎozǔzhǎng dào huìyìshì cānjiā lìhuì. Wánbì.",
       "ko": "각 소조장들은 회의실로 와서 정례 회의에 참석하십시오. 이상.",
@@ -44,7 +44,7 @@
     },
     {
       "start": 158.72,
-      "end": 161.32,
+      "end": 161.27,
       "zh": "播报最新气象监测。",
       "pinyin": "Bōbào zuìxīn qìxiàng jiāncè.",
       "ko": "최신 기상 관측 정보를 방송합니다.",
@@ -52,7 +52,7 @@
     },
     {
       "start": 161.32,
-      "end": 173.84,
+      "end": 173.79,
       "zh": "今天至明天，东北部部分地区最高气温九度，最低气温零下三度。",
       "pinyin": "Jīntiān zhì míngtiān, dōngběibù bùfèn dìqū zuìgāo qìwēn jiǔ dù, zuìdī qìwēn língxià sān dù.",
       "ko": "오늘부터 내일까지, 동북부 일부 지역의 최고 기온은 9도, 최저 기온은 영하 3도입니다.",
@@ -60,7 +60,7 @@
     },
     {
       "start": 173.84,
-      "end": 177.6,
+      "end": 177.55,
       "zh": "晴转阴，西北风三级。",
       "pinyin": "Qíng zhuǎn yīn, xīběifēng sān jí.",
       "ko": "맑은 후 흐림, 북서풍 3급.",
@@ -76,7 +76,7 @@
     },
     {
       "start": 228.8,
-      "end": 242.72,
+      "end": 242.67,
       "zh": "♪At the end of time, spring comes and she leaves. Why stop again?♪",
       "pinyin": "♪At the end of time, spring comes and she leaves. Why stop again?♪",
       "ko": "♪시간의 끝에서, 봄이 오고 그녀는 떠나가네. 왜 다시 멈추는가?♪",
@@ -532,7 +532,7 @@
     },
     {
       "start": 583.6,
-      "end": 585.2,
+      "end": 585.15,
       "zh": "你是……汪淼是吧？",
       "pinyin": "Nǐ shì…… Wāng Miǎo shì ba?",
       "ko": "당신이... 왕먀오 씨 맞죠?",
@@ -556,7 +556,7 @@
     },
     {
       "start": 592.64,
-      "end": 597.68,
+      "end": 597.63,
       "zh": "对不起啊，汪教授。我们是公安局的。这是我们史强队长。",
       "pinyin": "Duìbùqǐ a, Wāng jiàoshòu. Wǒmen shì gōng'ānjú de. Zhè shì wǒmen Shǐ Qiáng duìzhǎng.",
       "ko": "죄송합니다, 왕 교수님. 저희는 공안국에서 나왔습니다. 이쪽은 저희 스창 대장님입니다.",
@@ -564,7 +564,7 @@
     },
     {
       "start": 597.68,
-      "end": 598.5,
+      "end": 598.45,
       "zh": "史。",
       "pinyin": "shǐ.",
       "ko": "성씨가 스(史)요.",
@@ -580,7 +580,7 @@
     },
     {
       "start": 606.36,
-      "end": 608.2,
+      "end": 608.15,
       "zh": "你们找我是有什么事吗？",
       "pinyin": "Nǐmen zhǎo wǒ shì yǒu shénme shì ma?",
       "ko": "저를 찾아오신 건 무슨 일 때문인가요?",
@@ -588,7 +588,7 @@
     },
     {
       "start": 608.2,
-      "end": 615.52,
+      "end": 615.47,
       "zh": "汪教授，我们是想了解一下，你跟“科学边界”学会的成员有接触，是吧？",
       "pinyin": "Wāng jiàoshòu, wǒmen shì xiǎng liǎojiě yíxià, nǐ gēn \"Kēxué Biānjiè\" xuéhuì de chéngyuán yǒu jiēchù, shì ba?",
       "ko": "왕 교수님, 여쭤볼 게 좀 있는데, '과학의 경계' 학회 회원들과 접촉하신 적이 있죠?",
@@ -612,7 +612,7 @@
     },
     {
       "start": 649.04,
-      "end": 652.4,
+      "end": 652.35,
       "zh": "这是我的个人隐私，我可以不回答你们的问题。",
       "pinyin": "Zhè shì wǒ de gèrén yǐnsī, wǒ kěyǐ bù huídá nǐmen de wèntí.",
       "ko": "이건 제 개인 사생활이니, 질문에 답변하지 않을 권리가 있습니다.",
@@ -620,7 +620,7 @@
     },
     {
       "start": 652.4,
-      "end": 659.08,
+      "end": 659.03,
       "zh": "现在什么都成隐私了。你作为一个著名学者，那你是不是应该对公共安全负责任啊？",
       "pinyin": "Xiànzài shénme dōu chéng yǐnsī le. Nǐ zuòwéi yíge zhùmíng xuézhě, nà nǐ shìbúshì yīnggāi duì gōnggòng ānquán fùzérèn a?",
       "ko": "요즘은 뭐만 하면 다 사생활이래. 유명한 학자라면 공공의 안전에 책임을 져야 하는 거 아닙니까?",
@@ -804,7 +804,7 @@
     },
     {
       "start": 792.24,
-      "end": 792.74,
+      "end": 792.54,
       "zh": "加强对各监测站的监控。",
       "pinyin": "jiāqiáng duì gè jiāncèzhàn de jiānkòng.",
       "ko": "각 관측소에 대한 모니터링을 강화하라.",
@@ -892,7 +892,7 @@
     },
     {
       "start": 866.18,
-      "end": 870.12,
+      "end": 870.07,
       "zh": "只要用纳米材料做成头发丝百分之一细的一根线，",
       "pinyin": "Zhǐyào yòng nàmǐ cáiliào zuòchéng tóufasī bǎifēnzhīyī xì de yìgēn xiàn,",
       "ko": "나노 소재로 머리카락 100분의 1 굵기의 실을 만들어서",
@@ -924,7 +924,7 @@
     },
     {
       "start": 884.96,
-      "end": 888.64,
+      "end": 888.59,
       "zh": "我办过一个杀人案，知道凶器是什么吗？",
       "pinyin": "Wǒ bànguò yíge shārén'àn, zhīdao xiōngqì shì shénme ma?",
       "ko": "내가 살인 사건을 하나 맡았었는데, 흉기가 뭐였는지 알아요?",
@@ -964,15 +964,23 @@
     },
     {
       "start": 904.48,
-      "end": 909.8,
-      "zh": "哎，没有没有，没那意思。就是闲聊，啊，带你转转。你看，这博物馆就是好啊。",
-      "pinyin": "Āi, méiyǒu méiyǒu, méi nà yìsi. Jiùshì xiánliáo, a, dài nǐ zhuànzhuàn. Nǐ kàn, zhè bówùguǎn jiùshì hǎo a.",
-      "ko": "에이, 아뇨 아뇨, 그런 뜻이 아닙니다. 그냥 잡담하면서 구경시켜 드리는 거예요. 보세요, 이 박물관 참 좋잖아요.",
+      "end": 909.52,
+      "zh": "哎，没有没有，没那意思。就是闲聊，啊，带你转转。",
+      "pinyin": "Āi, méiyǒu méiyǒu, méi nà yìsi. Jiùshì xiánliáo, a, dài nǐ zhuànzhuàn.",
+      "ko": "아이고, 아니에요 아니에요, 그런 뜻 아닙니다. 그냥 잡담하면서 좀 둘러보는 거죠.",
       "note": "단어: 闲聊(xiánliáo, 잡담하다), 博物馆(bówùguǎn, 박물관)\n회화: '转转'은 '둘러보다/구경하다'라는 뜻으로 여행이나 방문 시 자주 써요."
     },
     {
       "start": 910.72,
-      "end": 918.4,
+      "end": 912.16,
+      "zh": "你看，这博物馆就是好啊。",
+      "pinyin": "Nǐ kàn, zhè bówùguǎn jiùshì hǎo a.",
+      "ko": "보세요, 이 박물관이 참 좋죠.",
+      "note": "단어: 博物馆(bówùguǎn, 박물관)\n문법: 就是 + 형용사: 정말 ~하다 (강조)\n회화: \"你看\"은 \"봐봐요\"라는 뜻으로 상대의 주의를 끌 때 자주 써요."
+    },
+    {
+      "start": 913.16,
+      "end": 918.2,
       "zh": "它告诉我们人呐，终有一死。死以后都会变成这样的大骨头架子。",
       "pinyin": "Tā gàosu wǒmen rén na, zhōngyǒu yìsǐ. Sǐ yǐhòu dōu huì biànchéng zhèyàng de dà gǔtou jiàzi.",
       "ko": "사람은 결국 죽는다는 걸 알려주잖아요. 죽고 나면 다 이런 커다란 뼈다귀가 되는 거죠.",
@@ -1124,7 +1132,7 @@
     },
     {
       "start": 1013.84,
-      "end": 1015.16,
+      "end": 1015.11,
       "zh": "他们的目标，是那些顶尖科学家。",
       "pinyin": "tāmen de mùbiāo, shì nàxiē dǐngjiān kēxuéjiā.",
       "ko": "그들의 목표는 저런 정상급 과학자들입니다.",
@@ -1132,7 +1140,7 @@
     },
     {
       "start": 1015.16,
-      "end": 1017.28,
+      "end": 1017.23,
       "zh": "盖达约克大学的宇宙中微子探测先驱，戴维教授，一个月前自杀了。",
       "pinyin": "gàidáyàokè dàxué de yǔzhòu zhōngwēizǐ tàncè xiānqū, dàiwéi jiàoshòu, yíge yuè qián zìshā le.",
       "ko": "가다요크 대학의 우주 중성미자 탐지 선구자인 데이비드 교수가 한 달 전 자살했습니다.",
@@ -1140,7 +1148,7 @@
     },
     {
       "start": 1017.28,
-      "end": 1019.28,
+      "end": 1019.23,
       "zh": "A国的天体物理学家哈特，13天前自杀了。",
       "pinyin": "A guó de tiāntǐ wùlǐ xuéjiā hātè, 13 tiān qián zìshā le.",
       "ko": "A국의 천체물리학자 하트가 13일 전 자살했습니다.",
@@ -1148,7 +1156,7 @@
     },
     {
       "start": 1019.28,
-      "end": 1021.28,
+      "end": 1021.23,
       "zh": "T国，是科学家自杀的重灾区。",
       "pinyin": "T guó, shì kēxuéjiā zìshā de zhòngzāiqū.",
       "ko": "T국은 과학자 자살의 재난 지역입니다.",
@@ -1156,7 +1164,7 @@
     },
     {
       "start": 1021.28,
-      "end": 1024.28,
+      "end": 1024.23,
       "zh": "精密光谱学领域的奥古斯丁教授，从事核结构研究的鲍尔教授，还有另外三位科学家，相继离世。",
       "pinyin": "jīngmì guāngpǔxué lǐngyù de àogǔsīdīng jiàoshòu, cóngshì héjiégòu yánjiū de bào'ěr jiàoshòu, hái yǒu lìngwài sān wèi kēxuéjiā, xiāngjì líshì.",
       "ko": "정밀 분광학 분야의 아우구스틴 교수, 핵 구조 연구에 종사하는 바우어 교수, 그리고 다른 세 명의 과학자가 잇따라 세상을 떠났습니다.",
@@ -1164,7 +1172,7 @@
     },
     {
       "start": 1024.28,
-      "end": 1025.28,
+      "end": 1025.23,
       "zh": "最近，",
       "pinyin": "zuìjìn,",
       "ko": "최근,",
@@ -1172,7 +1180,7 @@
     },
     {
       "start": 1025.28,
-      "end": 1028.28,
+      "end": 1028.23,
       "zh": "全球范围内，科学家自杀的人数急剧增加。",
       "pinyin": "quánqiú fànwéi nèi, kēxuéjiā zìshā de rénshù jíjù zēngjiā.",
       "ko": "전 세계적으로 과학자 자살자 수가 급격히 증가했습니다.",
@@ -1188,7 +1196,7 @@
     },
     {
       "start": 1033.28,
-      "end": 1034.28,
+      "end": 1034.23,
       "zh": "汪教授，",
       "pinyin": "wāng jiàoshòu,",
       "ko": "왕 교수님,",
@@ -1196,7 +1204,7 @@
     },
     {
       "start": 1034.28,
-      "end": 1036.28,
+      "end": 1036.23,
       "zh": "你看这些名字，有什么发现吗？",
       "pinyin": "nǐ kàn zhèxiē míngzi, yǒu shéme fāxiàn ma?",
       "ko": "이 이름들을 보시니, 발견하신 점이 있나요?",
@@ -1211,212 +1219,212 @@
       "note": "단어: 前沿(qiányán, 최전선)"
     },
     {
-      "start": 1040.28,
-      "end": 1041.28,
+      "start": 1076.56,
+      "end": 1077.8,
       "zh": "杨冬。",
       "pinyin": "yáng dōng.",
       "ko": "양둥.",
       "note": ""
     },
     {
-      "start": 1043.28,
-      "end": 1044.28,
+      "start": 1093.4,
+      "end": 1094.16,
       "zh": "你认识她？",
       "pinyin": "nǐ rènshi tā?",
       "ko": "그녀를 아시나요?",
       "note": "단어: 认识(rènshi, 알다/면식이 있다)"
     },
     {
-      "start": 1045.28,
-      "end": 1046.28,
+      "start": 1097.92,
+      "end": 1100.48,
       "zh": "你认识她，但想了解她？",
       "pinyin": "nǐ rènshi tā, dàn xiǎng liǎojiě tā?",
       "ko": "그녀를 알지만, 그녀에 대해 알고 싶으신가요?",
       "note": "단어: 了解(liǎojiě, 이해하다/알고 싶다)"
     },
     {
-      "start": 1046.28,
-      "end": 1049.28,
+      "start": 1101.12,
+      "end": 1106.6,
       "zh": "名单上这些物理学家，都自杀了。",
       "pinyin": "míngdān shàng zhèxiē wùlǐ xuéjiā, dōu zìshā le.",
       "ko": "명단에 있는 이 물리학자들은 모두 자살했습니다.",
       "note": "문법: 都: '모두'"
     },
     {
-      "start": 1049.28,
-      "end": 1051.28,
+      "start": 1107.68,
+      "end": 1109.0,
       "zh": "而且都是在最近两个月内。",
       "pinyin": "érqiě dōu shì zài zuìjìn liǎng gè yuè nèi.",
       "ko": "게다가 모두 최근 두 달 사이에요.",
       "note": "문법: ~内: '~이내'"
     },
     {
-      "start": 1051.28,
-      "end": 1052.28,
+      "start": 1110.24,
+      "end": 1111.52,
       "zh": "什么时候发生的？",
       "pinyin": "shénme shíhou fāshēng de?",
       "ko": "언제 일어난 일이죠?",
       "note": "문법: ~的: 과거의 사건을 물을 때 사용"
     },
     {
-      "start": 1052.28,
-      "end": 1054.28,
+      "start": 1112.6,
+      "end": 1115.6,
       "zh": "史队的意思是，最后一个。",
       "pinyin": "shǐ duì de yìsi shì, zuìhòu yíge.",
       "ko": "시 대장님 말씀은, 마지막 사람 말입니다.",
       "note": "문법: ~的意思是: '~의 뜻은 ~이다'"
     },
     {
-      "start": 1054.28,
-      "end": 1055.28,
+      "start": 1115.96,
+      "end": 1116.76,
       "zh": "杨冬，对吧？",
       "pinyin": "yáng dōng, duì ba?",
       "ko": "양둥 말이죠?",
       "note": ""
     },
     {
-      "start": 1055.28,
-      "end": 1057.28,
-      "zh": "杨冬是最后一个自杀的。",
-      "pinyin": "yáng dōng shì zuìhòu yíge zìshā de.",
-      "ko": "양둥이 마지막으로 자살한 사람입니다.",
-      "note": "단어: 最后一个(zuìhòu yíge, 마지막 사람)"
-    },
-    {
-      "start": 1137.28,
-      "end": 1142.0,
+      "start": 1117.32,
+      "end": 1123.0,
       "zh": "杨冬是最后一个自杀者。前天晚上，服用了过量的安眠药。",
       "pinyin": "Yáng Dōng shì zuìhòu yíge zìshāzhě. Qiántiān wǎnshang, fúyòngle guòliàng de ānmiányào.",
       "ko": "양동이 마지막 자살자입니다. 그저께 밤, 과다한 수면제를 복용했습니다.",
       "note": "단어: 服用(fúyòng, 복용하다), 过量(guòliàng, 과다), 안면약(ānmiányào, 수면제)"
     },
     {
-      "start": 1146.28,
-      "end": 1149.0,
+      "start": 1126.28,
+      "end": 1128.04,
       "zh": "她死得很顺头，没什么痛苦。",
       "pinyin": "Tā sǐ de hěn shùntóu, méishénme tòngkǔ.",
       "ko": "그녀는 아주 평온하게 갔습니다, 별다른 고통은 없었죠.",
       "note": "단어: 顺头(shùntóu, 평온하게/순조롭게), 고통(tòngkǔ, 고통)"
     },
     {
-      "start": 1150.0,
-      "end": 1151.5,
+      "start": 1129.88,
+      "end": 1131.08,
       "zh": "他们为什么要自杀？",
       "pinyin": "Tāmen wèishéme yào zìshā?",
       "ko": "그들은 왜 자살한 겁니까?",
       "note": "문법: 为什么要~: '왜 ~하려고 하는가?'"
     },
     {
-      "start": 1152.16,
-      "end": 1158.0,
+      "start": 1132.16,
+      "end": 1139.2,
       "zh": "有一点是可以肯定的。他们自杀的原因，基本上是相同的。",
       "pinyin": "Yǒu yìdiǎn shì kěyǐ kěndìng de. Tāmen zìshā de yuányīn, jīběn shàng shì xiāngtóng de.",
       "ko": "한 가지 확실한 점이 있습니다. 그들의 자살 원인은 기본적으로 동일합니다.",
       "note": "단어: 肯定(kěndìng, 확실하다), 원인(yuányīn, 원인), 相同(xiāngtóng, 동일하다)"
     },
     {
-      "start": 1159.48,
-      "end": 1164.5,
+      "start": 1139.48,
+      "end": 1147.44,
       "zh": "大多数自杀的科学家，都在遗书中质疑了，人类的物理学根本就不存在。",
       "pinyin": "Dàduōshù zìshā de kēxuéjiā, dōu zài yíshū zhōng zhìyíle, rénlèi de wùlǐxué gēnběn jiù bù cúnzài.",
       "ko": "자살한 대다수의 과학자들은 유서에서 인류의 물리학이 아예 존재하지 않는다는 의문을 제기했습니다.",
       "note": "단어: 유서(yíshū, 유서), 의문(zhìyí, 의문을 제기하다), 존재(cúnzài, 존재하다)"
     },
     {
-      "start": 1165.0,
-      "end": 1172.0,
+      "start": 1147.68,
+      "end": 1152.48,
       "zh": "这个档案袋里有他们的遗书。会后，你们可以仔细地看一看。",
       "pinyin": "Zhège dàng'àndài lǐ yǒu tāmen de yíshū. Huìhòu, nǐmen kěyǐ zǐxì de kàn yí kàn.",
       "ko": "이 서류 봉투 안에 그들의 유서가 있습니다. 회의 후에 자세히 살펴보십시오.",
       "note": "단어: 档案袋(dàng'àndài, 서류 봉투), 仔细(zǐxì, 자세히)"
     },
     {
-      "start": 1177.2,
-      "end": 1180.0,
+      "start": 1157.2,
+      "end": 1159.04,
       "zh": "杨，杨冬的不在这儿。",
       "pinyin": "Yáng, Yáng Dōng de bú zài zhèr.",
       "ko": "양, 양동의 것은 여기 없네요.",
       "note": ""
     },
     {
-      "start": 1183.0,
-      "end": 1187.5,
+      "start": 1162.92,
+      "end": 1169.4,
       "zh": "丁博士，能把杨冬的遗书给汪教授看一眼吗？她的最简短，也最有概括性。",
       "pinyin": "Dīng bóshì, néng bǎ Yáng Dōng de yíshū gěi Wāng jiàoshòu kàn yìyǎn ma? Tā de zuì jiǎnduǎn, yě zuì yǒu gàikuòxìng.",
       "ko": "딩 박사님, 양동의 유서를 왕 교수님께 보여주시겠습니까? 그녀의 것이 가장 짧고 요약적입니다.",
       "note": "단어: 박사(bóshì, 박사), 요약(gàikuòxìng, 요약적)"
     },
     {
-      "start": 1199.4,
-      "end": 1200.5,
+      "start": 1179.4,
+      "end": 1179.96,
       "zh": "谢谢。",
       "pinyin": "Xièxiè.",
       "ko": "감사합니다.",
       "note": ""
     },
     {
-      "start": 1205.12,
-      "end": 1206.4,
+      "start": 1185.12,
+      "end": 1186.36,
       "zh": "杨冬的男朋友。",
       "pinyin": "Yáng Dōng de nánpéngyǒu.",
       "ko": "양동의 남자친구입니다.",
       "note": "단어: 남자친구(nánpéngyǒu, 남자친구)"
     },
     {
-      "start": 1206.48,
-      "end": 1206.9,
+      "start": 1186.48,
+      "end": 1186.84,
       "zh": "我知道。",
       "pinyin": "Wǒ zhīdao.",
       "ko": "알고 있습니다.",
       "note": ""
     },
     {
-      "start": 1206.92,
-      "end": 1208.0,
+      "start": 1186.92,
+      "end": 1187.44,
       "zh": "你知道？",
       "pinyin": "Nǐ zhīdao?",
       "ko": "아십니까?",
       "note": ""
     },
     {
-      "start": 1208.8,
-      "end": 1212.5,
+      "start": 1188.8,
+      "end": 1192.68,
       "zh": "他是发现宏原子的著名物理学家，研究球状闪电。",
       "pinyin": "Tā shì fāxiàn hóngyuánzǐ de zhùmíng wùlǐxuéjiā, yánjiū qiúzhuàng shǎndiàn.",
       "ko": "그는 구상 번개를 연구하며 거대 원자를 발견한 유명한 물리학자죠.",
       "note": "단어: 宏原子(hóngyuánzǐ, 거대 원자), 구상 번개(qiúzhuàng shǎndiàn, 구상 번개)"
     },
     {
-      "start": 1214.28,
-      "end": 1223.5,
+      "start": 1194.28,
+      "end": 1204.5,
       "zh": "一切的一切，都导向这样一个结果：物理学从来就没有存在过，将来也不会存在。",
       "pinyin": "Yíqiè de yíqiè, dōu dǎoxiàng zhèyàng yíge jiéguǒ: Wùlǐxué cónglái jiù méiyǒu cúnzàiguò, jiānglái yě bú huì cúnzài.",
       "ko": "모든 것이 하나의 결과로 향하고 있다. 물리학은 단 한 번도 존재한 적이 없었고, 앞으로도 존재하지 않을 것이다.",
       "note": "단어: 결과(jiéguǒ, 결과), 결코(cónglái, 단 한 번도)"
     },
     {
-      "start": 1225.48,
-      "end": 1230.5,
+      "start": 1205.48,
+      "end": 1210.6,
       "zh": "我知道这样做是不负责任的，但别无选择。",
       "pinyin": "Wǒ zhīdao zhèyàng zuò shì bú fù zérèn de, dàn biéwúxuǎnzé.",
       "ko": "이렇게 하는 것이 무책임하다는 걸 알지만, 다른 선택의 여지가 없다.",
       "note": "단어: 무책임(bù fù zérèn, 무책임하다), 선택(xuǎnzé, 선택)"
     },
     {
-      "start": 1231.6,
-      "end": 1233.5,
+      "start": 1211.6,
+      "end": 1213.28,
       "zh": "物理学不存在了。",
       "pinyin": "Wùlǐxué bù cúnzài le.",
       "ko": "물리학은 존재하지 않는다.",
       "note": ""
     },
     {
-      "start": 1235.0,
-      "end": 1239.43,
+      "start": 1214.92,
+      "end": 1221.04,
       "zh": "今天，我们要讨论的一个组织：科学边界。",
       "pinyin": "Jīntiān, wǒmen yào tǎolùn de yíge zǔzhī: Kēxué Biānjiè.",
       "ko": "오늘 우리가 논의할 조직은 '과학의 경계'입니다.",
       "note": "단어: 조직(zǔzhī, 조직), 과학 경계(kēxué biānjiè, 과학의 경계)"
+    },
+    {
+      "start": 1231.52,
+      "end": 1235.0,
+      "zh": "丁博士，您是物理学方面的专家，您也给大家介绍一下吧。",
+      "pinyin": "Dīng bóshì, nín shì wùlǐxué fāngmiàn de zhuānjiā, nín yě gěi dàjiā jièshào yíxià ba.",
+      "ko": "딩 박사님, 물리학 전문가이시니 박사님께서도 모두에게 소개를 좀 해주시죠.",
+      "note": "단어: 전문가(zhuānjiā, 전문가)"
     },
     {
       "start": 1239.48,
@@ -1441,14 +1449,6 @@
       "pinyin": "Tā de zōngzhǐ shì cóng shàng shìjì xiàbànyè yǐlái, wùlǐxué gǔdiǎn lǐlùn de jiǎnjié yǒulì jiànjiàn xiāoshī le.",
       "ko": "그들의 취지는 지난 세기 하반기 이후로 물리학 고전 이론의 간결함과 강력함이 점차 사라졌다는 것입니다.",
       "note": "단어: 취지(zōngzhǐ, 취지), 세기(shìjì, 세기), 고전(gǔdiǎn, 고전), 간결(jiǎnjié, 간결하다)"
-    },
-    {
-      "start": 1251.52,
-      "end": 1252.75,
-      "zh": "丁博士，您是物理学方面的专家，您也给大家介绍一下吧。",
-      "pinyin": "Dīng bóshì, nín shì wùlǐxué fāngmiàn de zhuānjiā, nín yě gěi dàjiā jièshào yíxià ba.",
-      "ko": "딩 박사님, 물리학 전문가이시니 박사님께서도 모두에게 소개를 좀 해주시죠.",
-      "note": "단어: 전문가(zhuānjiā, 전문가)"
     },
     {
       "start": 1252.8,
@@ -1828,7 +1828,7 @@
     },
     {
       "start": 1565.48,
-      "end": 1566.5,
+      "end": 1566.39,
       "zh": "我本来就不是。",
       "pinyin": "Wǒ běnlái jiù búshì.",
       "ko": "원래 아니었습니다.",
@@ -2196,7 +2196,7 @@
     },
     {
       "start": 1816.84,
-      "end": 1820.5,
+      "end": 1820.45,
       "zh": "总之我告诉你，别去科学边界。",
       "pinyin": "Zǒngzhī wǒ gàosu nǐ, bié qù Kēxué Biānjiè.",
       "ko": "어쨌든 당신에게 경고하는데, '과학 경계'에는 가지 마세요.",
@@ -2252,7 +2252,7 @@
     },
     {
       "start": 1849.5,
-      "end": 1851.0,
+      "end": 1850.95,
       "zh": "都检查好了吧？",
       "pinyin": "Dōu jiǎnchá hǎole ba?",
       "ko": "검사는 다 끝났지?",
@@ -2308,7 +2308,7 @@
     },
     {
       "start": 1911.4,
-      "end": 1919.12,
+      "end": 1919.07,
       "zh": "良湘加速器实验基地。这些是杨冬今天会拿到的实验数据。",
       "pinyin": "Liángxiāng jiāsùqì shíyàn jīdì. Zhèxiē shì Yáng Dōng jīntiān huì nádào de shíyàn shùjù.",
       "ko": "량샹 가속기 실험 기지예요. 이것들은 양둥이 오늘 받게 될 실험 데이터입니다.",
@@ -2324,7 +2324,7 @@
     },
     {
       "start": 1962.56,
-      "end": 1964.88,
+      "end": 1964.83,
       "zh": "测量结果准确吗？",
       "pinyin": "Cèliáng jiéguǒ zhǔnquè ma?",
       "ko": "측정 결과가 정확합니까?",
@@ -2340,7 +2340,7 @@
     },
     {
       "start": 1989.28,
-      "end": 2001.52,
+      "end": 2001.47,
       "zh": "没有测试结果，不准确，可你之前就拿到了。你到底是谁？你怎么拿到这些结果的？",
       "pinyin": "Méiyǒu cèshì jiéguǒ, bù zhǔnquè, kě nǐ zhīqián jiù nádào le. Nǐ dàodǐ shì shéi? Nǐ zěnme nádào zhèxiē jiéguǒ de?",
       "ko": "테스트 결과도 없고 정확하지도 않은데, 당신은 이미 가지고 있었군요. 도대체 당신은 누구죠? 어떻게 이 결과들을 얻은 겁니까?",
@@ -2556,7 +2556,7 @@
     },
     {
       "start": 2180.08,
-      "end": 2184.0,
+      "end": 2183.85,
       "zh": "他最近发表了一篇论文，上面提到过纳米飞刃。",
       "pinyin": "Tā zuìjìn fābiǎole yì piān lùnwén, shàngmiàn tídào guò nàmǐ fēirèn.",
       "ko": "최근에 논문을 한 편 발표했는데, 거기서 '나노 플라잉 블레이드'를 언급했더군요.",
@@ -2612,7 +2612,7 @@
     },
     {
       "start": 2227.64,
-      "end": 2232.4,
+      "end": 2232.35,
       "zh": "♪Everything is different though♪",
       "pinyin": "♪Everything is different though♪",
       "ko": "♪모든 것이 달라졌지만♪",
