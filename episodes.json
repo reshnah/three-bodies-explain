@@ -7,7 +7,7 @@
       "title": "제1화: 자살자 명단에 충격받은 왕먀오",
       "duration": 2623,
       "notes": "data/ep01.json",
-      "total_lines": 347
+      "total_lines": 344
     },
     {
       "ep": 2,
@@ -79,7 +79,7 @@
       "title": "제10화: 하방지에서 바이무린을 만난 예원제",
       "duration": 2773,
       "notes": "data/ep10.json",
-      "total_lines": 251
+      "total_lines": 250
     },
     {
       "ep": 11,
@@ -183,7 +183,7 @@
       "title": "제23화: ETO 내 강림파를 숙청하는 예원제",
       "duration": 2843,
       "notes": "data/ep23.json",
-      "total_lines": 189
+      "total_lines": 188
     },
     {
       "ep": 24,

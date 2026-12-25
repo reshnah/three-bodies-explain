@@ -70,7 +70,7 @@
       "start": 57.3,
       "end": 58.8,
       "zh": "每一张都是汪淼拍的。",
-      "pinyin": "měi yì zhāng dōu shì Wāng Miǎo pāi de.",
+      "pinyin": "Měi yì zhāng dōu shì Wāng Miǎo pāi de.",
       "ko": "한 장 한 장 다 왕먀오가 찍은 거야.",
       "note": "단어: 每一张(měi yì zhāng, 매 장마다)\n문법: 每 + 양사 + 都 (모두 ~하다)"
     },
@@ -78,7 +78,7 @@
       "start": 59.1,
       "end": 60.6,
       "zh": "每一张上都有。",
-      "pinyin": "měi yì zhāng shàng dōu yǒu.",
+      "pinyin": "Měi yì zhāng shàng dōu yǒu.",
       "ko": "매 장마다 다 있어.",
       "note": "단어: 上(shàng, 위/표면)\n문법: ~上 (표면 위에 있다는 위치 표현)"
     },
@@ -150,7 +150,7 @@
       "start": 527.88,
       "end": 529.96,
       "zh": "你是说，像照片里的那些？",
-      "pinyin": "nǐ shì shuō, xiàng zhào piàn lǐ de nà xiē?",
+      "pinyin": "Nǐ shì shuō, xiàng zhàopiàn lǐ de nàxiē?",
       "ko": "당신 말은, 사진 속의 그것들처럼?",
       "note": "문법: 像 A 一样(A와 같다/비슷하다)\n회화: 사진 속의 그것과 비슷해. (像照片里的那个一样。)"
     },
@@ -158,7 +158,7 @@
       "start": 529.96,
       "end": 531.0,
       "zh": "是打印出来的吗？",
-      "pinyin": "shì dǎ yìn chū lái de ma?",
+      "pinyin": "Shì dǎyìn chūlái de ma?",
       "ko": "프린트된 건가요?",
       "note": "단어: 打印(dǎyìn, 인쇄하다/프린트하다)\n문법: ~出来的(동사 뒤에 붙어 결과가 밖으로 나타남)"
     },
@@ -166,7 +166,7 @@
       "start": 531.0,
       "end": 532.48,
       "zh": "不是打印出来的。",
-      "pinyin": "bú shì dǎ yìn chū lái de.",
+      "pinyin": "Búshì dǎyìn chūlái de.",
       "ko": "프린트된 게 아니에요.",
       "note": "문법: 不是~的 (과거의 사실을 강조할 때 사용)"
     },
@@ -174,7 +174,7 @@
       "start": 532.48,
       "end": 534.0,
       "zh": "怎么形成的，还没确定。",
-      "pinyin": "zěn me xíng chéng de, hái méi què dìng.",
+      "pinyin": "Zěnme xíngchéng de, hái méi quèdìng.",
       "ko": "어떻게 형성된 건지, 아직 확인되지 않았어요.",
       "note": "단어: 形成(xíngchéng, 형성되다), 确定(quèdìng, 확정하다/확인하다)\n회화: 아직 확실하지 않아. (还没确定。)"
     },
@@ -182,7 +182,7 @@
       "start": 534.0,
       "end": 535.6,
       "zh": "照片上，也只是初步的形态。",
-      "pinyin": "zhào piàn shàng, yě zhǐ shì chū bù de xíng tài.",
+      "pinyin": "Zhàopiàn shàng, yě zhǐshì chūbù de xíngtài.",
       "ko": "사진상으로는, 단지 초기 형태일 뿐이에요.",
       "note": "단어: 初步(chūbù, 초보적인/초기의), 形态(xíngtài, 형태)\n회화: 이건 초기 단계야. (这是初步阶段。)"
     },
@@ -206,7 +206,7 @@
       "start": 539.24,
       "end": 540.4,
       "zh": "你刚才说那个什么，什么什么定量的变量，就那个那个姓薛的，他非得放只猫吗？",
-      "pinyin": "nǐ gāng cái shuō nà gè shén me, shén me shén me dìng liàng de biàn liàng, jiù nà gè nà gè xìng Xuē de, tā fēi děi fàng zhī māo ma?",
+      "pinyin": "Nǐ gāngcái shuō nàgè shénme, shénme shénme dìngliàng de biànliàng, jiù nàgè nàgè xìng Xuē de, tā fēiděi fàng zhī māo ma?",
       "ko": "아까 말한 그 정량 변수인가 뭔가, 그 薛(설) 씨 성 가진 사람, 꼭 고양이를 넣어야만 했나요?",
       "note": "단어: 变量(biànliàng, 변수), 姓(xìng, 성씨)\n문법: 非得(fēiděi, 꼭 ~해야만 한다)"
     },
@@ -214,7 +214,7 @@
       "start": 540.4,
       "end": 543.16,
       "zh": "就不能放只兔子，或者是小松鼠什么的？",
-      "pinyin": "jiù bù néng fàng zhī tù zi, huò zhě shì xiǎo sōng shǔ shén me de?",
+      "pinyin": "Jiù bùnéng fàng zhī tùzi, huòzhě shì xiǎo sōngshǔ shénme de?",
       "ko": "토끼나 작은 다람쥐 같은 걸 넣으면 안 되나요?",
       "note": "단어: 兔子(tùzi, 토끼), 松鼠(sōngshǔ, 다람쥐)\n문법: ~什么的 (~같은 것들)"
     },
@@ -222,7 +222,7 @@
       "start": 543.16,
       "end": 544.56,
       "zh": "你看我来什么地方了？",
-      "pinyin": "nǐ kàn wǒ lái shén me dì fāng le?",
+      "pinyin": "Nǐ kàn wǒ lái shénme dìfāng le?",
       "ko": "내가 어디에 왔는지 봐요.",
       "note": "문법: ~了 (상태의 변화나 동작의 완료)\n회화: 어디야? (在哪儿？)"
     },
@@ -270,7 +270,7 @@
       "start": 552.16,
       "end": 553.68,
       "zh": "我今天叫你来，就是想让你好好看看，和研究一下叶文洁的档案。",
-      "pinyin": "wǒ jīn tiān jiào nǐ lái, jiù shì xiǎng ràng nǐ hǎo hǎo kàn kan, hé yán jiū yí xià Yè Wénjié de dàng àn.",
+      "pinyin": "Wǒ jīntiān jiào nǐ lái, jiùshì xiǎng ràng nǐ hǎohǎo kànkan, hé yánjiū yíxià Yè Wénjié de dàng'àn.",
       "ko": "오늘 당신을 부른 건, 예원지에의 기록을 잘 살펴보고 연구해달라는 거예요.",
       "note": "단어: 研究(yánjiū, 연구하다), 档案(dàng'àn, 기록/파일)\n문법: 让 A + 동사 (A에게 ~하게 하다)"
     },
@@ -278,7 +278,7 @@
       "start": 553.68,
       "end": 555.2,
       "zh": "好啊，叶老师当然在那儿。",
-      "pinyin": "hǎo a, Yè lǎo shī dāng rán zài nàr.",
+      "pinyin": "Hǎo a, Yè lǎoshī dāngrán zài nàr.",
       "ko": "좋아요, 예 선생님은 당연히 거기 계시겠죠.",
       "note": "단어: 当然(dāngrán, 당연히)\n회화: 당연하지! (当然了！)"
     },
@@ -294,7 +294,7 @@
       "start": 556.72,
       "end": 558.24,
       "zh": "就那个后裔射日下面。",
-      "pinyin": "jiù nà gè hòu yì shè rì xià miàn.",
+      "pinyin": "Jiù nàgè Hòuyì shè rì xiàmiàn.",
       "ko": "저기 '후예사일(후예가 태양을 쏘다)' 그림 아래요.",
       "note": "단어: 后裔(hòuyì, 후예), 射日(shèrì, 태양을 쏘다)\n회화: 아래에 있어. (在下面。)"
     },
@@ -302,7 +302,7 @@
       "start": 558.24,
       "end": 559.76,
       "zh": "第一颗太阳下面。",
-      "pinyin": "dì yī kē tài yáng xià miàn.",
+      "pinyin": "Dì yī kē tàiyáng xiàmiàn.",
       "ko": "첫 번째 태양 아래요.",
       "note": "단어: 太阳(tàiyáng, 태양)\n회화: 태양 아래야. (在太阳下面。)"
     },
@@ -310,7 +310,7 @@
       "start": 559.76,
       "end": 561.28,
       "zh": "我这儿井井有条的。",
-      "pinyin": "wǒ zhèr jǐng jǐng yǒu tiáo de.",
+      "pinyin": "Wǒ zhèr jǐngjǐngyǒutiáo de.",
       "ko": "제 여기는 아주 질서 정연하죠.",
       "note": "단어: 井井有条(jǐngjǐngyǒutiáo, 질서 정연하다)\n회화: 깔끔해. (很整齐。)"
     },
@@ -334,7 +334,7 @@
       "start": 564.32,
       "end": 565.84,
       "zh": "你边看我边给你念点资料。",
-      "pinyin": "nǐ biān kàn wǒ biān gěi nǐ niàn diǎn zī liào.",
+      "pinyin": "Nǐ biān kàn wǒ biān gěi nǐ niàn diǎn zīliào.",
       "ko": "보면서 제가 자료를 좀 읽어줄게요.",
       "note": "문법: 一边~一边~ (동시에 두 가지 동작을 함)\n회화: 같이 보자. (一起看吧。)"
     },
@@ -342,7 +342,7 @@
       "start": 565.84,
       "end": 567.36,
       "zh": "叶文洁她爸爸，是大科学家。",
-      "pinyin": "Yè Wénjié tā bà ba, shì dà kē xué jiā.",
+      "pinyin": "Yè Wénjié tā bàba, shì dà kēxuéjiā.",
       "ko": "예원지에의 아버지는 대과학자였어요.",
       "note": "단어: 科学家(kēxuéjiā, 과학자)\n회화: 그는 과학자야. (他是科学家。)"
     },
@@ -350,7 +350,7 @@
       "start": 567.36,
       "end": 568.88,
       "zh": "反革命大科学家。",
-      "pinyin": "fǎn gé mìng dà kē xué jiā.",
+      "pinyin": "Fǎngémìng dà kēxuéjiā.",
       "ko": "반혁명 대과학자였죠.",
       "note": "단어: 反革命(fǎngémìng, 반혁명)\n회화: 그는 반혁명 분자야. (他是反革命。)"
     },
@@ -358,7 +358,7 @@
       "start": 568.88,
       "end": 570.4,
       "zh": "当然现在已经平反了。",
-      "pinyin": "dāng rán xiàn zài yǐ jīng píng fǎn le.",
+      "pinyin": "Dāngrán xiànzài yǐjīng píngfǎn le.",
       "ko": "물론 지금은 이미 복권되었지만요.",
       "note": "단어: 平反(píngfǎn, 복권되다/누명을 벗다)\n회화: 누명을 벗었어. (平反了。)"
     },
@@ -374,7 +374,7 @@
       "start": 571.92,
       "end": 573.44,
       "zh": "你知道点他的，是谁吗？",
-      "pinyin": "nǐ zhī dào diǎn tā de, shì shuí ma?",
+      "pinyin": "Nǐ zhīdào diǎn tā de, shì shuí ma?",
       "ko": "그에 대해 좀 아는 게 있나요, 누구인지?",
       "note": "단어: 知道(zhīdào, 알다)\n회화: 그 사람 알아? (认识他吗？)"
     },
@@ -414,7 +414,7 @@
       "start": 579.52,
       "end": 581.04,
       "zh": "这还不算什么。",
-      "pinyin": "zhè hái bú suàn shén me.",
+      "pinyin": "Zhè hái búsuàn shénme.",
       "ko": "이건 아무것도 아니에요.",
       "note": "문법: 不算什么(아무것도 아니다/별일 아니다)\n회화: 별일 아니야. (不算什么。)"
     },
@@ -422,7 +422,7 @@
       "start": 581.04,
       "end": 582.56,
       "zh": "真正，让他完蛋的，知道是谁吗？",
-      "pinyin": "zhēn zhèng, ràng tā wán dàn de, zhī dào shì shuí ma?",
+      "pinyin": "Zhēnzhèng, ràng tā wándàn de, zhīdào shì shuí ma?",
       "ko": "진짜로, 그를 망하게 한 사람이 누군지 아나요?",
       "note": "단어: 完蛋(wándàn, 망하다/끝장나다)\n회화: 끝장났어. (完蛋了。)"
     },
@@ -438,7 +438,7 @@
       "start": 584.08,
       "end": 585.6,
       "zh": "啊，不是那个少林寺啊，姓邵，名林。",
-      "pinyin": "a, bú shì nà gè Shào Lín Sì a, xìng Shào, míng Lín.",
+      "pinyin": "A, búshì nàgè Shàolín Sì a, xìng Shào, míng Lín.",
       "ko": "아, 그 소림사가 아니라, 성은 샤오(邵), 이름은 린(林)이에요.",
       "note": "단어: 姓(xìng, 성), 名(míng, 이름)\n회화: 성이 뭐야? (姓什么？)"
     },
@@ -454,7 +454,7 @@
       "start": 587.12,
       "end": 588.64,
       "zh": "哎哟，我也在想啊，当时这叶文洁是什么心情？",
-      "pinyin": "āi yō, wǒ yě zài xiǎng a, dāng shí zhè Yè Wénjié shì shén me xīn qíng?",
+      "pinyin": "Āiyō, wǒ yě zài xiǎng a, dāngshí zhè Yè Wénjié shì shénme xīnqíng?",
       "ko": "아이고, 저도 생각 중이에요, 당시 예원지에는 어떤 심정이었을까요?",
       "note": "단어: 心情(xīnqíng, 심정/기분)\n회화: 기분이 어때? (心情怎么样？)"
     },
@@ -470,7 +470,7 @@
       "start": 590.16,
       "end": 591.68,
       "zh": "叶文洁的妹妹，叶文雪，亲自带著运动领头的人，把自己的父亲带走，去对他论文中体现的思想内容进行问询。",
-      "pinyin": "Yè Wénjié de mèi mei, Yè Wénxuě, qīn zì dài zhe yùn dòng lǐng tóu de rén, bǎ zì jǐ de fù qīn dài zǒu, qù duì tā lùn wén zhōng tǐ xiàn de sī xiǎng nèi róng jìn xíng wèn xún.",
+      "pinyin": "Yè Wénjié de mèimei, Yè Wénxuě, qīnzì dàizhe yùndòng lǐngtóu de rén, bǎ zìjǐ de fùqīn dàizǒu, qù duì tā lùnwén zhōng tǐxiàn de sīxiǎng nèiróng jìnxíng wènxún.",
       "ko": "예원지에의 여동생 예원쉐는, 직접 운동 지도자들을 데리고, 자기 아버지를 데려가, 그의 논문에 나타난 사상 내용에 대해 심문하게 했어요.",
       "note": "단어: 亲自(qīnzì, 직접), 论文(lùnwén, 논문), 思想(sīxiǎng, 사상)\n문법: 把 + 목적어 + 동사"
     },
@@ -478,7 +478,7 @@
       "start": 591.68,
       "end": 593.2,
       "zh": "问询的关键阶段，叶哲泰的老婆邵林也出现了。",
-      "pinyin": "wèn xún de guān jiàn jiē duàn, Yè Zhétài de lǎo pó Shào Lín yě chū xiàn le.",
+      "pinyin": "Wènxún de guānjiàn jiēduàn, Yè Zhétài de lǎopó Shào Lín yě chūxiàn le.",
       "ko": "심문의 결정적인 단계에서, 예저타이의 아내 샤오린도 나타났죠.",
       "note": "단어: 关键(guānjiàn, 결정적인/핵심적인), 阶段(jiēduàn, 단계)\n회화: 핵심 단계야. (关键阶段。)"
     },
@@ -486,7 +486,7 @@
       "start": 593.2,
       "end": 594.72,
       "zh": "和叶文雪一起，跟叶哲泰划清界限。",
-      "pinyin": "hé Yè Wénxuě yì qǐ, gēn Yè Zhétài huá qīng jiè xiàn.",
+      "pinyin": "Hé Yè Wénxuě yìqǐ, gēn Yè Zhétài huáqīngjièxiàn.",
       "ko": "예원쉐와 함께, 예저타이와 선을 그었어요.",
       "note": "단어: 划清界限(huáqīngjièxiàn, 선을 긋다/관계를 끊다)\n회화: 관계를 끊어. (划清界限。)"
     },
@@ -494,7 +494,7 @@
       "start": 594.72,
       "end": 596.24,
       "zh": "这对叶哲泰造成了莫大的精神打击。",
-      "pinyin": "zhè duì Yè Zhétài zào chéng le mò dà de jīng shén dǎ jī.",
+      "pinyin": "Zhè duì Yè Zhétài zàochéng le mòdà de jīngshén dǎjī.",
       "ko": "이것은 예저타이에게 엄청난 정신적 타격을 주었죠.",
       "note": "단어: 造成(zàochéng, 초래하다), 精神打击(jīngshéndǎjī, 정신적 타격)\n회화: 큰 타격이야. (很大的打击。)"
     },
@@ -622,7 +622,7 @@
       "start": 1012.08,
       "end": 1013.0,
       "zh": "一个人顶十个人。",
-      "pinyin": "Yí gè rén dǐng shí gè rén.",
+      "pinyin": "Yígè rén dǐng shí gè rén.",
       "ko": "한 명이 열 명 몫을 하죠.",
       "note": "단어: 顶(dǐng, ~의 몫을 하다/대신하다)\n회화: 능력이 아주 뛰어난 사람을 칭찬할 때 써요."
     },
@@ -630,7 +630,7 @@
       "start": 1014.04,
       "end": 1015.36,
       "zh": "什么叫“人都到齐了”？",
-      "pinyin": "Shénme jiào “rén dōu dàoqí le”?",
+      "pinyin": "Shénme jiào \"rén dōu dàoqí le\"?",
       "ko": "무슨 '다 모였다'는 거죠?",
       "note": "문법: 什么叫(shénme jiào, 무슨 뜻인가요/왜 ~인가요)\n회화: 상대방의 말에 의문이 생길 때 쓰는 표현이에요."
     },
@@ -974,7 +974,7 @@
       "start": 1508.36,
       "end": 1508.72,
       "zh": "他……",
-      "pinyin": "tā...",
+      "pinyin": "tā. . .",
       "ko": "그는...",
       "note": "단어: 他(tā, 그)\n문법: 주어\n회화: 他..."
     },
@@ -1294,7 +1294,7 @@
       "start": 1740.68,
       "end": 1742.24,
       "zh": "这最多是两个人的活。",
-      "pinyin": "zhè zuìduō shì liǎng gè rén de huó.",
+      "pinyin": "Zhè zuìduō shì liǎng gè rén de huó.",
       "ko": "이건 기껏해야 두 사람 몫의 일이에요.",
       "note": "단어: 最多(zuìduō, 기껏해야/최대), 活(huó, 일)\n문법: A是B: A는 B이다\n회화: 两个人的活: 두 사람 몫의 일"
     },

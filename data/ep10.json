@@ -6,7 +6,7 @@
     "short_title": "제10화: 하방지에서 바이무린을 만난 예원제",
     "duration": 2773,
     "level": "TSC 3급 초급",
-    "total_lines": 251,
+    "total_lines": 250,
     "generated_at": "2026-12-21 14:17:11"
   },
   "items": [
@@ -54,7 +54,7 @@
       "start": 166.2,
       "end": 167.4,
       "zh": "我觉得杨冬的死...",
-      "pinyin": "wǒ juéde yángdōng de sǐ...",
+      "pinyin": "wǒ juéde yángdōng de sǐ. . .",
       "ko": "제 생각에 양둥의 죽음은...",
       "note": "단어: 觉得(juéde, 생각하다), 死(sǐ, 죽음)"
     },
@@ -236,19 +236,11 @@
     },
     {
       "start": 591.6,
-      "end": 593.68,
+      "end": 595.04,
       "zh": "你为什么那么激动？",
       "pinyin": "nǐ wèishéme nàme jīdòng?",
       "ko": "왜 그렇게 흥분하세요?",
       "note": "단어: 激动(jīdòng, 흥분하다/격앙되다)\n문법: 为什么(wèishéme, 왜)"
-    },
-    {
-      "start": 593.68,
-      "end": 595.04,
-      "zh": "你为什么那么激动",
-      "pinyin": "nǐ wèishéme nàme jīdòng",
-      "ko": "왜 그렇게 흥분하세요",
-      "note": "회화: 别激动(bié jīdòng, 흥분하지 마세요)"
     },
     {
       "start": 595.04,
@@ -606,7 +598,7 @@
       "start": 810.6,
       "end": 813.16,
       "zh": "“物理学从来就没有存在过。”",
-      "pinyin": "“wùlǐxué cónglái jiù méiyǒu cúnzài guò.”",
+      "pinyin": "\"wùlǐxué cónglái jiù méiyǒu cúnzài guò.\"",
       "ko": "“물리학은 애초에 존재한 적이 없다.”",
       "note": "문법: 从来就没(cónglái jiù méi, 애초에 ~한 적이 없다)"
     },
@@ -854,7 +846,7 @@
       "start": 868.88,
       "end": 871.16,
       "zh": "她在接受这份offer之后的三天，",
-      "pinyin": "tā zài jiēshòu zhè fèn offer zhīhòu de sān tiān,",
+      "pinyin": "Tā zài jiēshòu zhè fèn offer zhīhòu de sān tiān,",
       "ko": "그녀가 이 제안을 수락한 지 3일 만에",
       "note": "단어: 接受(jiēshòu, 수락하다/받아들이다)"
     },
@@ -942,7 +934,7 @@
       "start": 894.16,
       "end": 895.72,
       "zh": "在这三天写的。",
-      "pinyin": "zài zhè sān tiān xiě de.",
+      "pinyin": "Zài zhè sān tiān xiě de.",
       "ko": "이 3일 동안 쓴 것 같습니다.",
       "note": ""
     },
@@ -1190,7 +1182,7 @@
       "start": 983.28,
       "end": 985.72,
       "zh": "你听我接着往下讲。",
-      "pinyin": "nǐ tīng wǒ jiēzhe wǎng xià jiǎng.",
+      "pinyin": "Nǐ tīng wǒ jiēzhe wǎng xià jiǎng.",
       "ko": "제 이야기를 계속 들어보세요.",
       "note": "단어: 接着(jiēzhe, 이어서), 往下(wǎng xià, 아래로/계속)"
     },
@@ -1198,7 +1190,7 @@
       "start": 985.72,
       "end": 988.8,
       "zh": "这段时间是杨冬",
-      "pinyin": "zhè duàn shíjiān shì Yáng Dōng",
+      "pinyin": "Zhè duàn shíjiān shì Yáng Dōng",
       "ko": "이 기간은 양둥이",
       "note": "단어: 这段时间(zhè duàn shíjiān, 이 기간)"
     },
@@ -1326,7 +1318,7 @@
       "start": 1043.56,
       "end": 1047.48,
       "zh": "我...我只是...我只是...",
-      "pinyin": "wǒ... wǒ zhǐshì... wǒ zhǐshì...",
+      "pinyin": "wǒ. . . wǒ zhǐshì. . . wǒ zhǐshì. . .",
       "ko": "저... 저는 그냥... 저는 그냥...",
       "note": "단어: 只是(zhǐshì, 단지 ~일 뿐이다)\n회화: 당황하거나 말을 고를 때 쓰는 표현이에요."
     },
@@ -1366,7 +1358,7 @@
       "start": 1058.2,
       "end": 1059.92,
       "zh": "别站在他那边。",
-      "pinyin": "bié zhàn zài tā nà biān.",
+      "pinyin": "Bié zhàn zài tā nà biān.",
       "ko": "그 사람 편들지 마세요.",
       "note": "단어: 站(zhàn, 서다), 那边(nà biān, 저쪽/그쪽)\n문법: 别 + 동사: ~하지 마세요"
     },
@@ -1414,7 +1406,7 @@
       "start": 1079.2,
       "end": 1082.04,
       "zh": "汪淼和史强都提到，",
-      "pinyin": "wāng miǎo hé shǐ qiáng dōu tídào,",
+      "pinyin": "Wāng Miǎo hé Shǐ Qiáng dōu tídào,",
       "ko": "왕먀오와 스창 모두 언급하길,",
       "note": "단어: 提到(tídào, 언급하다)"
     },
@@ -1646,7 +1638,7 @@
       "start": 1254.0,
       "end": 1256.4,
       "zh": "超能轻薄本，认准Intel Evo标。",
-      "pinyin": "chāo néng qīngbó běn, rèn zhǔn Intel Evo biāo.",
+      "pinyin": "Chāonéng qīngbó běn, rèn zhǔn Intel Evo biāo.",
       "ko": "초강력 슬림 노트북, Intel Evo 마크를 확인하세요.",
       "note": "단어: 超能(chāo néng, 초강력), 轻薄本(qīngbó běn, 슬림 노트북), 认准(rèn zhǔn, 확인하다/인정하다)"
     },
@@ -1758,7 +1750,7 @@
       "start": 1583.12,
       "end": 1585.4,
       "zh": "比这树老得多的树，多的是。",
-      "pinyin": "bǐ zhè shù lǎo de duō de shù, duō de shì.",
+      "pinyin": "Bǐ zhè shù lǎo de duō de shù, duō de shì.",
       "ko": "이 나무보다 훨씬 더 오래된 나무도 아주 많아요.",
       "note": "문법: A + 比 + B + 형용사: A가 B보다 ~하다\n회화: 多的是: 아주 많다"
     },

@@ -78,7 +78,7 @@
       "start": 83.44,
       "end": 85.6,
       "zh": "去喝点水，别做作业了。",
-      "pinyin": "qù hē diǎn shuǐ, bié zuò zuòyè le.",
+      "pinyin": "Qù hēdiǎn shuǐ, bié zuò zuòyè le.",
       "ko": "물 좀 마시고, 숙제 그만해.",
       "note": "단어: 喝(hē, 마시다), 作业(zuòyè, 숙제)\n문법: 别(bié, ~하지 마라)"
     },
@@ -390,7 +390,7 @@
       "start": 458.68,
       "end": 459.64,
       "zh": "别拍了，别拍了。",
-      "pinyin": "bié pāi le, bié pāi le.",
+      "pinyin": "Bié pāi le, bié pāi le.",
       "ko": "찍지 마, 찍지 마.",
       "note": "문법: 别 + 동사 (하지 마라)"
     },
@@ -406,7 +406,7 @@
       "start": 462.92,
       "end": 464.52,
       "zh": "别拍了，别拍了。",
-      "pinyin": "bié pāi le, bié pāi le.",
+      "pinyin": "Bié pāi le, bié pāi le.",
       "ko": "찍지 마, 찍지 마.",
       "note": "회화: 다급하게 거절할 때 씁니다."
     },
@@ -414,7 +414,7 @@
       "start": 464.72,
       "end": 465.6,
       "zh": "别拍了，别拍了。",
-      "pinyin": "bié pāi le, bié pāi le.",
+      "pinyin": "Bié pāi le, bié pāi le.",
       "ko": "찍지 마, 찍지 마.",
       "note": "단어: 别(bié, ~하지 마라)"
     },
@@ -422,7 +422,7 @@
       "start": 473.2,
       "end": 474.08,
       "zh": "别拍了，别拍了。",
-      "pinyin": "bié pāi le, bié pāi le.",
+      "pinyin": "Bié pāi le, bié pāi le.",
       "ko": "찍지 마, 찍지 마.",
       "note": "회화: 반복해서 말하면 더 강한 거절의 의미가 됩니다."
     },
@@ -590,7 +590,7 @@
       "start": 585.64,
       "end": 587.24,
       "zh": "一脸一惊一乍的呢。",
-      "pinyin": "yìliǎn yì jīng yí zhà de ne.",
+      "pinyin": "Yìliǎn yìjīngyìzhà de ne.",
       "ko": "표정이 왜 그렇게 놀라.",
       "note": "단어: 一惊一乍(yìjīngyízhà, 깜짝 놀라다)"
     },
@@ -934,7 +934,7 @@
       "start": 1257.0,
       "end": 1258.2,
       "zh": "我问你呢，回答我！",
-      "pinyin": "wǒ wèn nǐ ne, huídá wǒ!",
+      "pinyin": "Wǒ wèn nǐ ne, huídá wǒ!",
       "ko": "물어보잖아, 대답해!",
       "note": "단어: 问(wèn, 묻다), 回答(huídá, 대답하다)"
     },
@@ -1142,7 +1142,7 @@
       "start": 1558.0,
       "end": 1559.96,
       "zh": "我有个同学，叫郑南。",
-      "pinyin": "wǒ yǒu gè tóngxué, jiào zhèng nán.",
+      "pinyin": "Wǒ yǒu gè tóngxué, jiào Zhèng Nán.",
       "ko": "나 동창 중에 정남이라는 친구가 있어.",
       "note": "단어: 同学(tóngxué, 동창/학우)"
     },
@@ -1150,7 +1150,7 @@
       "start": 1606.8,
       "end": 1608.0,
       "zh": "你多出钱的印象，",
-      "pinyin": "nǐ duō chū qián de yìnxiàng,",
+      "pinyin": "Nǐ duō chūqián de yìnxiàng,",
       "ko": "네가 돈을 더 냈다는 인상,",
       "note": "단어: 印象(yìnxiàng, 인상)"
     },
@@ -1174,7 +1174,7 @@
       "start": 1676.92,
       "end": 1678.12,
       "zh": "但它没什么大碍。",
-      "pinyin": "dàn tā méi shénme dà ài.",
+      "pinyin": "Dàn tā méishénme dà'ài.",
       "ko": "하지만 큰 문제는 아니에요.",
       "note": "단어: 大碍(dà'ài, 큰 지장/문제)\n문법: 没什么(méishénme, 별거 아니다/문제없다)"
     },
@@ -1206,7 +1206,7 @@
       "start": 1706.72,
       "end": 1714.96,
       "zh": "如果我说我看到的是一串数字呢？3.1415926？我没开玩笑。",
-      "pinyin": "rúguǒ wǒ shuō wǒ kàndào de shì yí chuàn shùzì ne? 3.1415926? wǒ méi kāiwánxiào.",
+      "pinyin": "rúguǒ wǒ shuō wǒ kàndào de shì yí chuàn shùzì ne? 3. 1415926? wǒ méi kāiwánxiào.",
       "ko": "만약 제가 보는 게 숫자라면요? 3.1415926이요? 농담하는 거 아니에요.",
       "note": "단어: 一串(yíchuàn, 한 줄/꾸러미), 数字(shùzì, 숫자)\n문법: 如果~呢? (만약 ~라면 어떨까요?)"
     },
@@ -1294,7 +1294,7 @@
       "start": 1828.96,
       "end": 1834.4,
       "zh": "那如果是一串数字呢？3.1415926？我没跟你开玩笑。",
-      "pinyin": "nà rúguǒ shì yí chuàn shùzì ne? 3.1415926? wǒ méi gēn nǐ kāiwánxiào.",
+      "pinyin": "nà rúguǒ shì yí chuàn shùzì ne? 3. 1415926? wǒ méi gēn nǐ kāiwánxiào.",
       "ko": "그럼 숫자 줄이라면요? 3.1415926이요? 농담하는 거 아니에요.",
       "note": "단어: 开玩笑(kāiwánxiào, 농담하다)\n문법: 如果~呢? (만약 ~라면 어떨까요?)"
     },
@@ -1494,7 +1494,7 @@
       "start": 2149.2,
       "end": 2151.12,
       "zh": "我问过各行各业的专家。",
-      "pinyin": "Wǒ wèn guò gè háng gè yè de zhuānjiā.",
+      "pinyin": "Wǒ wèn guò gèhánggèyè de zhuānjiā.",
       "ko": "각계각층의 전문가들에게 물어봤습니다.",
       "note": "단어: 专家(zhuānjiā, 전문가)\n문법: 동사 + 过 (경험을 나타냄)"
     },

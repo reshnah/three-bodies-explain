@@ -542,7 +542,7 @@
       "start": 424.0,
       "end": 426.0,
       "zh": "24,000 kilometers",
-      "pinyin": "24,000 kilometers",
+      "pinyin": "24, 000 kilometers",
       "ko": "2만 4천 킬로미터 상공의",
       "note": "회화: 英语 (영어)"
     },
@@ -1254,7 +1254,7 @@
       "start": 703.2,
       "end": 704.6,
       "zh": "帮助卫星……",
-      "pinyin": "Bāngzhù wèixīng...",
+      "pinyin": "Bāngzhù wèixīng. . .",
       "ko": "위성을 도와...",
       "note": "단어: 帮助(bāngzhù, 돕다)"
     },
@@ -1982,7 +1982,7 @@
       "start": 1190.72,
       "end": 1197.0,
       "zh": "到目前为止，没有发现他们跟什么所谓的“主”联系。",
-      "pinyin": "Dào mùqián wéizhǐ, méiyǒu fāxiàn tāmen gēn shénme suǒwèi de “Zhǔ” liánxì.",
+      "pinyin": "Dào mùqián wéizhǐ, méiyǒu fāxiàn tāmen gēn shénme suǒwèi de \"Zhǔ\" liánxì.",
       "ko": "현재까지 그들이 소위 '주'와 연락했다는 증거는 발견되지 않았습니다.",
       "note": "단어: 目前(mùqián, 현재), 所谓(suǒwèi, 소위/이른바)\n문법: 到目前为止 (현재까지)\n회화: 目前为止 (지금까지는)"
     },
@@ -2014,7 +2014,7 @@
       "start": 1206.04,
       "end": 1211.76,
       "zh": "我也怀疑这个人跟三体组织有联系，在他们的组织里，他们尊称这个人为“统帅”。",
-      "pinyin": "Wǒ yě huáiyí zhège rén gēn Sāntǐ zǔzhī yǒu liánxì, zài tāmen de zǔzhī lǐ, tāmen zūnchēng zhège rén wèi “Tǒngshuài”.",
+      "pinyin": "Wǒ yě huáiyí zhège rén gēn Sāntǐ zǔzhī yǒu liánxì, zài tāmen de zǔzhī lǐ, tāmen zūnchēng zhège rén wèi \"Tǒngshuài\".",
       "ko": "저도 이 사람이 삼체 조직과 관련이 있다고 의심합니다. 그들의 조직 안에서 그들은 이 사람을 '통솔자'라고 존칭합니다.",
       "note": "단어: 怀疑(huáiyí, 의심하다), 尊称(zūnchēng, 존칭하다), 统帅(tǒngshuài, 통솔자/사령관)\n문법: 尊称 A 为 B (A를 B라고 존칭하다)\n회화: 怀疑他 (그를 의심하다)"
     },
@@ -2318,7 +2318,7 @@
       "start": 1475.6,
       "end": 1476.88,
       "zh": "交接完，我来接你。",
-      "pinyin": "jiāo jiē wán, wǒ lái jiē nǐ.",
+      "pinyin": "Jiāojiē wán, wǒ lái jiē nǐ.",
       "ko": "인수인계 끝나면 제가 데리러 갈게요.",
       "note": "문법: ~完(다 끝내다)\n단어: 交接(jiāojiē, 인수인계), 接(jiē, 마중 나가다)"
     },
@@ -2326,7 +2326,7 @@
       "start": 1477.24,
       "end": 1479.12,
       "zh": "明天十点怎么样？",
-      "pinyin": "míng tiān shí diǎn zěn me yàng?",
+      "pinyin": "Míngtiān shí diǎn zěnmeyàng?",
       "ko": "내일 10시는 어때요?",
       "note": "문법: ~怎么样?(~은 어때요?)"
     },
@@ -2350,7 +2350,7 @@
       "start": 1481.48,
       "end": 1482.56,
       "zh": "交接完，我来接你。",
-      "pinyin": "jiāo jiē wán, wǒ lái jiē nǐ.",
+      "pinyin": "Jiāojiē wán, wǒ lái jiē nǐ.",
       "ko": "인수인계 끝나면 제가 데리러 갈게요.",
       "note": "회화: 상대방을 데리러 가겠다고 할 때 쓰는 표현"
     },
@@ -2398,7 +2398,7 @@
       "start": 1510.08,
       "end": 1511.0,
       "zh": "我请你喝咖啡。",
-      "pinyin": "wǒ qǐng nǐ hē kā fēi.",
+      "pinyin": "Wǒ qǐng nǐ hē kāfēi.",
       "ko": "제가 커피 살게요.",
       "note": "단어: 请(qǐng, 대접하다/사다), 咖啡(kāfēi, 커피)"
     },
@@ -2406,7 +2406,7 @@
       "start": 1511.36,
       "end": 1512.24,
       "zh": "我不爱喝咖啡。",
-      "pinyin": "wǒ bú ài hē kā fēi.",
+      "pinyin": "Wǒ bú ài hē kāfēi.",
       "ko": "전 커피 안 좋아해요.",
       "note": "단어: 爱(ài, 좋아하다/사랑하다)"
     },

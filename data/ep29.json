@@ -230,7 +230,7 @@
       "start": 359.92,
       "end": 363.12,
       "zh": "我们命名这次行动为“古筝行动”。",
-      "pinyin": "wǒmen mìngmíng zhè cì xíngdòng wèi “gǔzhēng xíngdòng”.",
+      "pinyin": "wǒmen mìngmíng zhè cì xíngdòng wèi \"gǔzhēng xíngdòng\".",
       "ko": "이번 작전을 '고쟁 작전'으로 명명합니다.",
       "note": "단어: 命名(mìngmíng, 명명하다), 古筝(gǔzhēng, 고쟁/악기)\n문법: ~为 (~라고 하다)\n회화: 작전명 (行动名称)"
     },
@@ -238,7 +238,7 @@
       "start": 367.8,
       "end": 371.88,
       "zh": "我宣布，“古筝行动”正式开始。",
-      "pinyin": "wǒ xuānbù, “gǔzhēng xíngdòng” zhèngshì kāishǐ.",
+      "pinyin": "wǒ xuānbù, \"gǔzhēng xíngdòng\" zhèngshì kāishǐ.",
       "ko": "선포합니다, '고쟁 작전'을 공식적으로 시작합니다.",
       "note": "단어: 宣布(xuānbù, 선포하다), 正式(zhèngshì, 공식적인)\n문법: 开始(kāishǐ, 시작하다)\n회화: 시작합니다! (开始!)"
     },
@@ -294,7 +294,7 @@
       "start": 444.44,
       "end": 446.68,
       "zh": "我的搭档说这给你。",
-      "pinyin": "wǒ de dādàng shuō zhè gěi nǐ.",
+      "pinyin": "Wǒ de dādàng shuō zhè gěi nǐ.",
       "ko": "제 파트너가 이거 당신 주라고 하더군요.",
       "note": "단어: 搭档(dādàng, 파트너), 给(gěi, 주다)\n문법: ~说 (~라고 말하다)\n회화: 이거 당신 거예요 (这是给你的)"
     },
@@ -342,7 +342,7 @@
       "start": 471.0,
       "end": 473.84,
       "zh": "这几天，我有一个问题。",
-      "pinyin": "zhè jǐ tiān, wǒ yǒu yí gè wèntí.",
+      "pinyin": "Zhè jǐ tiān, wǒ yǒu yígè wèntí.",
       "ko": "요즘 며칠간, 질문이 하나 있습니다.",
       "note": "단어: 几天(jǐ tiān, 며칠), 问题(wèntí, 문제/질문)\n문법: 有(yǒu, 있다)\n회화: 질문 있어요 (有问题)"
     },
@@ -358,7 +358,7 @@
       "start": 477.64,
       "end": 479.36,
       "zh": "Judgment Day号上的船员...",
-      "pinyin": "Judgment Day hào shàng de chuányuán...",
+      "pinyin": "Judgment Day hào shàng de chuányuán. . .",
       "ko": "저지먼트 데이호의 선원들은...",
       "note": "단어: 船员(chuányuán, 선원)\n회화: 선원들 (船员们)"
     },
@@ -478,7 +478,7 @@
       "start": 510.16,
       "end": 511.36,
       "zh": "然后...",
-      "pinyin": "ránhòu...",
+      "pinyin": "ránhòu. . .",
       "ko": "그다음...",
       "note": "회화: 그다음 이야기를 이어갈 때 씁니다."
     },
@@ -518,7 +518,7 @@
       "start": 518.16,
       "end": 519.76,
       "zh": "并把他挂在正门上。",
-      "pinyin": "bìng bǎ tā guà zài zhèngmén shàng.",
+      "pinyin": "Bìng bǎ tā guà zài zhèngmén shàng.",
       "ko": "그리고 그를 정문에 매달았습니다.",
       "note": "단어: 挂(guà, 매달다), 正门(zhèngmén, 정문)\n문법: 把+목적어+동사\n회화: 정문에 매달았어요 (挂在正门上)"
     },
@@ -718,7 +718,7 @@
       "start": 1190.92,
       "end": 1195.52,
       "zh": "夜里船上的人得睡觉啊。",
-      "pinyin": "yè lǐ chuán shàng de rén děi shuìjiào a.",
+      "pinyin": "Yèlǐ chuánshàng de rén děi shuìjiào a.",
       "ko": "밤에는 배에 탄 사람들이 잠을 자야 하니까.",
       "note": "- 단어: 夜里(yèlǐ, 밤에), 睡觉(shuìjiào, 자다)\n- 문법: 得(děi): ~해야 한다"
     },
@@ -734,7 +734,7 @@
       "start": 1203.24,
       "end": 1205.4,
       "zh": "也都够了吧，啊？",
-      "pinyin": "yě dōu gòu le ba, a?",
+      "pinyin": "Yě dōu gòu le ba, a?",
       "ko": "다 충분하겠지, 응?",
       "note": "- 단어: 够(gòu, 충분하다)"
     },
@@ -1942,7 +1942,7 @@
       "start": 2643.68,
       "end": 2644.72,
       "zh": "为了这个……",
-      "pinyin": "wèile zhège...",
+      "pinyin": "wèile zhège. . .",
       "ko": "이것을 위해서라면...",
       "note": "- 문법: 为了 (위해서)"
     },
@@ -2014,7 +2014,7 @@
       "start": 2678.32,
       "end": 2680.32,
       "zh": "就像一个饥饿的人，",
-      "pinyin": "jiù xiàng yígè jī'è de rén,",
+      "pinyin": "Jiù xiàng yígè jī'è de rén,",
       "ko": "마치 굶주린 사람처럼",
       "note": "- 문법: 就像 A 一样 (마치 A와 같다)"
     },
@@ -2294,7 +2294,7 @@
       "start": 2774.52,
       "end": 2776.64,
       "zh": "你所说的那种文明，",
-      "pinyin": "nǐ suǒ shuō de nà zhǒng wénmíng,",
+      "pinyin": "Nǐ suǒ shuō de nà zhǒng wénmíng,",
       "ko": "당신이 말한 그런 문명은",
       "note": "- 문법: 所 + 동사 (동사한 것)"
     },
