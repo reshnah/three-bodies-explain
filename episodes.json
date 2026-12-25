@@ -39,7 +39,7 @@
       "title": "제5화: 우주의 깜빡임을 목격한 왕먀오",
       "duration": 3086,
       "notes": "data/ep05.json",
-      "total_lines": 212
+      "total_lines": 143
     },
     {
       "ep": 6,
@@ -71,7 +71,7 @@
       "title": "제9화: 후샤오시를 심문하는 창웨이스",
       "duration": 2614,
       "notes": "data/ep09.json",
-      "total_lines": 163
+      "total_lines": 162
     },
     {
       "ep": 10,

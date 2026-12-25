@@ -6,6 +6,7 @@
 audio/
 batches/
 batches_v2/
+cues_cache/
 gemini_file.json
 playlist.json
 raw_zh.json

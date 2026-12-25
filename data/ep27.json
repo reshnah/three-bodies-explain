@@ -44,7 +44,7 @@
     },
     {
       "start": 145.84,
-      "end": 148.2,
+      "end": 148.15,
       "zh": "关于你父亲的死，其实你母亲没有责任。",
       "pinyin": "Guānyú nǐ fùqīn de sǐ, qíshí nǐ mǔqīn méiyǒu zérèn.",
       "ko": "네 아버지의 죽음에 관해서, 사실 네 어머니는 책임이 없단다.",
@@ -52,7 +52,7 @@
     },
     {
       "start": 148.2,
-      "end": 158.2,
+      "end": 158.15,
       "zh": "当时你父亲这个人嘛，对自己的那些信念的执着啊，有点，有点变态。",
       "pinyin": "Dāngshí nǐ fùqīn zhège rén ma, duì zìjǐ de nàxiē xìnniàn de zhízhuó a, yǒudiǎn, yǒudiǎn biàntài.",
       "ko": "그 당시 네 아버지는 자신의 신념에 대한 집착이 좀, 좀 변태적이었지.",
@@ -148,7 +148,7 @@
     },
     {
       "start": 217.08,
-      "end": 220.64,
+      "end": 220.59,
       "zh": "我已经向包括他们在内的全人类，",
       "pinyin": "Wǒ yǐjīng xiàng bāokuò tāmen zài nèi de quán rénlèi,",
       "ko": "난 이미 그들을 포함한 전 인류에게,",
@@ -172,7 +172,7 @@
     },
     {
       "start": 228.72,
-      "end": 232.36,
+      "end": 232.31,
       "zh": "将宇宙间更高等的文明，",
       "pinyin": "Jiāng yǔzhòu jiān gèng gāoděng de wénmíng,",
       "ko": "우주에서 더 고등한 문명을,",
@@ -180,7 +180,7 @@
     },
     {
       "start": 232.36,
-      "end": 234.76,
+      "end": 234.71,
       "zh": "引入人类世界，",
       "pinyin": "yǐnrù rénlèi shìjiè,",
       "ko": "인류 세계로 끌어들이는 것이,",
@@ -236,7 +236,7 @@
     },
     {
       "start": 261.36,
-      "end": 264.52,
+      "end": 264.47,
       "zh": "回到大学半年后，",
       "pinyin": "Huídào dàxué bànnián hòu,",
       "ko": "대학에 돌아온 지 반년 후,",
@@ -587,8 +587,8 @@
       "note": "회화: 我走了 (가볼게요/가요)"
     },
     {
-      "start": 1110.28,
-      "end": 1112.0,
+      "start": 1112.56,
+      "end": 1112.86,
       "zh": "可是，我羡慕他。",
       "pinyin": "Kěshì, wǒ xiànmù tā.",
       "ko": "하지만, 그가 부러워요.",
@@ -628,55 +628,55 @@
     },
     {
       "start": 1202.6,
-      "end": 1205.0,
+      "end": 1204.08,
       "zh": "三年后的一天，我突然接到了伊文斯寄来的明信片。",
       "pinyin": "Sān nián hòu de yī tiān, wǒ tūrán jiēdào le Yīwénsī jì lái de míngxìnpiàn.",
       "ko": "3년 후 어느 날, 갑자기 이반스에게서 온 엽서를 받았어요.",
       "note": "단어: 突然(tūrán, 갑자기), 明信片(míngxìnpiàn, 엽서)"
     },
     {
-      "start": 1206.8,
-      "end": 1208.4,
+      "start": 1217.0,
+      "end": 1223.16,
       "zh": "Come here and tell me how to live.",
       "pinyin": "Come here and tell me how to live.",
       "ko": "여기 와서 어떻게 살아야 할지 말해줘.",
       "note": "회화: '어떻게 살아야 할지'는 '怎么活(zěnme huó)'라고도 해요."
     },
     {
-      "start": 1212.4,
-      "end": 1215.2,
+      "start": 1224.92,
+      "end": 1230.44,
       "zh": "于是，我又回到了那个偏僻的西北山村。",
       "pinyin": "Yúshì, wǒ yòu huídào le nàge piānpì de xīběi shāncūn.",
       "ko": "그래서 저는 다시 그 외딴 서북 산골 마을로 돌아갔어요.",
       "note": "단어: 于是(yúshì, 그래서), 偏僻(piānpì, 외딴/벽지의)"
     },
     {
-      "start": 1270.0,
-      "end": 1271.2,
+      "start": 1270.16,
+      "end": 1271.48,
       "zh": "我不会停。",
       "pinyin": "Wǒ bú huì tíng.",
       "ko": "멈추지 않을 거예요.",
       "note": "문법: 不会(bú huì, ~하지 않을 것이다/할 줄 모른다)"
     },
     {
-      "start": 1273.2,
-      "end": 1274.8,
+      "start": 1273.68,
+      "end": 1276.16,
       "zh": "如果我停了，我会疯的。",
       "pinyin": "Rúguǒ wǒ tíng le, wǒ huì fēng de.",
       "ko": "멈추면 미쳐버릴 거예요.",
       "note": "문법: 如果~, ~ (만약 ~하면, ~하다)"
     },
     {
-      "start": 1287.0,
-      "end": 1291.6,
+      "start": 1287.36,
+      "end": 1292.44,
       "zh": "我刚才走来，看到你事先种的树已经长得很高了。",
       "pinyin": "Wǒ gāngcái zǒu lái, kàndào nǐ shìxiān zhòng de shù yǐjīng zhǎng de hěn gāo le.",
       "ko": "방금 걸어오면서 보니 당신이 미리 심어둔 나무들이 벌써 아주 높게 자랐더군요.",
       "note": "단어: 刚才(gāngcái, 방금), 事先(shìxiān, 미리)"
     },
     {
-      "start": 1305.0,
-      "end": 1306.0,
+      "start": 1305.32,
+      "end": 1306.8,
       "zh": "这真的有意义吗？",
       "pinyin": "Zhè zhēnde yǒu yìyì ma?",
       "ko": "이게 정말 의미가 있나요?",
@@ -940,7 +940,7 @@
     },
     {
       "start": 1735.92,
-      "end": 1736.42,
+      "end": 1736.35,
       "zh": "♪Snow in the winter, clouds in the sky♪ ♪White♪",
       "pinyin": "♪Snow in the winter, clouds in the sky♪ ♪White♪",
       "ko": "♪겨울의 눈, 하늘의 구름♪ ♪하얀♪",
@@ -1020,7 +1020,7 @@
     },
     {
       "start": 1815.2,
-      "end": 1815.7,
+      "end": 1815.5,
       "zh": "♪To the place I've never known♪ Ye, no offense. I can't believe what you said. After all, it's too amazing.",
       "pinyin": "♪To the place I've never known♪ Ye, no offense. I can't believe what you said. After all, it's too amazing.",
       "ko": "♪내가 알지 못했던 곳으로♪ 예, 기분 나쁘게 들으라는 건 아니에요. 당신이 한 말을 믿을 수가 없어서요. 어쨌든, 너무 놀랍네요.",
@@ -1044,7 +1044,7 @@
     },
     {
       "start": 1846.36,
-      "end": 1863.04,
+      "end": 1862.99,
       "zh": "I understand.",
       "pinyin": "I understand.",
       "ko": "이해해요.",
@@ -1052,7 +1052,7 @@
     },
     {
       "start": 1863.04,
-      "end": 1875.92,
+      "end": 1875.87,
       "zh": "Luckily, I have the power to confirm it all.",
       "pinyin": "Luckily, I have the power to confirm it all.",
       "ko": "다행히도, 난 이 모든 것을 확인할 힘이 있어요.",
@@ -1220,7 +1220,7 @@
     },
     {
       "start": 2169.44,
-      "end": 2176.36,
+      "end": 2176.31,
       "zh": "But at that time, I was unable to make any judgment beyond the historical perspective.",
       "pinyin": "But at that time, I was unable to make any judgment beyond the historical perspective.",
       "ko": "하지만 그때는 역사적 관점을 넘어선 어떤 판단도 내릴 수 없었어요.",
@@ -1252,7 +1252,7 @@
     },
     {
       "start": 2196.88,
-      "end": 2199.72,
+      "end": 2199.67,
       "zh": "(I thought I could lead the spirit) (and make up for mistakes.)",
       "pinyin": "(I thought I could lead the spirit) (and make up for mistakes.)",
       "ko": "(나는 정신을 이끌고) (실수를 만회할 수 있다고 생각했어요.)",
@@ -1284,7 +1284,7 @@
     },
     {
       "start": 2221.32,
-      "end": 2224.36,
+      "end": 2224.31,
       "zh": "How do you think?",
       "pinyin": "How do you think?",
       "ko": "어떻게 생각하시나요?",
@@ -1292,7 +1292,7 @@
     },
     {
       "start": 2224.36,
-      "end": 2225.96,
+      "end": 2225.91,
       "zh": "I admit",
       "pinyin": "I admit",
       "ko": "인정합니다.",
@@ -1308,7 +1308,7 @@
     },
     {
       "start": 2230.72,
-      "end": 2237.04,
+      "end": 2236.99,
       "zh": "一梯大会上，你提到三体世界发往地球的信息被降临派所截留。",
       "pinyin": "yì tī dàhuì shàng, nǐ tídào sāntǐ shìjiè fā wǎng dìqiú de xìnxī bèi jiànglín pài suǒ jiéliú.",
       "ko": "ETO 회의에서, 당신은 삼체 세계가 지구로 보낸 정보가 강림파에 의해 가로채졌다고 언급했죠.",
@@ -1324,7 +1324,7 @@
     },
     {
       "start": 2240.04,
-      "end": 2244.68,
+      "end": 2244.63,
       "zh": "不知道，他们组织很严密。",
       "pinyin": "bù zhīdao, tāmen zǔzhī hěn yánmì.",
       "ko": "모르겠어요, 그들 조직은 매우 치밀하거든요.",
@@ -1332,7 +1332,7 @@
     },
     {
       "start": 2244.68,
-      "end": 2248.56,
+      "end": 2248.51,
       "zh": "我只知道他们截留了信息。",
       "pinyin": "wǒ zhǐ zhīdao tāmen jiéliú le xìnxī.",
       "ko": "저는 그들이 정보를 가로챘다는 것만 압니다.",
@@ -1340,7 +1340,7 @@
     },
     {
       "start": 2248.56,
-      "end": 2256.96,
+      "end": 2256.91,
       "zh": "那降临派垄断与三体的通讯后，你是否建立了第三红岸基地呢？",
       "pinyin": "nà jiànglín pài lǒngduàn yǔ sāntǐ de tōngxùn hòu, nǐ shìfǒu jiànlì le dì-sān hóng'àn jīdì ne?",
       "ko": "그럼 강림파가 삼체와의 통신을 독점한 후, 당신은 제3 홍안 기지를 세웠나요?",
@@ -1348,7 +1348,7 @@
     },
     {
       "start": 2256.96,
-      "end": 2261.48,
+      "end": 2261.43,
       "zh": "有这个打算，但只完成了接收部分。",
       "pinyin": "yǒu zhège dǎsuàn, dàn zhǐ wánchéng le jiēshōu bùfèn.",
       "ko": "그럴 계획은 있었지만, 수신 부분만 완성했어요.",
@@ -1356,7 +1356,7 @@
     },
     {
       "start": 2261.48,
-      "end": 2268.36,
+      "end": 2268.31,
       "zh": "然后建设停止，设备、基地也都拆除了。",
       "pinyin": "ránhòu jiànshè tíngzhǐ, shèbèi, jīdì yě dōu chāichú le.",
       "ko": "그 후 건설이 중단되었고, 장비와 기지도 모두 철거되었습니다.",
@@ -1364,7 +1364,7 @@
     },
     {
       "start": 2268.36,
-      "end": 2269.0,
+      "end": 2268.95,
       "zh": "为什么呢？",
       "pinyin": "wèishénme ne?",
       "ko": "왜죠?",
@@ -1372,7 +1372,7 @@
     },
     {
       "start": 2269.0,
-      "end": 2278.0,
+      "end": 2277.95,
       "zh": "因为班人马做三清放弃，你没有任何信息传来，所有频段上都没有。",
       "pinyin": "yīnwèi bān rénmǎ zuò sān qīng fàngqì, nǐ méiyǒu rènhé xìnxī chuánlái, suǒyǒu pínduàn shàng dōu méiyǒu.",
       "ko": "왜냐하면 삼체인들이 포기했기 때문이죠, 어떤 정보도 전달되지 않았고, 모든 주파수 대역에서 아무것도 없었어요.",
@@ -1380,7 +1380,7 @@
     },
     {
       "start": 2278.0,
-      "end": 2280.36,
+      "end": 2280.31,
       "zh": "我想你们也已经证实了这一点。",
       "pinyin": "wǒ xiǎng nǐmen yě yǐjīng zhèngshí le zhè yìdiǎn.",
       "ko": "당신들도 이미 이 점을 확인했을 거라 생각해요.",
@@ -1388,7 +1388,7 @@
     },
     {
       "start": 2280.36,
-      "end": 2284.0,
+      "end": 2283.95,
       "zh": "按照你说的，也就是说至少在四年前，三体世界与地球已经失去了联系，对吗？",
       "pinyin": "ànzhào nǐ shuō de, yě jiùshì shuō zhìshǎo zài sì nián qián, sāntǐ shìjiè yǔ dìqiú yǐjīng shīqù le liánxì, duì ma?",
       "ko": "당신 말대로라면, 적어도 4년 전부터 삼체 세계와 지구는 이미 연락이 끊겼다는 건데, 맞나요?",
@@ -1396,7 +1396,7 @@
     },
     {
       "start": 2284.0,
-      "end": 2284.64,
+      "end": 2284.59,
       "zh": "不。",
       "pinyin": "bù.",
       "ko": "아니요.",
@@ -1412,7 +1412,7 @@
     },
     {
       "start": 2296.32,
-      "end": 2298.08,
+      "end": 2298.03,
       "zh": "我猜",
       "pinyin": "wǒ cāi",
       "ko": "제 생각에는",
@@ -1420,7 +1420,7 @@
     },
     {
       "start": 2298.08,
-      "end": 2301.28,
+      "end": 2301.23,
       "zh": "他们换了另外一种方式来沟通。",
       "pinyin": "tāmen huànle lìngwài yìzhǒng fāngshì lái gōutōng.",
       "ko": "그들이 소통하는 다른 방식을 바꾼 것 같아요.",
@@ -1428,7 +1428,7 @@
     },
     {
       "start": 2301.28,
-      "end": 2303.04,
+      "end": 2302.99,
       "zh": "而伊文斯",
       "pinyin": "ér yīwénsī",
       "ko": "그리고 에반스는",
@@ -1436,7 +1436,7 @@
     },
     {
       "start": 2303.04,
-      "end": 2305.88,
+      "end": 2305.83,
       "zh": "并没有否认。",
       "pinyin": "bìng méiyǒu fǒurèn.",
       "ko": "부인하지 않았어요.",
@@ -1444,7 +1444,7 @@
     },
     {
       "start": 2305.88,
-      "end": 2310.8,
+      "end": 2310.75,
       "zh": "你们是改变了接收和传输的方式，还是你们一直都在编造？",
       "pinyin": "nǐmen shì gǎibiànle jiēshōu hé chuánshū de fāngshì, háishì nǐmen yìzhí dōu zài biānzào?",
       "ko": "당신들은 수신과 전송 방식을 바꾼 건가요, 아니면 계속 지어내고 있었던 건가요?",
@@ -1452,7 +1452,7 @@
     },
     {
       "start": 2310.8,
-      "end": 2314.68,
+      "end": 2314.63,
       "zh": "主会来。",
       "pinyin": "zhǔ huì lái.",
       "ko": "주님께서 오실 것입니다.",
@@ -1460,7 +1460,7 @@
     },
     {
       "start": 2314.68,
-      "end": 2316.88,
+      "end": 2316.83,
       "zh": "我有资格编造吗？",
       "pinyin": "wǒ yǒu zīgé biānzào ma?",
       "ko": "제가 지어낼 자격이 있겠습니까?",
@@ -1468,7 +1468,7 @@
     },
     {
       "start": 2316.88,
-      "end": 2323.08,
+      "end": 2323.03,
       "zh": "主已经知道了人类文明的全部历史。",
       "pinyin": "zhǔ yǐjīng zhīdàole rénlèi wénmíng de quánbù lìshǐ.",
       "ko": "주님께서는 이미 인류 문명의 모든 역사를 알고 계십니다.",
@@ -1476,7 +1476,7 @@
     },
     {
       "start": 2323.08,
-      "end": 2325.04,
+      "end": 2324.99,
       "zh": "别问我怎么做到的。",
       "pinyin": "bié wèn wǒ zěnme zuòdào de.",
       "ko": "어떻게 한 건지 묻지 마세요.",
@@ -1492,7 +1492,7 @@
     },
     {
       "start": 2332.88,
-      "end": 2335.84,
+      "end": 2335.79,
       "zh": "我可以这样理解吗？",
       "pinyin": "wǒ kěyǐ zhèyàng lǐjiě ma?",
       "ko": "이렇게 이해해도 될까요?",
@@ -1500,7 +1500,7 @@
     },
     {
       "start": 2335.84,
-      "end": 2337.84,
+      "end": 2337.79,
       "zh": "那伊文斯",
       "pinyin": "nà yīwénsī",
       "ko": "그럼 에반스가",
@@ -1516,7 +1516,7 @@
     },
     {
       "start": 2342.88,
-      "end": 2345.52,
+      "end": 2345.47,
       "zh": "应该说",
       "pinyin": "yīnggāi shuō",
       "ko": "말하자면",
@@ -1532,7 +1532,7 @@
     },
     {
       "start": 2355.48,
-      "end": 2363.32,
+      "end": 2363.27,
       "zh": "只是表达了他对其他物种在地球上的使命感。",
       "pinyin": "zhǐshì biǎodále tā duì qítā wùzhǒng zài dìqiú shàng de shǐmìnggǎn.",
       "ko": "단지 지구상의 다른 종들에 대한 그의 사명감을 표현했을 뿐입니다.",
@@ -1540,7 +1540,7 @@
     },
     {
       "start": 2363.32,
-      "end": 2370.48,
+      "end": 2370.43,
       "zh": "我没想到他对人类的仇恨竟然达到了这种地步。",
       "pinyin": "wǒ méi xiǎngdào tā duì rénlèi de chóuhèn jìngrán dádàole zhèzhǒng dìbù.",
       "ko": "그가 인류에 대한 증오가 이렇게까지 극에 달했을 줄은 몰랐습니다.",
@@ -1564,7 +1564,7 @@
     },
     {
       "start": 2393.12,
-      "end": 2397.76,
+      "end": 2397.71,
       "zh": "降临派想利用外星人的力量来毁灭人类。",
       "pinyin": "jiànglínpài xiǎng lìyòng wàixīngrén de lìliàng lái huǐmiè rénlèi.",
       "ko": "강림파는 외계인의 힘을 빌려 인류를 멸망시키려 합니다.",
@@ -1572,7 +1572,7 @@
     },
     {
       "start": 2397.76,
-      "end": 2400.24,
+      "end": 2400.19,
       "zh": "而拯救派崇拜外星人作为神。",
       "pinyin": "ér zhěngjiùpài chóngbài wàixīngrén zuòwéi shén.",
       "ko": "그리고 구원파는 외계인을 신으로 숭배합니다.",
@@ -1580,7 +1580,7 @@
     },
     {
       "start": 2400.24,
-      "end": 2407.72,
+      "end": 2407.67,
       "zh": "但幸存派属于那些为了生存而出卖同胞的人。",
       "pinyin": "dàn xìngcúnpài shǔyú nàxiē wèile shēngcún ér chūmài tóngbāo de rén.",
       "ko": "하지만 생존파는 생존을 위해 동포를 팔아넘긴 사람들에 속합니다.",
@@ -1588,7 +1588,7 @@
     },
     {
       "start": 2407.72,
-      "end": 2414.68,
+      "end": 2414.63,
       "zh": "所以这一切都与你利用外星文明来改造人类的理想完全不一致。",
       "pinyin": "suǒyǐ zhè yíqiè dōu yǔ nǐ lìyòng wàixīng wénmíng lái gǎizào rénlèi de lǐxiǎng wánquán bù yízhì.",
       "ko": "그러니 이 모든 것은 외계 문명을 이용해 인류를 개조하겠다는 당신의 이상과 완전히 일치하지 않습니다.",
@@ -1596,7 +1596,7 @@
     },
     {
       "start": 2414.68,
-      "end": 2417.4,
+      "end": 2417.35,
       "zh": "我点燃了火，",
       "pinyin": "wǒ diǎnránle huǒ,",
       "ko": "제가 불을 붙였지만,",
@@ -1604,7 +1604,7 @@
     },
     {
       "start": 2417.4,
-      "end": 2419.0,
+      "end": 2418.95,
       "zh": "但我无法控制它。",
       "pinyin": "dàn wǒ wúfǎ kòngzhì tā.",
       "ko": "통제할 수 없었습니다.",
@@ -1612,7 +1612,7 @@
     },
     {
       "start": 2419.0,
-      "end": 2423.28,
+      "end": 2423.23,
       "zh": "我以为高文明意味着存在可以拯救地球的高道德。",
       "pinyin": "wǒ yǐwéi gāo wénmíng yìwèizhe cúnzài kěyǐ zhěngjiù dìqiú de gāo dàodé.",
       "ko": "저는 고도의 문명이라면 지구를 구할 수 있는 높은 도덕성이 존재할 것이라고 생각했습니다.",
@@ -1620,7 +1620,7 @@
     },
     {
       "start": 2423.28,
-      "end": 2424.6,
+      "end": 2424.55,
       "zh": "但与你不同，",
       "pinyin": "dàn yǔ nǐ bùtóng,",
       "ko": "하지만 당신과는 다르게,",
@@ -1628,7 +1628,7 @@
     },
     {
       "start": 2424.6,
-      "end": 2427.6,
+      "end": 2427.55,
       "zh": "伊文斯想要毁灭人类，",
       "pinyin": "yīwénsī xiǎngyào huǐmiè rénlèi,",
       "ko": "에반스는 인류를 멸망시키고 싶어 합니다.",
@@ -1636,7 +1636,7 @@
     },
     {
       "start": 2427.6,
-      "end": 2430.6,
+      "end": 2430.55,
       "zh": "这就是你想要消灭降临派的原因吗？",
       "pinyin": "zhè jiùshì nǐ xiǎngyào xiāomiè jiànglínpài de yuányīn ma?",
       "ko": "이것이 당신이 강림파를 없애려는 이유인가요?",
@@ -1644,7 +1644,7 @@
     },
     {
       "start": 2430.6,
-      "end": 2432.6,
+      "end": 2432.55,
       "zh": "你是否想过，",
       "pinyin": "nǐ shìfǒu xiǎngguò,",
       "ko": "생각해 본 적 있나요?",
@@ -1652,7 +1652,7 @@
     },
     {
       "start": 2432.6,
-      "end": 2436.6,
+      "end": 2436.55,
       "zh": "像伊文斯这样的人，",
       "pinyin": "xiàng yīwénsī zhèyàng de rén,",
       "ko": "에반스 같은 사람들은,",
@@ -1660,7 +1660,7 @@
     },
     {
       "start": 2436.6,
-      "end": 2440.6,
+      "end": 2440.55,
       "zh": "即使没有你提供外星文明的线索，",
       "pinyin": "jíshǐ méiyǒu nǐ tígōng wàixīng wénmíng de xiànsuǒ,",
       "ko": "당신이 외계 문명의 단서를 제공하지 않았더라도,",
@@ -1668,7 +1668,7 @@
     },
     {
       "start": 2440.6,
-      "end": 2444.6,
+      "end": 2444.55,
       "zh": "他也会走上另外一条毁灭人类的道路。",
       "pinyin": "tā yě huì zǒushàng lìngwài yìtiáo huǐmiè rénlèi de dàolù.",
       "ko": "그는 또 다른 인류 멸망의 길을 걸었을 것입니다.",
@@ -1676,7 +1676,7 @@
     },
     {
       "start": 2444.6,
-      "end": 2445.6,
+      "end": 2445.55,
       "zh": "或许吧。",
       "pinyin": "huòxǔ ba.",
       "ko": "그럴지도 모르죠.",
@@ -1684,7 +1684,7 @@
     },
     {
       "start": 2445.6,
-      "end": 2448.6,
+      "end": 2448.55,
       "zh": "你有消灭降临派的计划，",
       "pinyin": "nǐ yǒu xiāomiè jiànglínpài de jìhuà,",
       "ko": "당신은 강림파를 없앨 계획이 있는데,",
@@ -1692,7 +1692,7 @@
     },
     {
       "start": 2448.6,
-      "end": 2451.6,
+      "end": 2451.55,
       "zh": "为什么不直接攻击审判日号？",
       "pinyin": "wèishéme bù zhíjiē gōngjī shěnpànrì hào?",
       "ko": "왜 직접 심판의 날 호를 공격하지 않나요?",
@@ -1700,7 +1700,7 @@
     },
     {
       "start": 2451.6,
-      "end": 2455.6,
+      "end": 2455.55,
       "zh": "况且，拯救派的武装力量都忠于你。",
       "pinyin": "kuàngqiě, zhěngjiùpài de wǔzhuāng lìliàng dōu zhōngyú nǐ.",
       "ko": "게다가 구원파의 무장 세력은 모두 당신에게 충성합니다.",
@@ -1708,7 +1708,7 @@
     },
     {
       "start": 2455.6,
-      "end": 2458.6,
+      "end": 2458.55,
       "zh": "你有实力，也有能力摧毁它，",
       "pinyin": "nǐ yǒu shílì, yěyǒu nénglì cuīhuǐ tā,",
       "ko": "당신은 그것을 파괴할 실력과 능력이 있습니다.",
@@ -1716,7 +1716,7 @@
     },
     {
       "start": 2458.6,
-      "end": 2460.6,
+      "end": 2460.55,
       "zh": "甚至占领它。",
       "pinyin": "shènzhì zhànlǐng tā.",
       "ko": "심지어 점령할 수도 있죠.",
@@ -1724,7 +1724,7 @@
     },
     {
       "start": 2460.6,
-      "end": 2464.6,
+      "end": 2464.55,
       "zh": "这些信息，他们一直储存在审判日号的某台计算机上。",
       "pinyin": "zhèxiē xìnxī, tāmen yìzhí chǔcún zài shěnpànrì hào de mǒu tái jìsuànjī shàng.",
       "ko": "이 정보들은 그들이 계속 심판의 날 호의 어떤 컴퓨터에 저장해 두었습니다.",
@@ -1732,7 +1732,7 @@
     },
     {
       "start": 2464.6,
-      "end": 2468.6,
+      "end": 2468.55,
       "zh": "如果攻击那艘船，降临派就会在危机时刻进行销毁。",
       "pinyin": "rúguǒ gōngjī nà sōu chuán, jiànglínpài jiù huì zài wēijī shíkè jìnxíng xiāohuǐ.",
       "ko": "만약 그 배를 공격하면 강림파는 위기의 순간에 파기할 것입니다.",
@@ -1740,7 +1740,7 @@
     },
     {
       "start": 2468.6,
-      "end": 2470.6,
+      "end": 2470.55,
       "zh": "那些信息太重要了，",
       "pinyin": "nàxiē xìnxī tài zhòngyào le,",
       "ko": "그 정보들은 너무 중요해서,",
@@ -1748,7 +1748,7 @@
     },
     {
       "start": 2470.6,
-      "end": 2472.6,
+      "end": 2472.55,
       "zh": "我们绝不能失去。",
       "pinyin": "wǒmen jué bùnéng shīqù.",
       "ko": "우리는 절대 잃어서는 안 됩니다.",
@@ -1756,7 +1756,7 @@
     },
     {
       "start": 2472.6,
-      "end": 2475.6,
+      "end": 2475.55,
       "zh": "就如同基督教不能丢失圣经，",
       "pinyin": "jiù rútóng jīdūjiào bùnéng diūshī shèngjīng,",
       "ko": "기독교가 성경을 잃어서는 안 되는 것처럼,",
@@ -1764,7 +1764,7 @@
     },
     {
       "start": 2475.6,
-      "end": 2478.6,
+      "end": 2478.55,
       "zh": "伊斯兰教不能丢失古兰经。",
       "pinyin": "yīsīlánjiào bùnéng diūshī gǔlánjīng.",
       "ko": "이슬람교가 코란을 잃어서는 안 되는 것과 같습니다.",
@@ -1772,7 +1772,7 @@
     },
     {
       "start": 2478.6,
-      "end": 2481.6,
+      "end": 2481.55,
       "zh": "我想你们也将会面临同样的问题。",
       "pinyin": "wǒ xiǎng nǐmen yě jiāng huì miànlín tóngyàng de wèntí.",
       "ko": "당신들도 똑같은 문제에 직면하게 될 것이라고 생각합니다.",
@@ -1780,7 +1780,7 @@
     },
     {
       "start": 2481.6,
-      "end": 2485.6,
+      "end": 2485.55,
       "zh": "降临派把主的信息当人质，",
       "pinyin": "jiànglínpài bǎ zhǔ de xìnxī dāng rénzhì,",
       "ko": "강림파는 주님의 정보를 인질로 삼고,",
