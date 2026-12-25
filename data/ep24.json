@@ -14,7 +14,7 @@
       "start": 133.44,
       "end": 143.92,
       "zh": "杨卫宁和雷志成虽然支持我继续研究下去，但我知道，这已经到了山穷水尽的地步。",
-      "pinyin": "Yáng Wèiníng hé Léi Zhìchéng suīrán zhīchí wǒ jìxù yánjiū xiàqù, dàn wǒ zhīdào, zhè yǐjīng dào le shānqióngshuǐjìn de dìbù.",
+      "pinyin": "Yáng Wèiníng hé Léi Zhìchéng suīrán zhīchí wǒ jìxù yánjiū xiàqù, dàn wǒ zhīdao, zhè yǐjīng dào le shānqióngshuǐjìn de dìbù.",
       "ko": "양웨이닝과 레이즈청은 제가 연구를 계속하도록 지지해주었지만, 저는 이미 막다른 길에 다다랐다는 것을 알고 있었습니다.",
       "note": "단어: 研究(yánjiū, 연구), 山穷水尽(shānqióngshuǐjìn, 막다른 길에 다다르다)\n문법: 虽然 A, 但 B: A이지만 B하다"
     },
@@ -150,7 +150,7 @@
       "start": 503.44,
       "end": 510.64,
       "zh": "我知道我可能有点啰嗦，但我有必要把这些话一字不落地告诉你。",
-      "pinyin": "wǒ zhīdào wǒ kěnéng yǒudiǎn luōsuo, dàn wǒ yǒu bìyào bǎ zhèxiē huà yízìbúlù de gàosù nǐ.",
+      "pinyin": "wǒ zhīdao wǒ kěnéng yǒudiǎn luōsuo, dàn wǒ yǒu bìyào bǎ zhèxiē huà yízìbúlù de gàosu nǐ.",
       "ko": "제가 좀 장황했을지도 모르지만, 이 말들을 빠짐없이 전해드려야 할 필요가 있습니다.",
       "note": "단어: 啰嗦(luōsuo, 장황하다/잔소리가 많다), 必要(bìyào, 필요하다)\n문법: 把 + 목적어 + 동사: 목적어를 ~하다"
     },
@@ -174,7 +174,7 @@
       "start": 517.64,
       "end": 526.96,
       "zh": "大家都知道，太阳核心反应产生的能量，最初是以高能伽马射线的形式向外传输。",
-      "pinyin": "dàjiā dōu zhīdào, tàiyáng héxīn fǎnyìng chǎnshēng de néngliàng, zuìchū shì yǐ gāonéng gāmǎ shèxiàn de xíngshì xiàngwài chuánshū.",
+      "pinyin": "dàjiā dōu zhīdao, tàiyáng héxīn fǎnyìng chǎnshēng de néngliàng, zuìchū shì yǐ gāonéng gāmǎ shèxiàn de xíngshì xiàngwài chuánshū.",
       "ko": "모두 아시다시피, 태양 핵 반응에서 생성된 에너지는 처음에 고에너지 감마선 형태로 밖으로 전달됩니다.",
       "note": "단어: 核心(héxīn, 핵심), 能量(néngliàng, 에너지), 传输(chuánshū, 전송/전달)"
     },
@@ -742,7 +742,7 @@
       "start": 1014.0,
       "end": 1016.0,
       "zh": "你也知道，",
-      "pinyin": "nǐ yě zhīdào,",
+      "pinyin": "nǐ yě zhīdao,",
       "ko": "당신도 알다시피,",
       "note": "회화: 상대방이 이미 알고 있는 사실을 언급할 때"
     },
@@ -870,7 +870,7 @@
       "start": 1046.0,
       "end": 1048.0,
       "zh": "我知道在技术上跟工作量上都没问题。",
-      "pinyin": "wǒ zhīdào zài jìshù shàng gēn gōngzuòliàng shàng dōu méi wèntí.",
+      "pinyin": "wǒ zhīdao zài jìshù shàng gēn gōngzuòliàng shàng dōu méi wèntí.",
       "ko": "기술적으로나 업무량 면에서 문제없다는 건 압니다.",
       "note": "단어: 技术(jìshù, 기술), 工作量(gōngzuòliàng, 업무량)"
     },
@@ -958,7 +958,7 @@
       "start": 1068.0,
       "end": 1070.0,
       "zh": "你明白吗？",
-      "pinyin": "nǐ míngbái ma?",
+      "pinyin": "nǐ míngbai ma?",
       "ko": "알겠어요?",
       "note": "회화: 상대방이 이해했는지 확인할 때"
     },
@@ -1078,15 +1078,15 @@
       "start": 1729.56,
       "end": 1730.32,
       "zh": "告诉...",
-      "pinyin": "gàosù. . .",
+      "pinyin": "gàosu. . .",
       "ko": "말해줘요...",
-      "note": "단어: 告诉(gàosù, 말하다/알리다)"
+      "note": "단어: 告诉(gàosu, 말하다/알리다)"
     },
     {
       "start": 1730.88,
       "end": 1734.48,
       "zh": "告诉基站，监测12000兆赫的频道。",
-      "pinyin": "gàosù jīzhàn, jiāncè 12000 zhàohè de píndào.",
+      "pinyin": "gàosu jīzhàn, jiāncè 12000 zhàohè de píndào.",
       "ko": "기지국에 12000MHz 채널을 모니터링하라고 하세요.",
       "note": "단어: 基站(jīzhàn, 기지국), 监测(jiāncè, 모니터링/관측)"
     },
@@ -1166,7 +1166,7 @@
       "start": 1819.6,
       "end": 1822.84,
       "zh": "这件事绝对不能让别人知道，绝不能再发生。",
-      "pinyin": "zhè jiàn shì juéduì bùnéng ràng biérén zhīdào, jué bùnéng zài fāshēng.",
+      "pinyin": "zhè jiàn shì juéduì bùnéng ràng biérén zhīdao, jué bùnéng zài fāshēng.",
       "ko": "이 일은 절대 다른 사람이 알게 해서는 안 되고, 다시는 일어나서도 안 돼요.",
       "note": "단어: 绝对(juéduì, 절대), 发生(fāshēng, 발생하다)"
     },
@@ -1214,9 +1214,9 @@
       "start": 1933.68,
       "end": 1934.4,
       "zh": "我知道了。",
-      "pinyin": "wǒ zhīdào le.",
+      "pinyin": "wǒ zhīdao le.",
       "ko": "알겠어요.",
-      "note": "단어: 知道(zhīdào, 알다)"
+      "note": "단어: 知道(zhīdao, 알다)"
     },
     {
       "start": 1970.08,
@@ -1310,7 +1310,7 @@
       "start": 2107.0,
       "end": 2121.92,
       "zh": "我不知道，在那一刻，地球文明发出的第一声啼哭，已经传遍了整个宇宙。",
-      "pinyin": "wǒ bù zhīdào, zài nà yíkè, dìqiú wénmíng fāchū de dì yī shēng tíkū, yǐjīng chuánbiàn le zhěnggè yǔzhòu.",
+      "pinyin": "wǒ bù zhīdao, zài nà yíkè, dìqiú wénmíng fāchū de dì yī shēng tíkū, yǐjīng chuánbiàn le zhěnggè yǔzhòu.",
       "ko": "저는 몰랐어요. 그 순간, 지구 문명이 내뱉은 첫 울음소리가 이미 온 우주에 퍼져나갔다는 것을요.",
       "note": "단어: 文明(wénmíng, 문명), 宇宙(yǔzhòu, 우주)"
     },
@@ -1374,7 +1374,7 @@
       "start": 2290.96,
       "end": 2297.28,
       "zh": "但是，被焦虑和恐惧压抑的东西，开始觉醒了。",
-      "pinyin": "Dànshì, bèi jiāolǜ hé kǒngjù yāyì de dōngxī, kāishǐ juéxǐngle.",
+      "pinyin": "Dànshì, bèi jiāolǜ hé kǒngjù yāyì de dōngxi, kāishǐ juéxǐngle.",
       "ko": "하지만 불안과 공포에 억눌려 있던 것들이 깨어나기 시작했습니다.",
       "note": "단어: 焦虑(jiāolǜ, 불안), 觉醒(juéxǐng, 깨어나다)\n문법: 被(bèi, ~에 의해, 피동문)\n회화: 感到焦虑(불안을 느끼다)는 자주 쓰는 표현입니다."
     },

@@ -118,7 +118,7 @@
       "start": 180.2,
       "end": 183.56,
       "zh": "我想让你知道的是，",
-      "pinyin": "Wǒ xiǎng ràng nǐ zhīdào de shì,",
+      "pinyin": "Wǒ xiǎng ràng nǐ zhīdao de shì,",
       "ko": "내가 당신에게 알리고 싶은 것은,",
       "note": "문법: ~的是: ~인 것은\n회화: 강조하고 싶은 내용을 말할 때 '내가 말하고 싶은 건 ~야'처럼 써요."
     },
@@ -470,9 +470,9 @@
       "start": 367.2,
       "end": 368.8,
       "zh": "他知道了，",
-      "pinyin": "Tā zhīdào le,",
+      "pinyin": "Tā zhīdao le,",
       "ko": "그는 알았고,",
-      "note": "단어: 知道(zhīdào, 알다)\n회화: '知道了'는 '알았다'는 뜻으로 아주 많이 써요."
+      "note": "단어: 知道(zhīdao, 알다)\n회화: '知道了'는 '알았다'는 뜻으로 아주 많이 써요."
     },
     {
       "start": 368.8,
@@ -486,7 +486,7 @@
       "start": 371.2,
       "end": 374.0,
       "zh": "知道了这个监听员，",
-      "pinyin": "Zhīdào le zhège jiāntīngyuán,",
+      "pinyin": "Zhīdao le zhège jiāntīngyuán,",
       "ko": "이 감시원이",
       "note": "단어: 监听员(jiāntīngyuán, 감시원)\n회화: '监听员'은 감시하는 사람을 뜻해요."
     },
@@ -710,9 +710,9 @@
       "start": 947.68,
       "end": 948.68,
       "zh": "我带你们去个地方。",
-      "pinyin": "wǒ dài nǐmen qù gè dìfāng.",
+      "pinyin": "wǒ dài nǐmen qù gè dìfang.",
       "ko": "너희들을 한 곳으로 데려갈게.",
-      "note": "단어: 带(dài, 데리고 가다), 地方(dìfāng, 장소)\n문법: 带 + 사람 + 去 + 장소\n회화: '어디 가자'고 할 때 '去个地方'을 써요."
+      "note": "단어: 带(dài, 데리고 가다), 地方(dìfang, 장소)\n문법: 带 + 사람 + 去 + 장소\n회화: '어디 가자'고 할 때 '去个地方'을 써요."
     },
     {
       "start": 953.44,
@@ -734,7 +734,7 @@
       "start": 957.8,
       "end": 959.44,
       "zh": "咱找个热闹的地方喝。",
-      "pinyin": "zán zhǎo gè rènao de dìfāng hē.",
+      "pinyin": "zán zhǎo gè rènao de dìfang hē.",
       "ko": "우리 북적이는 곳 찾아서 마시자.",
       "note": "단어: 咱(zán, 우리 - 북방 방언), 热闹(rènao, 북적이다/활기차다)\n회화: '热闹'는 사람이 많고 활기찬 분위기를 말해요."
     },
@@ -782,7 +782,7 @@
       "start": 1003.6,
       "end": 1006.48,
       "zh": "我只是想让三体人明白，",
-      "pinyin": "Wǒ zhǐshì xiǎng ràng Sāntǐ rén míngbái,",
+      "pinyin": "Wǒ zhǐshì xiǎng ràng Sāntǐ rén míngbai,",
       "ko": "전 단지 삼체인들에게 이해시키고 싶을 뿐입니다.",
       "note": "문법: 让(ràng, ~하게 하다/시키다)\n회화: 让我看看 (좀 보여줘)"
     },
@@ -1000,7 +1000,7 @@
       "zh": "哎头疼没关系。",
       "pinyin": "Āi, tóuténg méiguānxì.",
       "ko": "아이고, 머리 아픈 건 괜찮아요.",
-      "note": "단어: 没关系(méi guān xì, 괜찮다)"
+      "note": "단어: 没关系(méi guān xi, 괜찮다)"
     },
     {
       "start": 1780.4,
@@ -1086,9 +1086,9 @@
       "start": 1885.48,
       "end": 1887.32,
       "zh": "她的名字叫林云。",
-      "pinyin": "Tā de míngzì jiào Lín Yún.",
+      "pinyin": "Tā de míngzi jiào Lín Yún.",
       "ko": "그녀의 이름은 린윈이에요.",
-      "note": "단어: 名字(míng zì, 이름)"
+      "note": "단어: 名字(míng zi, 이름)"
     },
     {
       "start": 1888.32,
@@ -1254,7 +1254,7 @@
       "start": 2241.12,
       "end": 2245.64,
       "zh": "如果他们不知道物质是由分子和原子构成的，",
-      "pinyin": "Rúguǒ tāmen bù zhīdào wùzhì shì yóu fēnzǐ hé yuánzǐ gòuchéng de,",
+      "pinyin": "Rúguǒ tāmen bù zhīdao wùzhì shì yóu fēnzǐ hé yuánzǐ gòuchéng de,",
       "ko": "만약 그들이 물질이 분자와 원자로 이루어져 있다는 걸 모른다면,",
       "note": "단어: 物质(wù zhì, 물질) · 分子(fēn zǐ, 분자) · 原子(yuán zǐ, 원자) · 构成(gòu chéng, 구성하다)\n문법: 如果 ~, 就 …: 만약 ~라면, …하다"
     },
@@ -1270,9 +1270,9 @@
       "start": 2252.76,
       "end": 2254.12,
       "zh": "我一直觉得你很聪明。",
-      "pinyin": "Wǒ yìzhí juéde nǐ hěn cōngmíng.",
+      "pinyin": "Wǒ yìzhí juéde nǐ hěn cōngming.",
       "ko": "난 늘 네가 똑똑하다고 생각했어.",
-      "note": "단어: 一直(yì zhí, 쭉, 계속) · 聪明(cōng míng, 똑똑하다)"
+      "note": "단어: 一直(yì zhí, 쭉, 계속) · 聪明(cōng ming, 똑똑하다)"
     },
     {
       "start": 2254.96,
@@ -1280,7 +1280,7 @@
       "zh": "就是有时候有点傻。",
       "pinyin": "Jiùshì yǒushíhòu yǒu diǎn shǎ.",
       "ko": "가끔 좀 멍청할 때가 있어서 그렇지.",
-      "note": "단어: 有时候(yǒu shí hòu, 때때로) · 有点(yǒu diǎn, 약간) · 傻(shǎ, 바보 같다, 어리석다)"
+      "note": "단어: 有时候(yǒu shí hou, 때때로) · 有点(yǒu diǎn, 약간) · 傻(shǎ, 바보 같다, 어리석다)"
     },
     {
       "start": 2257.44,
@@ -1510,9 +1510,9 @@
       "start": 2379.52,
       "end": 2401.8,
       "zh": "跟我走，我带你们去个地方。",
-      "pinyin": "gēn wǒ zǒu, wǒ dài nǐmen qù gè dìfāng.",
+      "pinyin": "gēn wǒ zǒu, wǒ dài nǐmen qù gè dìfang.",
       "ko": "나를 따라와, 너희들을 한 곳으로 데려갈게.",
-      "note": "단어: 跟(gēn, ~와 함께), 地方(dìfāng, 장소)\n문법: 跟 A 走(A를 따라가다)의 표현입니다."
+      "note": "단어: 跟(gēn, ~와 함께), 地方(dìfang, 장소)\n문법: 跟 A 走(A를 따라가다)의 표현입니다."
     },
     {
       "start": 2401.8,
@@ -1542,7 +1542,7 @@
       "start": 2408.48,
       "end": 2409.8,
       "zh": "找个热闹的地方喝。",
-      "pinyin": "zhǎo gè rènao de dìfāng hē.",
+      "pinyin": "zhǎo gè rènao de dìfang hē.",
       "ko": "북적이는 곳을 찾아 마시자.",
       "note": "단어: 热闹(rènao, 북적이다, 활기차다)"
     },

@@ -142,7 +142,7 @@
       "start": 262.28,
       "end": 264.92,
       "zh": "是时候让人类团结起来了。",
-      "pinyin": "shì shíhòu ràng rénlèi tuánjié qǐlái le.",
+      "pinyin": "shì shíhou ràng rénlèi tuánjié qǐlái le.",
       "ko": "인류가 단결할 때가 되었습니다.",
       "note": "단어: 人类(rénlèi, 인류), 团结(tuánjié, 단결하다)\n문법: 是时候~了 (~할 때가 되었다)\n회화: 단결합시다! (团结起来!)"
     },
@@ -318,7 +318,7 @@
       "start": 450.64,
       "end": 451.4,
       "zh": "不客气。",
-      "pinyin": "bú kèqì.",
+      "pinyin": "bú kèqi.",
       "ko": "천만에요.",
       "note": "회화: 고맙다는 말에 대한 가장 기본적인 대답입니다."
     },
@@ -430,15 +430,15 @@
       "start": 498.64,
       "end": 500.24,
       "zh": "甚至包括一个老朋友。",
-      "pinyin": "shènzhì bāokuò yí ge lǎo péngyǒu.",
+      "pinyin": "shènzhì bāokuò yí ge lǎo péngyou.",
       "ko": "심지어 옛 친구 한 명도 포함되어 있습니다.",
-      "note": "단어: 甚至(shènzhì, 심지어), 包括(bāokuò, 포함하다), 老朋友(lǎo péngyǒu, 옛 친구)\n문법: ~도 (也/甚至)\n회화: 옛 친구 (老朋友)"
+      "note": "단어: 甚至(shènzhì, 심지어), 包括(bāokuò, 포함하다), 老朋友(lǎo péngyou, 옛 친구)\n문법: ~도 (也/甚至)\n회화: 옛 친구 (老朋友)"
     },
     {
       "start": 501.32,
       "end": 502.08,
       "zh": "老朋友？",
-      "pinyin": "lǎo péngyǒu?",
+      "pinyin": "lǎo péngyou?",
       "ko": "옛 친구요?",
       "note": "회화: 되물을 때 씁니다."
     },
@@ -582,15 +582,15 @@
       "start": 575.72,
       "end": 577.88,
       "zh": "我敢说她一定又可爱又聪明。",
-      "pinyin": "Wǒ gǎn shuō tā yídìng yòu kě'ài yòu cōngmíng.",
+      "pinyin": "Wǒ gǎn shuō tā yídìng yòu kě'ài yòu cōngming.",
       "ko": "그 아이는 분명 귀엽고 똑똑할 거예요.",
-      "note": "단어: 聪明(cōngmíng, 똑똑하다)\n문법: 既/又 A 又 B(A이기도 하고 B이기도 하다)\n회화: 他又高又帅。(그는 키도 크고 잘생겼어요.)"
+      "note": "단어: 聪明(cōngming, 똑똑하다)\n문법: 既/又 A 又 B(A이기도 하고 B이기도 하다)\n회화: 他又高又帅。(그는 키도 크고 잘생겼어요.)"
     },
     {
       "start": 579.4,
       "end": 581.92,
       "zh": "我不知道ETO是怎么把这群罪犯凑到一起的。",
-      "pinyin": "Wǒ bù zhīdào ETO shì zěnme bǎ zhè qún zuìfàn còu dào yìqǐ de.",
+      "pinyin": "Wǒ bù zhīdao ETO shì zěnme bǎ zhè qún zuìfàn còu dào yìqǐ de.",
       "ko": "ETO가 어떻게 이 범죄자들을 한데 모았는지 모르겠어요.",
       "note": "단어: 罪犯(zuìfàn, 범죄자), 凑(còu, 모으다)\n문법: 把 + 목적어 + 동사\n회화: 把书放在桌子上。(책을 책상 위에 두세요.)"
     },
@@ -606,9 +606,9 @@
       "start": 588.84,
       "end": 594.56,
       "zh": "真遗憾，我们把船开出去的时候，我没法看着他的眼睛。",
-      "pinyin": "Zhēn yíhàn, wǒmen bǎ chuán kāi chūqù de shíhòu, wǒ méifǎ kànzhe tā de yǎnjīng.",
+      "pinyin": "Zhēn yíhàn, wǒmen bǎ chuán kāi chūqù de shíhou, wǒ méifǎ kànzhe tā de yǎnjing.",
       "ko": "정말 안타까워요. 우리가 배를 몰고 나갈 때, 그의 눈을 똑바로 쳐다볼 수가 없었어요.",
-      "note": "단어: 遗憾(yíhàn, 안타깝다/유감이다), 眼睛(yǎnjīng, 눈)\n문법: ~的时候(~할 때)\n회화: 吃饭的时候别说话。(밥 먹을 때 말하지 마세요.)"
+      "note": "단어: 遗憾(yíhàn, 안타깝다/유감이다), 眼睛(yǎnjing, 눈)\n문법: ~的时候(~할 때)\n회화: 吃饭的时候别说话。(밥 먹을 때 말하지 마세요.)"
     },
     {
       "start": 1058.68,
@@ -654,7 +654,7 @@
       "start": 1128.36,
       "end": 1134.32,
       "zh": "自从我知道了飞船在靠近，它就像我有了健忘症，我记不清过去的事情。",
-      "pinyin": "zìcóng wǒ zhīdào le fēichuán zài kàojìn, tā jiù xiàng wǒ yǒu le jiànwàngzhèng, wǒ jì bù qīng guòqù de shìqíng.",
+      "pinyin": "zìcóng wǒ zhīdao le fēichuán zài kàojìn, tā jiù xiàng wǒ yǒu le jiànwàngzhèng, wǒ jì bù qīng guòqù de shìqing.",
       "ko": "우주선이 다가오고 있다는 걸 안 이후로, 나한테 건망증이 생긴 것처럼 과거의 일이 잘 기억나지 않아.",
       "note": "- 단어: 健忘症(jiànwàngzhèng, 건망증)\n- 문법: 自从 ~: ~ 이후로"
     },
@@ -662,7 +662,7 @@
       "start": 1134.36,
       "end": 1143.4,
       "zh": "所有我参加过的科学，所有我做过的事情，所谓人类的科学。",
-      "pinyin": "suǒyǒu wǒ cānjiā guò de kēxué, suǒyǒu wǒ zuò guò de shìqíng, suǒwèi rénlèi de kēxué.",
+      "pinyin": "suǒyǒu wǒ cānjiā guò de kēxué, suǒyǒu wǒ zuò guò de shìqing, suǒwèi rénlèi de kēxué.",
       "ko": "내가 참여했던 모든 과학, 내가 했던 모든 일, 소위 인간의 과학이라는 것들이 말이야.",
       "note": "- 단어: 所谓(suǒwèi, 소위 / 소문난)"
     },
@@ -1638,7 +1638,7 @@
       "start": 2299.6,
       "end": 2301.76,
       "zh": "你知道三体游戏吗？",
-      "pinyin": "Nǐ zhīdào Sāntǐ yóuxì ma?",
+      "pinyin": "Nǐ zhīdao Sāntǐ yóuxì ma?",
       "ko": "삼체 게임 아시나요?",
       "note": "단어: 三体(Sāntǐ, 삼체), 游戏(yóuxì, 게임)\n회화: ~吗? (~인가요?)"
     },
@@ -2454,7 +2454,7 @@
       "start": 2828.36,
       "end": 2830.2,
       "zh": "我要让你知道，",
-      "pinyin": "wǒ yào ràng nǐ zhīdào,",
+      "pinyin": "wǒ yào ràng nǐ zhīdao,",
       "ko": "당신이 알게 하고 싶습니다.",
       "note": "- 문법: 让 + 목적어 + 동사 (~하게 하다)"
     },

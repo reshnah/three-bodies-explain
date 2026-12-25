@@ -14,9 +14,9 @@
       "start": 142.72,
       "end": 144.12,
       "zh": "主或上帝，这都跟他们没关系。",
-      "pinyin": "zhǔ huò shàngdì, zhè dōu gēn tāmen méi guānxì.",
+      "pinyin": "zhǔ huò shàngdì, zhè dōu gēn tāmen méi guānxi.",
       "ko": "주님이나 신, 이건 그들과 아무 상관 없어요.",
-      "note": "단어: 上帝(shàngdì, 신/하느님), 关系(guānxì, 관계)\n문법: 跟 A 没关系: A와 상관없다"
+      "note": "단어: 上帝(shàngdì, 신/하느님), 关系(guānxi, 관계)\n문법: 跟 A 没关系: A와 상관없다"
     },
     {
       "start": 144.32,
@@ -70,7 +70,7 @@
       "start": 171.08,
       "end": 173.48,
       "zh": "杨冬在改自杀的时候，没自杀。",
-      "pinyin": "yángdōng zài gǎizìshā de shíhòu, méi zìshā.",
+      "pinyin": "yángdōng zài gǎizìshā de shíhou, méi zìshā.",
       "ko": "양둥은 자살해야 할 때, 자살하지 않았어요.",
       "note": "단어: 自杀(zìshā, 자살하다)\n문법: 没 + 동사: ~하지 않았다"
     },
@@ -78,7 +78,7 @@
       "start": 174.48,
       "end": 177.28,
       "zh": "好像快不自杀的时候，又自杀了。",
-      "pinyin": "hǎoxiàng kuài bú zìshā de shíhòu, yòu zìshā le.",
+      "pinyin": "hǎoxiàng kuài bú zìshā de shíhou, yòu zìshā le.",
       "ko": "자살 안 하려나 싶을 때, 다시 자살했죠.",
       "note": "단어: 好像(hǎoxiàng, ~인 것 같다), 又(yòu, 다시/또)\n문법: 快~了: 곧 ~할 것이다"
     },
@@ -166,15 +166,15 @@
       "start": 200.48,
       "end": 201.64,
       "zh": "你又不认识他。",
-      "pinyin": "nǐ yòu bú rènshí tā.",
+      "pinyin": "nǐ yòu bú rènshi tā.",
       "ko": "당신은 그를 알지도 못하잖아요.",
-      "note": "단어: 认识(rènshí, 알다/면식이 있다)\n문법: 又 + 부정: 또 ~하지 않다"
+      "note": "단어: 认识(rènshi, 알다/면식이 있다)\n문법: 又 + 부정: 또 ~하지 않다"
     },
     {
       "start": 202.0,
       "end": 203.44,
       "zh": "你只是想认识他。",
-      "pinyin": "nǐ zhǐshì xiǎng rènshí tā.",
+      "pinyin": "nǐ zhǐshì xiǎng rènshi tā.",
       "ko": "당신은 그저 그를 알고 싶은 것뿐이에요.",
       "note": "단어: 只是(zhǐshì, 그저/단지), 想(xiǎng, ~하고 싶다)\n문법: 只是: ~일 뿐이다"
     },
@@ -374,7 +374,7 @@
       "start": 626.8,
       "end": 628.0,
       "zh": "只有主知道。",
-      "pinyin": "zhǐyǒu Zhǔ zhīdào.",
+      "pinyin": "zhǐyǒu Zhǔ zhīdao.",
       "ko": "주님만이 아시겠죠.",
       "note": "단어: 只有(zhǐyǒu, 오직 ~만이)"
     },
@@ -870,9 +870,9 @@
       "start": 876.36,
       "end": 877.68,
       "zh": "不知道她是为什么。",
-      "pinyin": "bù zhīdào tā shì wèishéme.",
+      "pinyin": "bù zhīdao tā shì wèishéme.",
       "ko": "이유를 알지 못했습니다.",
-      "note": "문법: 不知道(bù zhīdào, 모른다)"
+      "note": "문법: 不知道(bù zhīdao, 모른다)"
     },
     {
       "start": 877.68,
@@ -958,9 +958,9 @@
       "start": 902.56,
       "end": 904.16,
       "zh": "她知道，",
-      "pinyin": "tā zhīdào,",
+      "pinyin": "tā zhīdao,",
       "ko": "그녀가 알았다면,",
-      "note": "단어: 知道(zhīdào, 알다)"
+      "note": "단어: 知道(zhīdao, 알다)"
     },
     {
       "start": 904.16,
@@ -1054,7 +1054,7 @@
       "start": 946.76,
       "end": 949.32,
       "zh": "那个时候我真的自己很绝望。",
-      "pinyin": "nàge shíhòu wǒ zhēnde zìjǐ hěn juéwàng.",
+      "pinyin": "nàge shíhou wǒ zhēnde zìjǐ hěn juéwàng.",
       "ko": "그때 저는 정말 절망적이었습니다.",
       "note": "단어: 绝望(juéwàng, 절망적이다)"
     },
@@ -1286,7 +1286,7 @@
       "start": 1018.6,
       "end": 1020.48,
       "zh": "你不喜欢跟她聊天吗？",
-      "pinyin": "nǐ bù xǐhuān gēn tā liáotiān ma?",
+      "pinyin": "nǐ bù xǐhuan gēn tā liáotiān ma?",
       "ko": "그녀와 대화하는 게 싫으신가요?",
       "note": "단어: 聊天(liáotiān, 대화하다/수다 떨다)\n회화: '聊天'은 친구나 지인과 가볍게 이야기할 때 쓰는 아주 흔한 표현이에요."
     },
@@ -1438,7 +1438,7 @@
       "start": 1099.48,
       "end": 1100.28,
       "zh": "你知道吗，",
-      "pinyin": "nǐ zhīdào ma,",
+      "pinyin": "nǐ zhīdao ma,",
       "ko": "알고 있나요,",
       "note": "회화: 상대방의 주의를 끌 때 쓰는 표현이에요."
     },
@@ -1614,17 +1614,17 @@
       "start": 1246.8,
       "end": 1248.0,
       "zh": "古人可真会起名字。",
-      "pinyin": "gǔrén kě zhēn huì qǐ míngzì.",
+      "pinyin": "gǔrén kě zhēn huì qǐ míngzi.",
       "ko": "옛사람들은 정말 이름 잘 짓네요.",
-      "note": "단어: 古人(gǔrén, 옛사람), 起名字(qǐ míngzì, 이름을 짓다)"
+      "note": "단어: 古人(gǔrén, 옛사람), 起名字(qǐ míngzi, 이름을 짓다)"
     },
     {
       "start": 1248.4,
       "end": 1250.0,
       "zh": "400年前的古董，竟然这么厉害。",
-      "pinyin": "400 nián qián de gǔdǒng, jìngrán zhème lìhài.",
+      "pinyin": "400 nián qián de gǔdǒng, jìngrán zhème lìhai.",
       "ko": "400년 전 골동품이 이렇게 대단하다니.",
-      "note": "단어: 古董(gǔdǒng, 골동품), 竟然(jìngrán, 의외로/놀랍게도), 厉害(lìhài, 대단하다)"
+      "note": "단어: 古董(gǔdǒng, 골동품), 竟然(jìngrán, 의외로/놀랍게도), 厉害(lìhai, 대단하다)"
     },
     {
       "start": 1250.4,
@@ -1686,7 +1686,7 @@
       "start": 1556.68,
       "end": 1558.84,
       "zh": "这树刚栽下的时候，还是大清朝呢。",
-      "pinyin": "zhè shù gāng zāixià de shíhòu, háishì dàqīngcháo ne.",
+      "pinyin": "zhè shù gāng zāixià de shíhou, háishì dàqīngcháo ne.",
       "ko": "이 나무를 처음 심었을 때는 아직 대청제국(청나라) 때였어요.",
       "note": "단어: 栽(zāi, 심다), 大清朝(dàqīngcháo, 청나라)"
     },
@@ -1798,7 +1798,7 @@
       "start": 2157.56,
       "end": 2160.2,
       "zh": "很多奇怪的事情就会发生。",
-      "pinyin": "Hěnduō qíguài de shìqíng jiù huì fāshēng.",
+      "pinyin": "Hěnduō qíguài de shìqing jiù huì fāshēng.",
       "ko": "많은 이상한 일들이 일어나곤 해요.",
       "note": "단어: 奇怪(qíguài, 이상하다), 发生(fāshēng, 발생하다)\n문법: 就会: ~하면 바로 ~하게 된다\n회화: 奇怪的事情: 이상한 일"
     },
@@ -1982,7 +1982,7 @@
       "start": 2488.4,
       "end": 2489.6,
       "zh": "像你这样的高级人才，窝到这种地方。",
-      "pinyin": "Xiàng nǐ zhèyàng de gāojí réncái, wō dào zhè zhǒng dìfāng.",
+      "pinyin": "Xiàng nǐ zhèyàng de gāojí réncái, wō dào zhè zhǒng dìfang.",
       "ko": "당신 같은 고급 인재가 이런 곳에 박혀 있다니.",
       "note": "단어: 高级人才(gāojí réncái, 고급 인재), 窝(wō, 박혀 있다/숨어 있다)\n문법: 像~一样: ~와 같다\n회화: 窝到: (좁은 곳에) 박혀 있다"
     },
@@ -1998,9 +1998,9 @@
       "start": 2493.4,
       "end": 2494.6,
       "zh": "我没告诉他。",
-      "pinyin": "Wǒ méi gàosù tā.",
+      "pinyin": "Wǒ méi gàosu tā.",
       "ko": "그에게 말하지 않았어요.",
-      "note": "단어: 告诉(gàosù, 말하다)\n문법: 没 + 동사: ~하지 않았다\n회화: 没告诉: 말하지 않았다"
+      "note": "단어: 告诉(gàosu, 말하다)\n문법: 没 + 동사: ~하지 않았다\n회화: 没告诉: 말하지 않았다"
     },
     {
       "start": 2495.4,

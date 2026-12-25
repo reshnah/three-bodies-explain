@@ -78,9 +78,9 @@
       "start": 145.16,
       "end": 146.44,
       "zh": "她妹妹你知道吧？",
-      "pinyin": "Tā mèimei nǐ zhīdào ba?",
+      "pinyin": "Tā mèimei nǐ zhīdao ba?",
       "ko": "그 여동생 알죠?",
-      "note": "단어: 知道(zhīdào, 알다)\n문법: ~吧 (상대방의 동의를 구할 때: ~지?)"
+      "note": "단어: 知道(zhīdao, 알다)\n문법: ~吧 (상대방의 동의를 구할 때: ~지?)"
     },
     {
       "start": 148.2,
@@ -246,9 +246,9 @@
       "start": 265.32,
       "end": 266.2,
       "zh": "我知道。",
-      "pinyin": "Wǒ zhīdào.",
+      "pinyin": "Wǒ zhīdao.",
       "ko": "알아요.",
-      "note": "단어: 知道(zhīdào, 알다)\n회화: 我知道 (알아)"
+      "note": "단어: 知道(zhīdao, 알다)\n회화: 我知道 (알아)"
     },
     {
       "start": 266.92,
@@ -270,9 +270,9 @@
       "start": 276.72,
       "end": 278.12,
       "zh": "但只有一件事情，",
-      "pinyin": "dàn zhǐyǒu yíjiàn shìqíng,",
+      "pinyin": "dàn zhǐyǒu yíjiàn shìqing,",
       "ko": "단 한 가지 일만은",
-      "note": "단어: 只有(zhǐyǒu, 오직 ~뿐이다), 事情(shìqíng, 일)\n문법: 只有~ (오직 ~만)\n회화: 只有你 (너뿐이야)"
+      "note": "단어: 只有(zhǐyǒu, 오직 ~뿐이다), 事情(shìqing, 일)\n문법: 只有~ (오직 ~만)\n회화: 只有你 (너뿐이야)"
     },
     {
       "start": 279.28,
@@ -350,15 +350,15 @@
       "start": 300.44,
       "end": 301.48,
       "zh": "我知道你喜欢共情，",
-      "pinyin": "Wǒ zhīdào nǐ xǐhuān gòngqíng,",
+      "pinyin": "Wǒ zhīdao nǐ xǐhuan gòngqíng,",
       "ko": "네가 공감하는 걸 좋아한다는 거 알아,",
-      "note": "단어: 知道(zhīdào, 알다), 喜欢(xǐhuān, 좋아하다), 共情(gòngqíng, 공감)\n문법: 喜欢+동사 (~하는 것을 좋아하다)\n회화: 我喜欢 (나는 좋아해)"
+      "note": "단어: 知道(zhīdao, 알다), 喜欢(xǐhuan, 좋아하다), 共情(gòngqíng, 공감)\n문법: 喜欢+동사 (~하는 것을 좋아하다)\n회화: 我喜欢 (나는 좋아해)"
     },
     {
       "start": 301.48,
       "end": 303.08,
       "zh": "喜欢跟这个共情，跟那个共情。",
-      "pinyin": "xǐhuān gēn zhège gòngqíng, gēn nàge gòngqíng.",
+      "pinyin": "xǐhuan gēn zhège gòngqíng, gēn nàge gòngqíng.",
       "ko": "이 사람 저 사람 다 공감하는 거.",
       "note": "단어: 跟(gēn, ~와), 这个(zhège, 이것/이 사람), 那个(nàge, 저것/저 사람)\n문법: 跟~共情 (~와 공감하다)\n회화: 跟他共情 (그와 공감해)"
     },
@@ -366,15 +366,15 @@
       "start": 303.44,
       "end": 304.6,
       "zh": "我告诉你猫咪，",
-      "pinyin": "Wǒ gàosù nǐ māomī,",
+      "pinyin": "Wǒ gàosu nǐ māomī,",
       "ko": "내가 말하는데 왕먀오,",
-      "note": "단어: 告诉(gàosù, 말하다)\n문법: 我告诉你 (내가 너에게 말하는데)\n회화: 我告诉你 (내가 말하는데)"
+      "note": "단어: 告诉(gàosu, 말하다)\n문법: 我告诉你 (내가 너에게 말하는데)\n회화: 我告诉你 (내가 말하는데)"
     },
     {
       "start": 304.76,
       "end": 308.84,
       "zh": "你要尝试跟你敌人共情的时候，就已经颠覆了你的是非观，懂吗？",
-      "pinyin": "nǐ yào chángshì gēn nǐ dírén gòngqíng de shíhòu, jiù yǐjīng diānfù le nǐ de shìfēiguān, dǒng ma?",
+      "pinyin": "nǐ yào chángshì gēn nǐ dírén gòngqíng de shíhou, jiù yǐjīng diānfù le nǐ de shìfēiguān, dǒng ma?",
       "ko": "네가 적과 공감하려고 시도하는 순간, 이미 네 시비관은 뒤집힌 거야, 알겠어?",
       "note": "단어: 尝试(chángshì, 시도하다), 敌人(dírén, 적), 颠覆(diānfù, 뒤집다), 是非观(shìfēiguān, 시비관)\n문법: ~的时候 (할 때)\n회화: 懂吗? (알겠어?)"
     },
@@ -398,7 +398,7 @@
       "start": 327.08,
       "end": 330.8,
       "zh": "你到时候面临的情况，肯定比我们预料的更复杂。",
-      "pinyin": "Nǐ dào shíhòu miànlín de qíngkuàng, kěndìng bǐ wǒmen yùliào de gèng fùzá.",
+      "pinyin": "Nǐ dào shíhou miànlín de qíngkuàng, kěndìng bǐ wǒmen yùliào de gèng fùzá.",
       "ko": "당신이 그때 마주할 상황은 분명 우리가 예상한 것보다 더 복잡할 거예요.",
       "note": "단어: 面临(miànlín, 마주하다), 情况(qíngkuàng, 상황), 预料(yùliào, 예상하다), 复杂(fùzá, 복잡하다)\n문법: A比B+형용사 (A가 B보다 ~하다)\n회화: 更复杂 (더 복잡해)"
     },
@@ -430,9 +430,9 @@
       "start": 345.48,
       "end": 346.2,
       "zh": "我明白。",
-      "pinyin": "Wǒ míngbái.",
+      "pinyin": "Wǒ míngbai.",
       "ko": "알겠어요.",
-      "note": "단어: 明白(míngbái, 이해하다/알다)\n회화: 我明白 (알겠어)"
+      "note": "단어: 明白(míngbai, 이해하다/알다)\n회화: 我明白 (알겠어)"
     },
     {
       "start": 348.8,
@@ -454,9 +454,9 @@
       "start": 405.88,
       "end": 406.48,
       "zh": "我知道。",
-      "pinyin": "Wǒ zhīdào.",
+      "pinyin": "Wǒ zhīdao.",
       "ko": "알아요.",
-      "note": "단어: 知道(zhīdào, 알다)\n회화: 我知道 (알아)"
+      "note": "단어: 知道(zhīdao, 알다)\n회화: 我知道 (알아)"
     },
     {
       "start": 412.6,
@@ -582,9 +582,9 @@
       "start": 745.4,
       "end": 748.6,
       "zh": "我们刚刚帮着降临派收拾了拯救派，",
-      "pinyin": "Wǒmen gānggāng bāngzhe Jiànglínpài shōushí le Zhěngjiùpài,",
+      "pinyin": "Wǒmen gānggāng bāngzhe Jiànglínpài shōushi le Zhěngjiùpài,",
       "ko": "우리가 방금 강림파를 도와 구원파를 처리했는데,",
-      "note": "단어: 刚刚(gānggāng, 방금), 降临派(Jiànglínpài, 강림파), 收拾(shōushí, 처리하다), 拯救派(Zhěngjiùpài, 구원파)\n문법: ~了 (동작의 완료)\n회화: 收拾了 (처리했어)"
+      "note": "단어: 刚刚(gānggāng, 방금), 降临派(Jiànglínpài, 강림파), 收拾(shōushi, 처리하다), 拯救派(Zhěngjiùpài, 구원파)\n문법: ~了 (동작의 완료)\n회화: 收拾了 (처리했어)"
     },
     {
       "start": 748.6,
@@ -830,7 +830,7 @@
       "start": 1121.8,
       "end": 1122.88,
       "zh": "请你把话说清楚。",
-      "pinyin": "Qǐng nǐ bǎ huà shuō qīngchǔ.",
+      "pinyin": "Qǐng nǐ bǎ huà shuō qīngchu.",
       "ko": "말을 똑바로 하세요.",
       "note": "문법: 把 + 목적어 + 동사 (말을 명확히 하라는 뜻)\n회화: 상대방의 말이 불분명할 때 '똑바로 말하라'는 뜻으로 씁니다."
     },
@@ -1086,9 +1086,9 @@
       "start": 1446.8,
       "end": 1449.6,
       "zh": "那因为我要是出什么事，帮我照顾一下老婆孩子。",
-      "pinyin": "Nà yīnwèi wǒ yàoshi chū shénme shì, bāng wǒ zhàogù yíxià lǎopó háizi.",
+      "pinyin": "Nà yīnwèi wǒ yàoshi chū shénme shì, bāng wǒ zhàogu yíxià lǎopó háizi.",
       "ko": "그럼 제가 무슨 일이 생기면, 제 아내와 아이를 좀 돌봐주세요.",
-      "note": "단어: 因为(yīnwèi, 왜냐하면), 出事(chūshì, 무슨 일이 생기다), 照顾(zhàogù, 돌보다), 老婆(lǎopó, 아내), 孩子(háizi, 아이)\n문법: 要是~ (만약 ~라면)\n회화: 照顾一下 (좀 돌봐줘)"
+      "note": "단어: 因为(yīnwèi, 왜냐하면), 出事(chūshì, 무슨 일이 생기다), 照顾(zhàogu, 돌보다), 老婆(lǎopó, 아내), 孩子(háizi, 아이)\n문법: 要是~ (만약 ~라면)\n회화: 照顾一下 (좀 돌봐줘)"
     },
     {
       "start": 1451.6,
@@ -1118,7 +1118,7 @@
       "start": 1664.0,
       "end": 1673.8,
       "zh": "但你们所有人都不知道，这个目标从一开始就存在。",
-      "pinyin": "dàn nǐmen suǒyǒu rén dōu bù zhīdào, zhège mùbiāo cóng yì kāishǐ jiù cúnzài.",
+      "pinyin": "dàn nǐmen suǒyǒu rén dōu bù zhīdao, zhège mùbiāo cóng yì kāishǐ jiù cúnzài.",
       "ko": "하지만 여러분 모두가 모르는 사실이 있는데, 이 목표는 처음부터 존재했습니다.",
       "note": "단어: 目标(mùbiāo, 목표), 一开始(yìkāishǐ, 처음부터)\n문법: 从~开始: ~부터 시작하다"
     },
@@ -1150,7 +1150,7 @@
       "start": 1723.8,
       "end": 1726.88,
       "zh": "我直到很久以后才知道伊文斯的真实想法。",
-      "pinyin": "wǒ zhídào hěnjiǔ yǐhòu cái zhīdào yīwénsī de zhēnshí xiǎngfǎ.",
+      "pinyin": "wǒ zhídào hěnjiǔ yǐhòu cái zhīdao yīwénsī de zhēnshí xiǎngfǎ.",
       "ko": "저는 한참 뒤에야 에반스의 진짜 생각을 알게 되었습니다.",
       "note": "문법: 直到~才~: ~하고 나서야 비로소 ~하다\n단어: 真实(zhēnshí, 진실한), 想法(xiǎngfǎ, 생각)"
     },
@@ -1166,7 +1166,7 @@
       "start": 1744.12,
       "end": 1751.88,
       "zh": "然而，地球三体组织所做的一些事情，让我的努力变得不可能。",
-      "pinyin": "rán'ér, dìqiú sāntǐ zǔzhī suǒ zuò de yìxiē shìqíng, ràng wǒ de nǔlì biàn de bù kěnéng.",
+      "pinyin": "rán'ér, dìqiú sāntǐ zǔzhī suǒ zuò de yìxiē shìqing, ràng wǒ de nǔlì biàn de bù kěnéng.",
       "ko": "하지만 지구 삼체 조직이 저지른 몇 가지 일들 때문에 제 노력은 불가능해졌습니다.",
       "note": "단어: 然而(rán'ér, 그러나), 努力(nǔlì, 노력), 不可能(bù kěnéng, 불가능하다)"
     },
@@ -1254,7 +1254,7 @@
       "start": 1814.4,
       "end": 1817.36,
       "zh": "你后来才知道这一点。",
-      "pinyin": "nǐ hòulái cái zhīdào zhè yìdiǎn.",
+      "pinyin": "nǐ hòulái cái zhīdao zhè yìdiǎn.",
       "ko": "당신은 나중에야 그 점을 알게 되었군요.",
       "note": "문법: ~才~: ~하고 나서야 비로소 ~하다"
     },
@@ -1262,9 +1262,9 @@
       "start": 1817.36,
       "end": 1821.08,
       "zh": "她死的原因是因为她知道的太多了。",
-      "pinyin": "tā sǐ de yuányīn shì yīnwèi tā zhīdào de tài duō le.",
+      "pinyin": "tā sǐ de yuányīn shì yīnwèi tā zhīdao de tài duō le.",
       "ko": "그녀가 죽은 이유는 너무 많은 것을 알았기 때문입니다.",
-      "note": "단어: 原因(yuányīn, 이유), 知道(zhīdào, 알다)"
+      "note": "단어: 原因(yuányīn, 이유), 知道(zhīdao, 알다)"
     },
     {
       "start": 1821.08,
@@ -1366,7 +1366,7 @@
       "start": 2216.56,
       "end": 2220.48,
       "zh": "其实，雷政委和我，只是想弄清楚太阳辐射的规律和特性。",
-      "pinyin": "qíshí, léi zhèngwěi hé wǒ, zhǐshì xiǎng nòng qīngchǔ tàiyáng fúshè de guīlǜ hé tèxìng.",
+      "pinyin": "qíshí, léi zhèngwěi hé wǒ, zhǐshì xiǎng nòng qīngchu tàiyáng fúshè de guīlǜ hé tèxìng.",
       "ko": "사실, 레이 정위와 저는 단지 태양 복사의 규칙과 특성을 명확히 하고 싶었을 뿐입니다.",
       "note": "단어: 规律(guīlǜ, 규칙/법칙), 特性(tèxìng, 특성)\n문법: 弄清楚: 명확히 하다/알아내다"
     },

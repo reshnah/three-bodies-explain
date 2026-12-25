@@ -78,7 +78,7 @@
       "start": 166.88,
       "end": 169.4,
       "zh": "你知道红岸基地的目的是干嘛的吗？",
-      "pinyin": "nǐ zhīdào Hóng'àn jīdì de mùdì shì gànmá de ma?",
+      "pinyin": "nǐ zhīdao Hóng'àn jīdì de mùdì shì gànmá de ma?",
       "ko": "홍안 기지의 목적이 뭔지 알아?",
       "note": "단어: 目的(mùdì, 목적), 干嘛(gànmá, 무엇을 하다/왜)\n문법: ~的吗(의문문)"
     },
@@ -110,7 +110,7 @@
       "start": 179.88,
       "end": 180.76,
       "zh": "你早就知道了？",
-      "pinyin": "nǐ zǎojiù zhīdào le?",
+      "pinyin": "nǐ zǎojiù zhīdao le?",
       "ko": "너 진작 알고 있었어?",
       "note": "단어: 早就(zǎojiù, 진작/일찍이)\n문법: ~了(상태 변화)"
     },
@@ -182,9 +182,9 @@
       "start": 208.72,
       "end": 209.88,
       "zh": "她跟申玉飞什么关系？",
-      "pinyin": "tā gēn Shēn Yùfēi shénme guānxì?",
+      "pinyin": "tā gēn Shēn Yùfēi shénme guānxi?",
       "ko": "그녀와 선위페이는 무슨 관계야?",
-      "note": "단어: 关系(guānxì, 관계)\n문법: A 跟 B + 관계(질문)"
+      "note": "단어: 关系(guānxi, 관계)\n문법: A 跟 B + 관계(질문)"
     },
     {
       "start": 210.52,
@@ -222,7 +222,7 @@
       "start": 217.68,
       "end": 219.0,
       "zh": "叶教授跟红参厂没关系。",
-      "pinyin": "Yè jiàoshòu gēn hóngshēn chǎng méi guānxì.",
+      "pinyin": "Yè jiàoshòu gēn hóngshēn chǎng méi guānxi.",
       "ko": "예 교수님은 홍삼 공장과 관계없어.",
       "note": "단어: 教授(jiàoshòu, 교수), 没关系(méiguānxì, 관계없다)"
     },
@@ -494,15 +494,15 @@
       "start": 1138.6,
       "end": 1139.44,
       "zh": "我知道。",
-      "pinyin": "Wǒ zhīdào.",
+      "pinyin": "Wǒ zhīdao.",
       "ko": "알고 있어요.",
-      "note": "단어: 知道(zhīdào, 알다)\n회화: 상대방의 말을 이해했을 때 '알아요'라는 뜻으로 자주 써요."
+      "note": "단어: 知道(zhīdao, 알다)\n회화: 상대방의 말을 이해했을 때 '알아요'라는 뜻으로 자주 써요."
     },
     {
       "start": 1139.76,
       "end": 1142.16,
       "zh": "我知道您对地外文明的研究是国家机密。",
-      "pinyin": "Wǒ zhīdào nín duì dìwài wénmíng de yánjiū shì guójiā jīmì.",
+      "pinyin": "Wǒ zhīdao nín duì dìwài wénmíng de yánjiū shì guójiā jīmì.",
       "ko": "당신의 외계 문명 연구가 국가 기밀인 거 알고 있어요.",
       "note": "단어: 文明(wénmíng, 문명), 研究(yánjiū, 연구), 机密(jīmì, 기밀)\n문법: 对~: '~에 대하여'라는 뜻이에요."
     },
@@ -622,9 +622,9 @@
       "start": 1235.92,
       "end": 1238.92,
       "zh": "那时地球还在不在都不知道。",
-      "pinyin": "Nà shí dìqiú hái zài bú zài dōu bù zhīdào.",
+      "pinyin": "Nà shí dìqiú hái zài bú zài dōu bù zhīdao.",
       "ko": "그때 지구가 여전히 존재할지도 모르잖아요.",
-      "note": "단어: 地球(dìqiú, 지구), 知道(zhīdào, 알다)\n문법: A+不+A: 'A인지 아닌지(의문문)'"
+      "note": "단어: 地球(dìqiú, 지구), 知道(zhīdao, 알다)\n문법: A+不+A: 'A인지 아닌지(의문문)'"
     },
     {
       "start": 1239.0,
@@ -886,7 +886,7 @@
       "start": 1338.4,
       "end": 1339.6,
       "zh": "只有你的叶老师知道。",
-      "pinyin": "Zhǐyǒu nǐ de Yè lǎoshī zhīdào.",
+      "pinyin": "Zhǐyǒu nǐ de Yè lǎoshī zhīdao.",
       "ko": "당신의 예 선생님만 알겠죠.",
       "note": "단어: 只有(zhǐyǒu, 오직 ~만)"
     },
@@ -910,9 +910,9 @@
       "start": 1343.2,
       "end": 1344.4,
       "zh": "怎么没告诉我们有黑白无常呢？",
-      "pinyin": "Zěnme méi gàosù wǒmen yǒu hēibáiwúcháng ne?",
+      "pinyin": "Zěnme méi gàosu wǒmen yǒu hēibáiwúcháng ne?",
       "ko": "왜 우리한테 흑백무상이 있다는 말은 안 했죠?",
-      "note": "단어: 告诉(gàosù, 말하다), 黑白无常(hēibáiwúcháng, 흑백무상)"
+      "note": "단어: 告诉(gàosu, 말하다), 黑白无常(hēibáiwúcháng, 흑백무상)"
     },
     {
       "start": 1344.4,
@@ -990,7 +990,7 @@
       "start": 1544.24,
       "end": 1546.56,
       "zh": "你知道波粒二象性吗？",
-      "pinyin": "nǐ zhīdào bōlì èrxiàngxìng ma?",
+      "pinyin": "nǐ zhīdao bōlì èrxiàngxìng ma?",
       "ko": "파동-입자 이중성을 아시나요?",
       "note": "단어: 波粒二象性(bōlì èrxiàngxìng, 파동-입자 이중성)\n회화: ~吗? (~인가요?)"
     },
@@ -998,7 +998,7 @@
       "start": 1546.56,
       "end": 1548.0,
       "zh": "怎么可能不知道？",
-      "pinyin": "zěnme kěnéng bù zhīdào?",
+      "pinyin": "zěnme kěnéng bù zhīdao?",
       "ko": "어떻게 모를 수가 있겠어요?",
       "note": "문법: 怎么可能 + 동사 (어떻게 ~할 수 있겠어?)"
     },
@@ -1038,9 +1038,9 @@
       "start": 1557.88,
       "end": 1558.88,
       "zh": "能说清楚吗？",
-      "pinyin": "néng shuō qīngchǔ ma?",
+      "pinyin": "néng shuō qīngchu ma?",
       "ko": "정확히 말씀해 주시겠어요?",
-      "note": "단어: 清楚(qīngchǔ, 분명하다/명확하다)\n문법: 동사 + 清楚 (결과보어: ~해서 분명해지다)"
+      "note": "단어: 清楚(qīngchu, 분명하다/명확하다)\n문법: 동사 + 清楚 (결과보어: ~해서 분명해지다)"
     },
     {
       "start": 1561.36,
@@ -1110,7 +1110,7 @@
       "start": 1574.64,
       "end": 1575.4,
       "zh": "我哪儿知道？",
-      "pinyin": "wǒ nǎr zhīdào?",
+      "pinyin": "wǒ nǎr zhīdao?",
       "ko": "제가 어떻게 알겠어요?",
       "note": "회화: 我哪儿知道? (제가 어떻게 알아요?)"
     },
@@ -1566,9 +1566,9 @@
       "start": 2321.96,
       "end": 2323.88,
       "zh": "顺便借宿几天看个老朋友。",
-      "pinyin": "shùnbiàn jièsù jǐ tiān kàn gè lǎo péngyǒu.",
+      "pinyin": "shùnbiàn jièsù jǐ tiān kàn gè lǎo péngyou.",
       "ko": "겸사겸사 며칠 묵으면서 오랜 친구를 보러 오셨다나 봐.",
-      "note": "단어: 顺便(shùnbiàn, 겸사겸사/지나가는 김에), 借宿(jièsù, 묵다/하룻밤 자다), 朋友(péngyǒu, 친구)"
+      "note": "단어: 顺便(shùnbiàn, 겸사겸사/지나가는 김에), 借宿(jièsù, 묵다/하룻밤 자다), 朋友(péngyou, 친구)"
     },
     {
       "start": 2325.76,
@@ -1718,23 +1718,23 @@
       "start": 2452.12,
       "end": 2453.72,
       "zh": "在见 见老朋友。",
-      "pinyin": "zài jiàn jiàn lǎo péngyǒu.",
+      "pinyin": "zài jiàn jiàn lǎo péngyou.",
       "ko": "옛친구를 만나고 있다고 했지.",
-      "note": "단어: 见(jiàn, 만나다), 老朋友(lǎo péngyǒu, 오랜 친구)"
+      "note": "단어: 见(jiàn, 만나다), 老朋友(lǎo péngyou, 오랜 친구)"
     },
     {
       "start": 2455.32,
       "end": 2456.32,
       "zh": "究竟是什么老朋友啊？",
-      "pinyin": "jiūjìng shì shénme lǎo péngyǒu a?",
+      "pinyin": "jiūjìng shì shénme lǎo péngyou a?",
       "ko": "도대체 어떤 오랜 친구라는 거야?",
-      "note": "단어: 究竟(jiūjìng, 도대체), 老朋友(lǎo péngyǒu, 오랜 친구)\n문법: 究竟: 도대체 (의문 강조)"
+      "note": "단어: 究竟(jiūjìng, 도대체), 老朋友(lǎo péngyou, 오랜 친구)\n문법: 究竟: 도대체 (의문 강조)"
     },
     {
       "start": 2456.6,
       "end": 2459.4,
       "zh": "他在这生活了这么多年来，应该有不少朋友。",
-      "pinyin": "tā zài zhè shēnghuó le zhème duō nián lái, yīnggāi yǒu bùshǎo péngyǒu.",
+      "pinyin": "tā zài zhè shēnghuó le zhème duō nián lái, yīnggāi yǒu bùshǎo péngyou.",
       "ko": "그녀가 이곳에서 이렇게 오랫동안 살았으니, 친구가 적지 않을 거야.",
       "note": "단어: 生活(shēnghuó, 살다/생활하다), 应该(yīnggāi, ~해야 한다/~일 것이다), 不少(bùshǎo, 적지 않다/많다)\n문법: 应该: ~일 것이다, 틀림없다"
     },
@@ -1742,9 +1742,9 @@
       "start": 2502.84,
       "end": 2504.04,
       "zh": "老朋友。",
-      "pinyin": "lǎo péngyǒu.",
+      "pinyin": "lǎo péngyou.",
       "ko": "오랜 친구.",
-      "note": "단어: 老(lǎo, 늙은/오래된), 朋友(péngyǒu, 친구)"
+      "note": "단어: 老(lǎo, 늙은/오래된), 朋友(péngyou, 친구)"
     },
     {
       "start": 2530.84,

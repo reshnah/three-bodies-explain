@@ -110,7 +110,7 @@
       "start": 414.0,
       "end": 415.6,
       "zh": "那就是我们晚上所看到的星星。",
-      "pinyin": "Nà jiùshì wǒmen wǎnshàng suǒ kàndào de xīngxīng.",
+      "pinyin": "Nà jiùshì wǒmen wǎnshang suǒ kàndào de xīngxīng.",
       "ko": "그게 바로 우리가 밤에 보는 별들이에요.",
       "note": "단어: 星星(xīngxīng, 별)\n문법: 所 + 동사: '~하는 바(것)'"
     },
@@ -246,9 +246,9 @@
       "start": 530.96,
       "end": 532.36,
       "zh": "让你了解整个事情。",
-      "pinyin": "ràng nǐ liǎojiě zhěnggè shìqíng.",
+      "pinyin": "ràng nǐ liǎojiě zhěnggè shìqing.",
       "ko": "전체적인 상황을 이해시키려는 거예요.",
-      "note": "단어: 了解(liǎojiě, 이해하다), 整个(zhěnggè, 전체의), 事情(shìqíng, 일/상황)\n문법: 让 A B (A에게 B하게 시키다/하게 하다)는 사역 동사로 자주 쓰입니다."
+      "note": "단어: 了解(liǎojiě, 이해하다), 整个(zhěnggè, 전체의), 事情(shìqing, 일/상황)\n문법: 让 A B (A에게 B하게 시키다/하게 하다)는 사역 동사로 자주 쓰입니다."
     },
     {
       "start": 533.08,
@@ -398,15 +398,15 @@
       "start": 575.76,
       "end": 577.08,
       "zh": "你知道一套多少钱吗？",
-      "pinyin": "nǐ zhīdào yí tào duōshǎo qián ma?",
+      "pinyin": "nǐ zhīdao yí tào duōshǎo qián ma?",
       "ko": "한 세트에 얼마인지 알아?",
-      "note": "단어: 知道(zhīdào, 알다), 多少钱(duōshǎo qián, 얼마)\n문법: '얼마인가요?'는 '多少钱?'으로 묻습니다."
+      "note": "단어: 知道(zhīdao, 알다), 多少钱(duōshǎo qián, 얼마)\n문법: '얼마인가요?'는 '多少钱?'으로 묻습니다."
     },
     {
       "start": 577.32,
       "end": 579.16,
       "zh": "你知道审批流程有多复杂吗？",
-      "pinyin": "nǐ zhīdào shěnpī liúchéng yǒu duō fùzá ma?",
+      "pinyin": "nǐ zhīdao shěnpī liúchéng yǒu duō fùzá ma?",
       "ko": "승인 절차가 얼마나 복잡한지 알아?",
       "note": "단어: 审批(shěnpī, 승인하다), 流程(liúchéng, 절차), 复杂(fùzá, 복잡하다)\n문법: 有多 + 형용사 + 吗? (~가 얼마나 ~한지 아나요?)는 강조 질문입니다."
     },
@@ -502,9 +502,9 @@
       "start": 626.52,
       "end": 627.32,
       "zh": "很多事情，",
-      "pinyin": "hěnduō shìqíng,",
+      "pinyin": "hěnduō shìqing,",
       "ko": "많은 일들을",
-      "note": "단어: 很多(hěnduō, 많은), 事情(shìqíng, 일)\n회화: '많은 것'은 '很多东西'라고도 합니다."
+      "note": "단어: 很多(hěnduō, 많은), 事情(shìqing, 일)\n회화: '많은 것'은 '很多东西'라고도 합니다."
     },
     {
       "start": 627.84,
@@ -526,7 +526,7 @@
       "start": 636.12,
       "end": 637.88,
       "zh": "让更多的人知道真相。",
-      "pinyin": "ràng gèng duō de rén zhīdào zhēnxiàng.",
+      "pinyin": "ràng gèng duō de rén zhīdao zhēnxiàng.",
       "ko": "더 많은 사람들이 진실을 알게 하는 것.",
       "note": "단어: 更多(gèng duō, 더 많은), 真相(zhēnxiàng, 진실)\n문법: 让 + 사람 + 동사는 '~하게 하다'는 사역 표현입니다."
     },
@@ -542,7 +542,7 @@
       "start": 641.52,
       "end": 644.24,
       "zh": "我都不知道，科技对环境的危害这么大。",
-      "pinyin": "wǒ dōu bù zhīdào, kējì duì huánjìng de wēihài zhème dà.",
+      "pinyin": "wǒ dōu bù zhīdao, kējì duì huánjìng de wēihài zhème dà.",
       "ko": "과학 기술이 환경에 이렇게 큰 해를 끼치는지 몰랐어요.",
       "note": "단어: 科技(kējì, 과학기술), 环境(huánjìng, 환경), 危害(wēihài, 위해/해)\n문법: 对 A 的 B (A에 대한 B)는 명사를 수식하는 구조입니다."
     },
@@ -590,9 +590,9 @@
       "start": 665.16,
       "end": 669.48,
       "zh": "当你把你们换成我们的时候，就不会问这个问题。",
-      "pinyin": "dāng nǐ bǎ nǐmen huànchéng wǒmen de shíhòu, jiù bú huì wèn zhège wèntí.",
+      "pinyin": "dāng nǐ bǎ nǐmen huànchéng wǒmen de shíhou, jiù bú huì wèn zhège wèntí.",
       "ko": "너희를 우리로 바꾸면, 이런 질문은 안 하게 될 거야.",
-      "note": "단어: 换成(huànchéng, ~로 바꾸다), 时候(shíhòu, ~할 때)\n문법: 把 + 목적어 + 동사 구문은 목적어를 처리하는 방식입니다."
+      "note": "단어: 换成(huànchéng, ~로 바꾸다), 时候(shíhou, ~할 때)\n문법: 把 + 목적어 + 동사 구문은 목적어를 처리하는 방식입니다."
     },
     {
       "start": 1021.16,
@@ -638,7 +638,7 @@
       "start": 1035.72,
       "end": 1040.0,
       "zh": "我知道怎么制造实用的东西。",
-      "pinyin": "Wǒ zhīdào zěnme zhìzào shíyòng de dōngxi.",
+      "pinyin": "Wǒ zhīdao zěnme zhìzào shíyòng de dōngxi.",
       "ko": "저는 실용적인 물건을 만드는 법을 압니다.",
       "note": "단어: 制造(zhìzào, 제조하다), 实用(shíyòng, 실용적)\n회화: 怎么 + 동사: 어떻게 ~하는지"
     },
@@ -646,7 +646,7 @@
       "start": 1040.0,
       "end": 1042.0,
       "zh": "我不知道。",
-      "pinyin": "Wǒ bù zhīdào.",
+      "pinyin": "Wǒ bù zhīdao.",
       "ko": "저는 모릅니다.",
       "note": "회화: 가장 기본적이고 필수적인 부정 표현"
     },
@@ -718,7 +718,7 @@
       "start": 1103.0,
       "end": 1107.0,
       "zh": "让更多的人知道真相。",
-      "pinyin": "Ràng gèng duō de rén zhīdào zhēnxiàng.",
+      "pinyin": "Ràng gèng duō de rén zhīdao zhēnxiàng.",
       "ko": "더 많은 사람이 진실을 알게 하는 것입니다.",
       "note": "단어: 真相(zhēnxiàng, 진상/진실)\n문법: 让 + 목적어 + 동사: ~가 ~하게 하다"
     },
@@ -726,7 +726,7 @@
       "start": 1107.0,
       "end": 1112.0,
       "zh": "没有看到这些资料之前，我都不知道，科技对环境的危害这么大。",
-      "pinyin": "Méiyǒu kàn dào zhèxiē zīliào zhīqián, wǒ dōu bù zhīdào, kējì duì huánjìng de wēihài zhème dà.",
+      "pinyin": "Méiyǒu kàn dào zhèxiē zīliào zhīqián, wǒ dōu bù zhīdao, kējì duì huánjìng de wēihài zhème dà.",
       "ko": "이 자료들을 보기 전까지는 과학기술이 환경에 끼치는 위해가 이렇게 큰 줄 몰랐습니다.",
       "note": "단어: 资料(zīliào, 자료), 之前(zhīqián, ~전)\n문법: ~之前: ~하기 전에"
     },
@@ -774,7 +774,7 @@
       "start": 1128.0,
       "end": 1132.0,
       "zh": "当你们把你们换成我们的时候，就不会问这个问题。",
-      "pinyin": "Dāng nǐmen bǎ nǐmen huànchéng wǒmen de shíhòu, jiù bú huì wèn zhège wèntí.",
+      "pinyin": "Dāng nǐmen bǎ nǐmen huànchéng wǒmen de shíhou, jiù bú huì wèn zhège wèntí.",
       "ko": "당신들이 '당신들'을 '우리'로 바꿀 때가 되면, 이런 질문은 하지 않게 될 겁니다.",
       "note": "단어: 换成(huànchéng, ~로 바꾸다), 问题(wèntí, 문제/질문)\n문법: 把 + 목적어 + 동사: ~을 ~하다"
     },
@@ -846,9 +846,9 @@
       "start": 1527.56,
       "end": 1529.72,
       "zh": "还想玩什么？告诉叔叔。",
-      "pinyin": "hái xiǎng wán shénme? gàosù shūshu.",
+      "pinyin": "hái xiǎng wán shénme? gàosu shūshu.",
       "ko": "또 뭐 하고 싶니? 삼촌한테 말해봐.",
-      "note": "단어: 想(xiǎng, ~하고 싶다), 告诉(gàosù, 말하다/알려주다)\n문법: 还 + 동사 (또 ~하다)\n회화: '告诉叔叔'는 아이에게 친근하게 말할 때 쓰는 표현이에요."
+      "note": "단어: 想(xiǎng, ~하고 싶다), 告诉(gàosu, 말하다/알려주다)\n문법: 还 + 동사 (또 ~하다)\n회화: '告诉叔叔'는 아이에게 친근하게 말할 때 쓰는 표현이에요."
     },
     {
       "start": 1529.72,
@@ -934,9 +934,9 @@
       "start": 1560.84,
       "end": 1562.48,
       "zh": "我儿子小的时候，",
-      "pinyin": "wǒ érzi xiǎo de shíhòu,",
+      "pinyin": "wǒ érzi xiǎo de shíhou,",
       "ko": "우리 아들이 어렸을 때,",
-      "note": "단어: 儿子(érzi, 아들), 小的时候(xiǎo de shíhòu, 어렸을 때)\n문법: ~的时候 (~할 때)\n회화: '小的时候'는 과거를 회상할 때 자주 써요."
+      "note": "단어: 儿子(érzi, 아들), 小的时候(xiǎo de shíhou, 어렸을 때)\n문법: ~的时候 (~할 때)\n회화: '小的时候'는 과거를 회상할 때 자주 써요."
     },
     {
       "start": 1562.48,
@@ -966,7 +966,7 @@
       "start": 1569.48,
       "end": 1572.84,
       "zh": "谁知道明天会发生什么，对吧？",
-      "pinyin": "shéi zhīdào míngtiān huì fāshēng shénme, duì ba?",
+      "pinyin": "shéi zhīdao míngtiān huì fāshēng shénme, duì ba?",
       "ko": "내일 무슨 일이 일어날지 누가 알겠어요, 그렇죠?",
       "note": "단어: 发生(fāshēng, 발생하다/일어나다)\n문법: ~对吧? (~이지, 그렇지?)\n회화: '谁知道'는 미래의 불확실성을 말할 때 써요."
     },
@@ -1110,7 +1110,7 @@
       "start": 2137.92,
       "end": 2139.64,
       "zh": "你要是早告诉我这游戏是什么，",
-      "pinyin": "Nǐ yàoshi zǎo gàosù wǒ zhè yóuxì shì shénme,",
+      "pinyin": "Nǐ yàoshi zǎo gàosu wǒ zhè yóuxì shì shénme,",
       "ko": "이 게임이 어떤 건지 진작 알려줬더라면,",
       "note": "문법: 要是(yàoshi, 만약 ~라면) + 早(zǎo, 진작/일찍)"
     },
@@ -1126,7 +1126,7 @@
       "start": 2140.92,
       "end": 2142.32,
       "zh": "她们只知道杀怪。",
-      "pinyin": "Tāmen zhǐ zhīdào shā guài.",
+      "pinyin": "Tāmen zhǐ zhīdao shā guài.",
       "ko": "그들은 몬스터 잡을 줄만 알거든요.",
       "note": "단어: 只(zhǐ, 오직/단지), 杀怪(shā guài, 몬스터를 죽이다)"
     },
@@ -1222,7 +1222,7 @@
       "start": 2209.32,
       "end": 2212.84,
       "zh": "只是有些事情我还没有想清楚，所以就暂时退出来了。",
-      "pinyin": "Zhǐshì yǒuxiē shìqíng wǒ hái méiyǒu xiǎng qīngchǔ, suǒyǐ jiù zànshí tuì chūlái le.",
+      "pinyin": "Zhǐshì yǒuxiē shìqing wǒ hái méiyǒu xiǎng qīngchu, suǒyǐ jiù zànshí tuì chūlái le.",
       "ko": "다만 아직 정리가 안 된 부분이 있어서 잠시 나왔어요.",
       "note": "단어: 暂时(zànshí, 잠시), 退出来(tuì chūlái, 나오다/퇴장하다)"
     },
@@ -1334,9 +1334,9 @@
       "start": 2253.68,
       "end": 2255.44,
       "zh": "那就是我们晚上所看到的星星。",
-      "pinyin": "Nà jiùshì wǒmen wǎnshàng suǒ kàndào de xīngxīng.",
+      "pinyin": "Nà jiùshì wǒmen wǎnshang suǒ kàndào de xīngxīng.",
       "ko": "그게 바로 우리가 밤에 보는 별들이에요.",
-      "note": "단어: 晚上(wǎnshàng, 밤), 星星(xīngxīng, 별)"
+      "note": "단어: 晚上(wǎnshang, 밤), 星星(xīngxīng, 별)"
     },
     {
       "start": 2256.04,

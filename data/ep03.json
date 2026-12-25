@@ -622,7 +622,7 @@
       "start": 599.04,
       "end": 600.44,
       "zh": "洗出来的时候就有了。",
-      "pinyin": "xǐ chūlái de shíhòu jiù yǒu le.",
+      "pinyin": "xǐ chūlái de shíhou jiù yǒu le.",
       "ko": "현상했을 때부터 있었어.",
       "note": "단어: 洗(xǐ, 현상하다)"
     },
@@ -742,7 +742,7 @@
       "start": 669.0,
       "end": 669.96,
       "zh": "我知道了。",
-      "pinyin": "wǒ zhīdào le",
+      "pinyin": "wǒ zhīdao le",
       "ko": "알겠습니다.",
       "note": "문법: 동사 + 了 (상태 변화/완료)\n회화: 상대방의 설명을 이해했을 때 씁니다."
     },
@@ -758,7 +758,7 @@
       "start": 1072.32,
       "end": 1074.88,
       "zh": "如果她有什么异常，你告诉我。",
-      "pinyin": "rúguǒ tā yǒu shénme yìcháng, nǐ gàosù wǒ.",
+      "pinyin": "rúguǒ tā yǒu shénme yìcháng, nǐ gàosu wǒ.",
       "ko": "그녀에게 이상한 점이 있으면 저에게 알려주세요.",
       "note": "단어: 异常(yìcháng, 이상하다/비정상적이다)\n문법: 如果 A, (就) B: 만약 A라면 B하다"
     },
@@ -1062,15 +1062,15 @@
       "start": 1521.24,
       "end": 1522.24,
       "zh": "眼睛不舒服。",
-      "pinyin": "yǎnjīng bù shūfu.",
+      "pinyin": "yǎnjing bù shūfu.",
       "ko": "눈이 불편해.",
-      "note": "단어: 眼睛(yǎnjīng, 눈), 不舒服(bù shūfu, 불편하다/아프다)"
+      "note": "단어: 眼睛(yǎnjing, 눈), 不舒服(bù shūfu, 불편하다/아프다)"
     },
     {
       "start": 1523.84,
       "end": 1525.44,
       "zh": "眼睛不舒服你还开车？",
-      "pinyin": "yǎnjīng bù shūfu nǐ hái kāichē?",
+      "pinyin": "yǎnjing bù shūfu nǐ hái kāichē?",
       "ko": "눈이 불편한데 운전을 해?",
       "note": "단어: 开车(kāichē, 운전하다)\n문법: 还(hái, 여전히/아직도)"
     },
@@ -1078,7 +1078,7 @@
       "start": 1527.68,
       "end": 1528.96,
       "zh": "眼睛前没有东西。",
-      "pinyin": "yǎnjīng qián méiyǒu dōngxi.",
+      "pinyin": "yǎnjing qián méiyǒu dōngxi.",
       "ko": "눈앞에 아무것도 없어.",
       "note": "단어: 东西(dōngxi, 물건/것)"
     },
@@ -1270,7 +1270,7 @@
       "start": 1758.64,
       "end": 1807.2,
       "zh": "你想要知道心理压力怎么影响眼睛吗？上个月，我接诊了一个15岁的女孩，她在教室里突然看不见了，眼睛完全正常，经过一个月的心理治疗，突然就好了。",
-      "pinyin": "nǐ xiǎng yào zhīdào xīnlǐ yālì zěnme yǐngxiǎng yǎnjīng ma? shàng gè yuè, wǒ jiēzhěn le yíge 15 suì de nǚhái, tā zài jiàoshì lǐ tūrán kàn bújiàn le, yǎnjīng wánquán zhèngcháng, jīngguò yíge yuè de xīnlǐ zhìliáo, tūrán jiù hǎo le.",
+      "pinyin": "nǐ xiǎng yào zhīdao xīnlǐ yālì zěnme yǐngxiǎng yǎnjing ma? shàng gè yuè, wǒ jiēzhěn le yíge 15 suì de nǚhái, tā zài jiàoshì lǐ tūrán kàn bújiàn le, yǎnjing wánquán zhèngcháng, jīngguò yíge yuè de xīnlǐ zhìliáo, tūrán jiù hǎo le.",
       "ko": "심리적 스트레스가 어떻게 눈에 영향을 주는지 알고 싶으세요? 지난달에 15살 소녀를 진료했는데, 교실에서 갑자기 앞이 안 보인다고 했어요. 눈은 완전히 정상이었는데, 한 달간 심리 치료를 받고 갑자기 나았죠.",
       "note": "단어: 影响(yǐngxiǎng, 영향), 治疗(zhìliáo, 치료)\n문법: 怎么 + 동사 (어떻게 ~하는가)"
     },
@@ -1358,7 +1358,7 @@
       "start": 1905.2,
       "end": 1908.2,
       "zh": "想知道精神因素对视力影响到什么程度？",
-      "pinyin": "xiǎng zhīdào jīngshén yīnsù duì shìlì yǐngxiǎng dào shénme chéngdù?",
+      "pinyin": "xiǎng zhīdao jīngshén yīnsù duì shìlì yǐngxiǎng dào shénme chéngdù?",
       "ko": "정신적 요인이 시력에 어느 정도까지 영향을 미치는지 알고 싶으세요?",
       "note": "단어: 视力(shìlì, 시력), 程度(chéngdù, 정도)\n문법: ~到什么程度? (어느 정도까지 ~인가?)"
     },
@@ -1374,7 +1374,7 @@
       "start": 1912.2,
       "end": 1915.2,
       "zh": "经过所有检查，她的眼睛在生理上完全正常。",
-      "pinyin": "jīngguò suǒyǒu jiǎnchá, tā de yǎnjīng zài shēnglǐ shàng wánquán zhèngcháng.",
+      "pinyin": "jīngguò suǒyǒu jiǎnchá, tā de yǎnjing zài shēnglǐ shàng wánquán zhèngcháng.",
       "ko": "모든 검사를 거쳤지만, 그 아이의 눈은 생리학적으로 완전히 정상이었어요.",
       "note": "단어: 检查(jiǎnchá, 검사), 生理(shēnglǐ, 생리/생리학)\n문법: 在~上 (분야/측면에서)"
     },
@@ -1382,7 +1382,7 @@
       "start": 1915.2,
       "end": 1920.2,
       "zh": "后来，精神科的专家对她进行了一个月的心理治疗，又是突然间，她的眼睛恢复了正常视力。",
-      "pinyin": "hòulái, jīngshénkē de zhuānjiā duì tā jìnxíng le yíge yuè de xīnlǐ zhìliáo, yòu shì tūránjiān, tā de yǎnjīng huīfù le zhèngcháng shìlì.",
+      "pinyin": "hòulái, jīngshénkē de zhuānjiā duì tā jìnxíng le yíge yuè de xīnlǐ zhìliáo, yòu shì tūránjiān, tā de yǎnjing huīfù le zhèngcháng shìlì.",
       "ko": "나중에 정신과 전문의가 한 달간 심리 치료를 했는데, 또 갑자기 눈이 정상 시력을 회복했어요.",
       "note": "단어: 专家(zhuānjiā, 전문가), 恢复(huīfù, 회복하다)\n문법: 进行(jìnxíng, ~을 진행하다)"
     },
@@ -1550,9 +1550,9 @@
       "start": 2199.8,
       "end": 2201.08,
       "zh": "这有关系吗？",
-      "pinyin": "Zhè yǒu guānxì ma?",
+      "pinyin": "Zhè yǒu guānxi ma?",
       "ko": "그게 무슨 상관인가요?",
-      "note": "단어: 关系(guānxì, 관계/상관)\n문법: 有~吗? (상관이 있나요?)"
+      "note": "단어: 关系(guānxi, 관계/상관)\n문법: 有~吗? (상관이 있나요?)"
     },
     {
       "start": 2207.44,
@@ -1630,15 +1630,15 @@
       "start": 2240.8,
       "end": 2242.2,
       "zh": "告诉我你知道什么。",
-      "pinyin": "Gàosù wǒ nǐ zhīdào shénme.",
+      "pinyin": "Gàosu wǒ nǐ zhīdao shénme.",
       "ko": "당신이 아는 것을 말해주세요.",
-      "note": "단어: 告诉(gàosù, 말하다), 知道(zhīdào, 알다)"
+      "note": "단어: 告诉(gàosu, 말하다), 知道(zhīdao, 알다)"
     },
     {
       "start": 2242.32,
       "end": 2245.08,
       "zh": "这是我能告诉你的全部。",
-      "pinyin": "Zhè shì wǒ néng gàosù nǐ de quánbù.",
+      "pinyin": "Zhè shì wǒ néng gàosu nǐ de quánbù.",
       "ko": "이게 제가 당신에게 말할 수 있는 전부입니다.",
       "note": "단어: 全部(quánbù, 전부)\n문법: 能(할 수 있다)"
     },
@@ -1678,7 +1678,7 @@
       "start": 2257.32,
       "end": 2260.6,
       "zh": "你知道我们现在是全国唯一一家做纳米实验的吗？",
-      "pinyin": "Nǐ zhīdào wǒmen xiànzài shì quánguó wéiyī yì jiā zuò nàmǐ shíyàn de ma?",
+      "pinyin": "Nǐ zhīdao wǒmen xiànzài shì quánguó wéiyī yì jiā zuò nàmǐ shíyàn de ma?",
       "ko": "우리가 현재 전국에서 유일하게 나노 실험을 하는 곳인 거 아시나요?",
       "note": "단어: 全国(quánguó, 전국), 唯一(wéiyī, 유일한), 实验(shíyàn, 실험)"
     },
@@ -1686,7 +1686,7 @@
       "start": 2264.52,
       "end": 2267.6,
       "zh": "我知道我们现在的研究碰到了一些瓶颈。",
-      "pinyin": "Wǒ zhīdào wǒmen xiànzài de yánjiū pèngdào le yìxiē píngjǐng.",
+      "pinyin": "Wǒ zhīdao wǒmen xiànzài de yánjiū pèngdào le yìxiē píngjǐng.",
       "ko": "현재 우리 연구가 몇 가지 병목 현상에 부딪혔다는 건 압니다.",
       "note": "단어: 碰到(pèngdào, 부딪히다), 瓶颈(píngjǐng, 병목/난관)"
     },

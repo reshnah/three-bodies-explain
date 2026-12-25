@@ -22,9 +22,9 @@
       "start": 124.84,
       "end": 126.84,
       "zh": "发现她跟申玉菲有关系，这有什么大惊小怪的？",
-      "pinyin": "Fāxiàn tā gēn Shēn Yùfēi yǒu guānxì, zhè yǒu shé me dàjīngxiǎoguài de?",
+      "pinyin": "Fāxiàn tā gēn Shēn Yùfēi yǒu guānxi, zhè yǒu shé me dàjīngxiǎoguài de?",
       "ko": "그녀가 션위페이와 관계가 있다는 걸 발견한 게 뭐 그리 놀랄 일인가요?",
-      "note": "단어: 关系(guānxì, 관계), 大惊小怪(dàjīngxiǎoguài, 호들갑 떨다)\n회화: ~有什么大惊小怪的? (뭐가 그리 놀라워?)"
+      "note": "단어: 关系(guānxi, 관계), 大惊小怪(dàjīngxiǎoguài, 호들갑 떨다)\n회화: ~有什么大惊小怪的? (뭐가 그리 놀라워?)"
     },
     {
       "start": 129.84,
@@ -102,7 +102,7 @@
       "start": 153.68,
       "end": 155.6,
       "zh": "齐家屯就是我们要去的地方。",
-      "pinyin": "Qíjiātún jiùshì wǒmen yào qù de dìfāng.",
+      "pinyin": "Qíjiātún jiùshì wǒmen yào qù de dìfang.",
       "ko": "치자툰이 바로 우리가 가려는 곳이에요.",
       "note": "문법: 就是 (바로 ~이다)"
     },
@@ -110,9 +110,9 @@
       "start": 155.6,
       "end": 157.2,
       "zh": "你知道齐家屯有什么吗？",
-      "pinyin": "Nǐ zhīdào Qíjiātún yǒu shé me ma?",
+      "pinyin": "Nǐ zhīdao Qíjiātún yǒu shé me ma?",
       "ko": "치자툰에 뭐가 있는지 알아요?",
-      "note": "단어: 知道(zhīdào, 알다)"
+      "note": "단어: 知道(zhīdao, 알다)"
     },
     {
       "start": 158.2,
@@ -238,7 +238,7 @@
       "start": 714.92,
       "end": 717.28,
       "zh": "然后我们才知道接下来该怎么做。",
-      "pinyin": "Ránhòu wǒmen cái zhīdào jiēxiàlái gāi zěnme zuò.",
+      "pinyin": "Ránhòu wǒmen cái zhīdao jiēxiàlái gāi zěnme zuò.",
       "ko": "그래야 다음에 어떻게 해야 할지 알 수 있으니까요.",
       "note": "단어: 接下来(jiēxiàlái, 다음으로/앞으로)\n문법: 该怎么做: 어떻게 해야 하는가"
     },
@@ -310,7 +310,7 @@
       "start": 1061.72,
       "end": 1063.88,
       "zh": "知道了，辛苦了，有情况我再联系你。",
-      "pinyin": "Zhīdào le, xīnkǔ le, yǒu qíngkuàng wǒ zài liánxì nǐ.",
+      "pinyin": "Zhīdao le, xīnkǔ le, yǒu qíngkuàng wǒ zài liánxì nǐ.",
       "ko": "알겠어요, 고생했어요. 상황이 생기면 다시 연락할게요.",
       "note": "단어: 辛苦(xīnkǔ, 고생하다), 联系(liánxì, 연락하다)\n회화: 辛苦了: 고생했어요(수고했어요)"
     },
@@ -438,7 +438,7 @@
       "start": 1123.0,
       "end": 1127.12,
       "zh": "我回齐家屯了，去见几个老朋友。",
-      "pinyin": "Wǒ huí Qíjiātún le, qù jiàn jǐ ge lǎo péngyǒu.",
+      "pinyin": "Wǒ huí Qíjiātún le, qù jiàn jǐ ge lǎo péngyou.",
       "ko": "치자툰으로 돌아왔어요, 옛 친구들을 좀 만나려고요.",
       "note": "단어: 回(huí, 돌아가다), 见(jiàn, 만나다)"
     },
@@ -478,7 +478,7 @@
       "start": 1143.88,
       "end": 1147.36,
       "zh": "朋友怕我累着，所以安排了车。",
-      "pinyin": "Péngyǒu pà wǒ lèizhe, suǒyǐ ānpái le chē.",
+      "pinyin": "Péngyou pà wǒ lèizhe, suǒyǐ ānpái le chē.",
       "ko": "친구가 제가 피곤할까 봐 차를 마련해 줬어요.",
       "note": "단어: 安排(ānpái, 마련하다/배치하다), 累(lèi, 피곤하다)"
     },
@@ -542,7 +542,7 @@
       "start": 1188.8,
       "end": 1200.0,
       "zh": "你上班，来红岸。有些事情，他早晚都需要知道。",
-      "pinyin": "Nǐ shàngbān, lái Hóng'àn. Yǒuxiē shìqíng, tā zǎowǎn dōu xūyào zhīdào.",
+      "pinyin": "Nǐ shàngbān, lái Hóng'àn. Yǒuxiē shìqing, tā zǎowǎn dōu xūyào zhīdao.",
       "ko": "출근해서 홍안으로 와요. 어떤 일들은 그가 조만간 알아야 할 필요가 있어요.",
       "note": "단어: 早晚(zǎowǎn, 조만간/언젠가는), 需要(xūyào, 필요하다)"
     },
@@ -574,15 +574,15 @@
       "start": 1215.2,
       "end": 1218.4,
       "zh": "你觉得私人的事跟他们有关系吗？",
-      "pinyin": "Nǐ juéde sīrén de shì gēn tāmen yǒu guānxì ma?",
+      "pinyin": "Nǐ juéde sīrén de shì gēn tāmen yǒu guānxi ma?",
       "ko": "개인적인 일이 그들과 관련이 있다고 생각해요?",
-      "note": "단어: 私人(sīrén, 개인적인), 关系(guānxì, 관계)"
+      "note": "단어: 私人(sīrén, 개인적인), 关系(guānxi, 관계)"
     },
     {
       "start": 1219.56,
       "end": 1220.64,
       "zh": "不排除有关系。",
-      "pinyin": "Bù páichú yǒu guānxì.",
+      "pinyin": "Bù páichú yǒu guānxi.",
       "ko": "관련이 있을 가능성을 배제할 수 없어요.",
       "note": "단어: 排除(páichú, 배제하다)"
     },
@@ -646,7 +646,7 @@
       "start": 1245.36,
       "end": 1247.6,
       "zh": "那叶老师都知道坐汽车比坐火车快。",
-      "pinyin": "Nà Yè lǎoshī dōu zhīdào zuò qìchē bǐ zuò huǒchē kuài.",
+      "pinyin": "Nà Yè lǎoshī dōu zhīdao zuò qìchē bǐ zuò huǒchē kuài.",
       "ko": "예 선생님도 자동차가 기차보다 빠른 거 아실 텐데요.",
       "note": "문법: A + 比 + B + 형용사: A가 B보다 ~하다"
     },
@@ -662,9 +662,9 @@
       "start": 1254.04,
       "end": 1256.0,
       "zh": "我当时可以解释清楚的事，你怎么这样？",
-      "pinyin": "Wǒ dāngshí kěyǐ jiěshì qīngchǔ de shì, nǐ zěnme zhèyàng?",
+      "pinyin": "Wǒ dāngshí kěyǐ jiěshì qīngchu de shì, nǐ zěnme zhèyàng?",
       "ko": "그때 설명할 수 있었던 일인데, 왜 그러세요?",
-      "note": "단어: 解释(jiěshì, 설명하다), 清楚(qīngchǔ, 분명하게)"
+      "note": "단어: 解释(jiěshì, 설명하다), 清楚(qīngchu, 분명하게)"
     },
     {
       "start": 1256.72,
@@ -886,7 +886,7 @@
       "start": 1453.8,
       "end": 1456.6,
       "zh": "时间宽裕，到时候还能来得及吃个早饭。",
-      "pinyin": "Shíjiān kuānyù, dào shíhòu hái néng láidéjí chī gè zǎofàn.",
+      "pinyin": "Shíjiān kuānyù, dào shíhou hái néng láidéjí chī gè zǎofàn.",
       "ko": "시간도 넉넉하니, 그때 가서 아침 먹을 시간도 있겠네요.",
       "note": "단어: 宽裕(kuānyù, 넉넉하다), 来得及(láidéjí, 시간 내에 가능하다)"
     },
@@ -990,9 +990,9 @@
       "start": 1554.6,
       "end": 1555.8,
       "zh": "搜到什么正经东西没有？",
-      "pinyin": "Sōu dào shénme zhěngjìng dōngxī méiyǒu?",
+      "pinyin": "Sōu dào shénme zhěngjìng dōngxi méiyǒu?",
       "ko": "제대로 된 거 뭐 나온 거 있어요?",
-      "note": "단어: 东西(dōngxī, 물건)"
+      "note": "단어: 东西(dōngxi, 물건)"
     },
     {
       "start": 1557.6,
@@ -1022,7 +1022,7 @@
       "start": 1577.72,
       "end": 1587.0,
       "zh": "如果主能和我们联系，并且愿意和我们联系，那我们就能改变很多事情。",
-      "pinyin": "rúguǒ zhǔ néng hé wǒmen liánxì, bìngqiě yuànyì hé wǒmen liánxì, nà wǒmen jiù néng gǎibiàn hěnduō shìqíng.",
+      "pinyin": "rúguǒ zhǔ néng hé wǒmen liánxì, bìngqiě yuànyì hé wǒmen liánxì, nà wǒmen jiù néng gǎibiàn hěnduō shìqing.",
       "ko": "만약 주가 우리와 연락할 수 있고, 또 연락할 의지가 있다면, 우리는 많은 것을 바꿀 수 있었을 겁니다.",
       "note": "단어: 愿意(yuànyì, 원하다/의지가 있다), 改变(gǎibiàn, 바꾸다)\n문법: 如果~就~: 만약 ~라면 ~할 것이다\n회화: '바꾸다'는 改变(gǎibiàn)을 씁니다."
     },
@@ -1062,9 +1062,9 @@
       "start": 1618.96,
       "end": 1622.4,
       "zh": "我明白了。",
-      "pinyin": "wǒ míngbái le.",
+      "pinyin": "wǒ míngbai le.",
       "ko": "알겠습니다.",
-      "note": "단어: 明白(míngbái, 이해하다/알다)\n문법: ~了: 상태의 변화\n회화: '알겠다/이해했다'는 明白(míngbái)입니다."
+      "note": "단어: 明白(míngbai, 이해하다/알다)\n문법: ~了: 상태의 변화\n회화: '알겠다/이해했다'는 明白(míngbai)입니다."
     },
     {
       "start": 1623.6,
@@ -1142,9 +1142,9 @@
       "start": 1703.52,
       "end": 1716.2,
       "zh": "指挥官，请告诉伊文斯，我们应该见一面了，我在红岸。",
-      "pinyin": "zhǐhuīguān, qǐng gàosù yīwénsī, wǒmen yīnggāi jiàn yīmiàn le, wǒ zài hóng'àn.",
+      "pinyin": "zhǐhuīguān, qǐng gàosu yīwénsī, wǒmen yīnggāi jiàn yīmiàn le, wǒ zài hóng'àn.",
       "ko": "지휘관님, 이반스에게 우리가 만나야 할 때가 되었다고 전해주세요. 전 홍안에 있습니다.",
-      "note": "단어: 告诉(gàosù, 말하다/알리다), 应该(yīnggāi, ~해야 한다), 见面(jiànmiàn, 만나다)\n문법: 见一面: 한 번 만나다\n회화: '만나다'는 见面(jiànmiàn)입니다."
+      "note": "단어: 告诉(gàosu, 말하다/알리다), 应该(yīnggāi, ~해야 한다), 见面(jiànmiàn, 만나다)\n문법: 见一面: 한 번 만나다\n회화: '만나다'는 见面(jiànmiàn)입니다."
     },
     {
       "start": 1756.44,
@@ -1238,7 +1238,7 @@
       "start": 1858.64,
       "end": 1907.2,
       "zh": "本来是想乘火车回去，可途中需要30多个小时，朋友怕我累着，就给我安排了汽车。",
-      "pinyin": "běnlái shì xiǎng chéng huǒchē huíqù, kě túzhōng xūyào 30 duō gè xiǎoshí, péngyǒu pà wǒ lèizhe, jiù gěi wǒ ānpái le qìchē.",
+      "pinyin": "běnlái shì xiǎng chéng huǒchē huíqù, kě túzhōng xūyào 30 duō gè xiǎoshí, péngyou pà wǒ lèizhe, jiù gěi wǒ ānpái le qìchē.",
       "ko": "원래는 기차를 타고 돌아가려 했는데, 도중에 30시간 넘게 걸려서 친구가 제가 피곤할까 봐 차를 마련해 줬어요.",
       "note": "단어: 本来(běnlái, 원래), 途中(túzhōng, 도중), 安排(ānpái, 마련하다/배치하다)\n문법: ~怕~: ~가 ~할까 봐 걱정하다\n회화: '원래는'은 本来(běnlái)입니다."
     },
@@ -1294,7 +1294,7 @@
       "start": 1952.0,
       "end": 1956.4,
       "zh": "有些事情，他早晚都需要知道。",
-      "pinyin": "yǒuxiē shìqíng, tā zǎowǎn dōu xūyào zhīdào.",
+      "pinyin": "yǒuxiē shìqing, tā zǎowǎn dōu xūyào zhīdao.",
       "ko": "어떤 일들은 그가 조만간 알아야 할 필요가 있어요.",
       "note": "단어: 有些(yǒuxiē, 어떤/몇몇), 早晚(zǎowǎn, 조만간/언젠가는), 需要(xūyào, 필요하다)\n문법: ~都 + 필요하다: ~는 모두 ~할 필요가 있다\n회화: '조만간'은 早晚(zǎowǎn)입니다."
     },
@@ -1326,15 +1326,15 @@
       "start": 2015.4,
       "end": 2018.4,
       "zh": "你觉得私人的事跟他们有关系吗？",
-      "pinyin": "nǐ juéde sīrén de shì gēn tāmen yǒu guānxì ma?",
+      "pinyin": "nǐ juéde sīrén de shì gēn tāmen yǒu guānxi ma?",
       "ko": "당신은 사적인 일이 그들과 관계가 있다고 생각하나요?",
-      "note": "단어: 私人(sīrén, 사적인), 关系(guānxì, 관계)\n문법: ~跟~有关系吗?: ~와 ~는 관계가 있나요?\n회화: '사적인 일'은 私人的事(sīrén de shì)입니다."
+      "note": "단어: 私人(sīrén, 사적인), 关系(guānxi, 관계)\n문법: ~跟~有关系吗?: ~와 ~는 관계가 있나요?\n회화: '사적인 일'은 私人的事(sīrén de shì)입니다."
     },
     {
       "start": 2019.4,
       "end": 2020.8,
       "zh": "不排除有关系。",
-      "pinyin": "bù páichú yǒu guānxì.",
+      "pinyin": "bù páichú yǒu guānxi.",
       "ko": "관계가 있을 가능성을 배제할 수 없습니다.",
       "note": "단어: 排除(páichú, 배제하다)\n문법: 不 + 동사: ~하지 않다\n회화: '배제하다'는 排除(páichú)입니다."
     },
@@ -1414,7 +1414,7 @@
       "start": 2045.2,
       "end": 2048.0,
       "zh": "那叶老师都知道坐汽车比坐火车快。",
-      "pinyin": "nà yè lǎoshī dōu zhīdào zuò qìchē bǐ zuò huǒchē kuài.",
+      "pinyin": "nà yè lǎoshī dōu zhīdao zuò qìchē bǐ zuò huǒchē kuài.",
       "ko": "그럼 예 선생님도 차 타는 게 기차 타는 것보다 빠른 거 다 아시잖아요.",
       "note": "단어: 汽车(qìchē, 자동차), 火车(huǒchē, 기차)\n문법: A比B + 형용사: A가 B보다 ~하다\n회화: '자동차'는 汽车(qìchē)입니다."
     },
@@ -1438,9 +1438,9 @@
       "start": 2054.0,
       "end": 2056.4,
       "zh": "我们当时可以家挺明白事，你怎么这样？",
-      "pinyin": "wǒmen dāngshí kěyǐ jiātǐng míngbái shì, nǐ zěnme zhèyàng?",
+      "pinyin": "wǒmen dāngshí kěyǐ jiātǐng míngbai shì, nǐ zěnme zhèyàng?",
       "ko": "우리 그때는 다 이해했잖아요, 왜 그래요?",
-      "note": "단어: 当时(dāngshí, 그때), 明白(míngbái, 이해하다)\n문법: ~怎么 + 동사: 왜 ~해요?\n회화: '그때'는 当时(dāngshí)입니다."
+      "note": "단어: 当时(dāngshí, 그때), 明白(míngbai, 이해하다)\n문법: ~怎么 + 동사: 왜 ~해요?\n회화: '그때'는 当时(dāngshí)입니다."
     },
     {
       "start": 2056.4,
@@ -1486,7 +1486,7 @@
       "start": 2087.76,
       "end": 2105.55,
       "zh": "我刚到红岸的时候，负责维护和修理那些机器。",
-      "pinyin": "wǒ gāng dào hóng'àn de shíhòu, fùzé wéihù hé xiūlǐ nàxiē jīqì.",
+      "pinyin": "wǒ gāng dào hóng'àn de shíhou, fùzé wéihù hé xiūlǐ nàxiē jīqì.",
       "ko": "제가 막 홍안에 왔을 때, 저 기계들을 유지 보수하고 수리하는 일을 맡았어요.",
       "note": "단어: 负责(fùzé, 책임지다/맡다), 维护(wéihù, 유지보수), 修理(xiūlǐ, 수리)\n문법: ~的时候: ~할 때"
     },
@@ -1574,7 +1574,7 @@
       "start": 2343.64,
       "end": 2347.88,
       "zh": "我知道即便到今天，那部分内容还是保密的。",
-      "pinyin": "wǒ zhīdào jíbiàn dào jīntiān, nà bùfèn nèiróng háishì bǎomì de.",
+      "pinyin": "wǒ zhīdao jíbiàn dào jīntiān, nà bùfèn nèiróng háishì bǎomì de.",
       "ko": "오늘날까지도 그 부분 내용은 여전히 기밀이라는 거 알아요.",
       "note": "단어: 即便(jíbiàn, 설령/심지어), 保密(bǎomì, 기밀을 유지하다)\n문법: 还是: 여전히"
     },
@@ -1582,7 +1582,7 @@
       "start": 2347.88,
       "end": 2353.55,
       "zh": "既然你已经来到这儿了，其实也没什么不能告诉你的。",
-      "pinyin": "jìrán nǐ yǐjīng láidào zhèr le, qíshí yě méishénme bùnéng gàosù nǐ de.",
+      "pinyin": "jìrán nǐ yǐjīng láidào zhèr le, qíshí yě méishénme bùnéng gàosu nǐ de.",
       "ko": "이미 여기까지 오셨으니, 사실 당신에게 말 못 할 것도 없죠.",
       "note": "단어: 既然(jìrán, ~한 이상/기왕에)\n문법: 既然 A, 就 B: 기왕 A했으니 B하다\n회화: 没什么: ~할 게 없다"
     },
@@ -1638,7 +1638,7 @@
       "start": 2400.52,
       "end": 2401.02,
       "zh": "我知道该怎么说。",
-      "pinyin": "wǒ zhīdào gāi zěnme shuō.",
+      "pinyin": "wǒ zhīdao gāi zěnme shuō.",
       "ko": "어떻게 말해야 할지 알아요.",
       "note": "단어: 该(gāi, 마땅히 ~해야 한다)\n문법: 怎么 + 동사: 어떻게 ~할지"
     },
@@ -1726,7 +1726,7 @@
       "start": 2447.6,
       "end": 2450.55,
       "zh": "我刚到红岸的时候，就负责检修这些机器。",
-      "pinyin": "wǒ gāng dào hóng'àn de shíhòu, jiù fùzé jiǎnxiū zhèxiē jīqì.",
+      "pinyin": "wǒ gāng dào hóng'àn de shíhou, jiù fùzé jiǎnxiū zhèxiē jīqì.",
       "ko": "제가 홍안에 처음 왔을 때, 이 기계들을 점검하고 수리하는 일을 맡았었어요.",
       "note": "단어: 负责(fùzé, 책임지다/맡다), 检修(jiǎnxiū, 점검하고 수리하다), 机器(jīqì, 기계)\n문법: ~的时候: ~할 때\n회화: '기계'는 机器(jīqì)입니다."
     },
@@ -1734,9 +1734,9 @@
       "start": 2450.6,
       "end": 2454.0,
       "zh": "可以说，这，就是红岸的眼睛。",
-      "pinyin": "kěyǐ shuō, zhè, jiùshì hóng'àn de yǎnjīng.",
+      "pinyin": "kěyǐ shuō, zhè, jiùshì hóng'àn de yǎnjing.",
       "ko": "말하자면, 여기가 바로 홍안의 눈인 셈이죠.",
-      "note": "단어: 眼睛(yǎnjīng, 눈)\n문법: 可以说: 말하자면"
+      "note": "단어: 眼睛(yǎnjing, 눈)\n문법: 可以说: 말하자면"
     },
     {
       "start": 2454.0,
@@ -1782,7 +1782,7 @@
       "start": 2526.6,
       "end": 2533.6,
       "zh": "根据最新气象消息检视，今天8时至明天8时，我区部分地区有大到暴雨。",
-      "pinyin": "gēnjù zuìxīn qìxiàng xiāoxī jiǎnshì, jīntiān 8 shí zhì míngtiān 8 shí, wǒ qū bùfèn dìqū yǒu dà dào bàoyǔ.",
+      "pinyin": "gēnjù zuìxīn qìxiàng xiāoxi jiǎnshì, jīntiān 8 shí zhì míngtiān 8 shí, wǒ qū bùfèn dìqū yǒu dà dào bàoyǔ.",
       "ko": "최신 기상 정보에 따르면, 오늘 8시부터 내일 8시까지 우리 지역 일부에 큰 비 내지 폭우가 예상됩니다.",
       "note": "단어: 根据(gēnjù, ~에 따르면), 气象(qìxiàng, 기상), 暴雨(bàoyǔ, 폭우)\n문법: ~에 따르면: 根据~\n회화: '폭우'는 暴雨(bàoyǔ)입니다."
     },

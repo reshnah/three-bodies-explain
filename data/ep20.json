@@ -14,7 +14,7 @@
       "start": 119.08,
       "end": 123.0,
       "zh": "所以从那个时候开始，你就一直在研究三体问题。",
-      "pinyin": "Suǒyǐ cóng nàge shíhòu kāishǐ, nǐ jiù yìzhí zài yánjiū sāntǐ wèntí.",
+      "pinyin": "Suǒyǐ cóng nàge shíhou kāishǐ, nǐ jiù yìzhí zài yánjiū sāntǐ wèntí.",
       "ko": "그래서 그때부터 당신은 계속 삼체 문제를 연구했군요.",
       "note": "단어: 研究(yánjiū, 연구하다), 三体(sāntǐ, 삼체)\n문법: 一直(yìzhí, 줄곧/계속) + 동사: 계속 ~하다"
     },
@@ -38,7 +38,7 @@
       "start": 130.96,
       "end": 135.0,
       "zh": "我当时根本不知道庞加莱是谁，",
-      "pinyin": "Wǒ dāngshí gēnběn bù zhīdào Pángjiālái shì shéi,",
+      "pinyin": "Wǒ dāngshí gēnběn bù zhīdao Pángjiālái shì shéi,",
       "ko": "저는 그때 앙리 푸앵카레가 누구인지 전혀 몰랐습니다.",
       "note": "문법: 根本(gēnběn) + 不/没: 전혀 ~하지 않다"
     },
@@ -46,7 +46,7 @@
       "start": 135.68,
       "end": 138.0,
       "zh": "但我确实觉得不应该不知道他。",
-      "pinyin": "Dàn wǒ quèshí juéde bù yīnggāi bù zhīdào tā.",
+      "pinyin": "Dàn wǒ quèshí juéde bù yīnggāi bù zhīdao tā.",
       "ko": "하지만 그를 모르면 안 된다고 생각했습니다.",
       "note": "단어: 确实(quèshí, 확실히/정말로), 应该(yīnggāi, ~해야 한다)"
     },
@@ -238,9 +238,9 @@
       "start": 1265.84,
       "end": 1267.56,
       "zh": "你知道大撕裂吗",
-      "pinyin": "nǐ zhīdào dà sīliè ma",
+      "pinyin": "nǐ zhīdao dà sīliè ma",
       "ko": "대분열에 대해 아시나요?",
-      "note": "- 단어: 大撕裂(dà sīliè, 대분열/대찢어짐), 知道(zhīdào, 알다)\n- 문법: ~吗: 의문문 만들기"
+      "note": "- 단어: 大撕裂(dà sīliè, 대분열/대찢어짐), 知道(zhīdao, 알다)\n- 문법: ~吗: 의문문 만들기"
     },
     {
       "start": 1268.16,
@@ -598,9 +598,9 @@
       "start": 1446.32,
       "end": 1449.96,
       "zh": "可是为什么现在又要造出这样的东西来",
-      "pinyin": "kěshì wèishéme xiànzài yòu yào zàochū zhèyàng de dōngxī lái",
+      "pinyin": "kěshì wèishéme xiànzài yòu yào zàochū zhèyàng de dōngxi lái",
       "ko": "그런데 왜 지금 또 이런 걸 만들려고 하시는 거죠?",
-      "note": "- 단어: 为什么(wèishéme, 왜), 造出(zàochū, 만들어내다), 东西(dōngxī, 물건)"
+      "note": "- 단어: 为什么(wèishéme, 왜), 造出(zàochū, 만들어내다), 东西(dōngxi, 물건)"
     },
     {
       "start": 1449.96,
@@ -854,9 +854,9 @@
       "start": 1556.52,
       "end": 1601.2,
       "zh": "虽然还无法搞清楚太阳运行的规律，但至少我们能够采乱其原生",
-      "pinyin": "suīrán hái wúfǎ gǎo qīngchǔ tàiyáng yùnxíng de guīlǜ, dàn zhìshǎo wǒmen nénggòu cǎiluàn qí yuánshēng",
+      "pinyin": "suīrán hái wúfǎ gǎo qīngchu tàiyáng yùnxíng de guīlǜ, dàn zhìshǎo wǒmen nénggòu cǎiluàn qí yuánshēng",
       "ko": "비록 태양 운행 규칙을 명확히 알 수는 없지만, 적어도 우리는 그 원생을",
-      "note": "- 단어: 虽然(suīrán, 비록 ~지만), 搞清楚(gǎo qīngchǔ, 명확히 알다), 至少(zhìshǎo, 적어도), 原生(yuánshēng, 원생)"
+      "note": "- 단어: 虽然(suīrán, 비록 ~지만), 搞清楚(gǎo qīngchu, 명확히 알다), 至少(zhìshǎo, 적어도), 原生(yuánshēng, 원생)"
     },
     {
       "start": 1601.2,
@@ -1134,9 +1134,9 @@
       "start": 2055.68,
       "end": 2057.64,
       "zh": "我们不能再待在这个鬼地方了。",
-      "pinyin": "wǒmen bùnéng zài dāi zài zhège guǐ dìfāng le.",
+      "pinyin": "wǒmen bùnéng zài dāi zài zhège guǐ dìfang le.",
       "ko": "우린 더 이상 이 빌어먹을 곳에 머물 수 없어.",
-      "note": "단어: 待(dāi, 머물다), 鬼地方(guǐ dìfāng, 빌어먹을 곳/귀신 나올 곳)\n문법: 不能再~: 더 이상 ~할 수 없다"
+      "note": "단어: 待(dāi, 머물다), 鬼地方(guǐ dìfang, 빌어먹을 곳/귀신 나올 곳)\n문법: 不能再~: 더 이상 ~할 수 없다"
     },
     {
       "start": 2059.8,

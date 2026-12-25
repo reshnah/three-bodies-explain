@@ -438,9 +438,9 @@
       "start": 538.48,
       "end": 539.5,
       "zh": "你好，潘先生。",
-      "pinyin": "Nǐ hǎo, Pān xiānshēng.",
+      "pinyin": "Nǐ hǎo, Pān xiānsheng.",
       "ko": "안녕하십니까, 판 선생님.",
-      "note": "단어: 先生(xiānshēng, 선생님)\n문법: ~你好: 안녕하세요"
+      "note": "단어: 先生(xiānsheng, 선생님)\n문법: ~你好: 안녕하세요"
     },
     {
       "start": 540.0,
@@ -526,7 +526,7 @@
       "start": 574.6,
       "end": 578.5,
       "zh": "那从您的角度出发，您觉得该如何避免这种毁灭呢？",
-      "pinyin": "Nà cóng nín de jiǎodù chūfā, nín juédé gāi rúhé bìmiǎn zhè zhǒng huǐmiè ne?",
+      "pinyin": "Nà cóng nín de jiǎodù chūfā, nín juéde gāi rúhé bìmiǎn zhè zhǒng huǐmiè ne?",
       "ko": "그럼 선생님의 관점에서 보실 때, 어떻게 해야 이런 파멸을 피할 수 있을까요?",
       "note": "단어: 관점(jiǎodù), 피하다(bìmiǎn), 파멸(huǐmiè)\n문법: 该如何: 어떻게 ~해야 하는가\n회화: '从~出发'는 '~의 입장에서'라는 뜻이에요."
     },
@@ -702,7 +702,7 @@
       "start": 687.0,
       "end": 689.3,
       "zh": "我知道，您下午有一个采访，是两家科学杂志。",
-      "pinyin": "wǒ zhīdào, nín xiàwǔ yǒu yí ge cǎifǎng, shì liǎng jiā kēxué zázhì.",
+      "pinyin": "wǒ zhīdao, nín xiàwǔ yǒu yí ge cǎifǎng, shì liǎng jiā kēxué zázhì.",
       "ko": "알고 있습니다. 오후에 과학 잡지사 두 곳과 인터뷰가 있으시죠.",
       "note": "단어: 인터뷰(cǎifǎng), 잡지(zázhì)\n문법: ~이다"
     },
@@ -782,7 +782,7 @@
       "start": 729.48,
       "end": 731.8,
       "zh": "真不知道这种人是怎么进的作战中心。",
-      "pinyin": "zhēn bù zhīdào zhè zhòng rén shì zěnme jìn de zuòzhàn zhòngxīn.",
+      "pinyin": "zhēn bù zhīdao zhè zhòng rén shì zěnme jìn de zuòzhàn zhòngxīn.",
       "ko": "이런 사람이 어떻게 작전 센터에 들어왔는지 정말 모르겠네.",
       "note": "단어: 作战(zuòzhàn, 작전), 中心(zhōngxīn, 센터)\n문법: 怎么 + 동사 + 的: '어떻게 ~했는지' (과거의 방식에 대한 의문)"
     },
@@ -926,7 +926,7 @@
       "start": 884.96,
       "end": 888.64,
       "zh": "我办过一个杀人案，知道凶器是什么吗？",
-      "pinyin": "Wǒ bànguò yíge shārén'àn, zhīdào xiōngqì shì shénme ma?",
+      "pinyin": "Wǒ bànguò yíge shārén'àn, zhīdao xiōngqì shì shénme ma?",
       "ko": "내가 살인 사건을 하나 맡았었는데, 흉기가 뭐였는지 알아요?",
       "note": "단어: 杀人案(shārén'àn, 살인 사건), 凶器(xiōngqì, 흉기)\n문법: ~过: '~한 적이 있다' (경험)"
     },
@@ -1070,7 +1070,7 @@
       "start": 977.56,
       "end": 981.5,
       "zh": "我在这儿有一段时间了，还跟你一样，什么都不知道。",
-      "pinyin": "wǒ zài zhèr yǒu yíduàn shíjiān le, hái gēn nǐ yíyàng, shénme dōu bù zhīdào.",
+      "pinyin": "wǒ zài zhèr yǒu yíduàn shíjiān le, hái gēn nǐ yíyàng, shénme dōu bù zhīdao.",
       "ko": "나도 여기 온 지 꽤 됐는데, 당신처럼 아무것도 몰라요.",
       "note": "문법: 跟 A 一样: 'A와 똑같이'"
     },
@@ -1198,7 +1198,7 @@
       "start": 1034.28,
       "end": 1036.28,
       "zh": "你看这些名字，有什么发现吗？",
-      "pinyin": "nǐ kàn zhèxiē míngzì, yǒu shéme fāxiàn ma?",
+      "pinyin": "nǐ kàn zhèxiē míngzi, yǒu shéme fāxiàn ma?",
       "ko": "이 이름들을 보시니, 발견하신 점이 있나요?",
       "note": "단어: 发现(fāxiàn, 발견하다)\n문법: ~吗: 의문문"
     },
@@ -1222,15 +1222,15 @@
       "start": 1043.28,
       "end": 1044.28,
       "zh": "你认识她？",
-      "pinyin": "nǐ rènshí tā?",
+      "pinyin": "nǐ rènshi tā?",
       "ko": "그녀를 아시나요?",
-      "note": "단어: 认识(rènshí, 알다/면식이 있다)"
+      "note": "단어: 认识(rènshi, 알다/면식이 있다)"
     },
     {
       "start": 1045.28,
       "end": 1046.28,
       "zh": "你认识她，但想了解她？",
-      "pinyin": "nǐ rènshí tā, dàn xiǎng liǎojiě tā?",
+      "pinyin": "nǐ rènshi tā, dàn xiǎng liǎojiě tā?",
       "ko": "그녀를 알지만, 그녀에 대해 알고 싶으신가요?",
       "note": "단어: 了解(liǎojiě, 이해하다/알고 싶다)"
     },
@@ -1254,7 +1254,7 @@
       "start": 1051.28,
       "end": 1052.28,
       "zh": "什么时候发生的？",
-      "pinyin": "shénme shíhòu fāshēng de?",
+      "pinyin": "shénme shíhou fāshēng de?",
       "ko": "언제 일어난 일이죠?",
       "note": "문법: ~的: 과거의 사건을 물을 때 사용"
     },
@@ -1286,7 +1286,7 @@
       "start": 1137.28,
       "end": 1142.0,
       "zh": "杨冬是最后一个自杀者。前天晚上，服用了过量的安眠药。",
-      "pinyin": "Yáng Dōng shì zuìhòu yíge zìshāzhě. Qiántiān wǎnshàng, fúyòngle guòliàng de ānmiányào.",
+      "pinyin": "Yáng Dōng shì zuìhòu yíge zìshāzhě. Qiántiān wǎnshang, fúyòngle guòliàng de ānmiányào.",
       "ko": "양동이 마지막 자살자입니다. 그저께 밤, 과다한 수면제를 복용했습니다.",
       "note": "단어: 服用(fúyòng, 복용하다), 过量(guòliàng, 과다), 안면약(ānmiányào, 수면제)"
     },
@@ -1366,7 +1366,7 @@
       "start": 1206.48,
       "end": 1206.9,
       "zh": "我知道。",
-      "pinyin": "Wǒ zhīdào.",
+      "pinyin": "Wǒ zhīdao.",
       "ko": "알고 있습니다.",
       "note": ""
     },
@@ -1374,7 +1374,7 @@
       "start": 1206.92,
       "end": 1208.0,
       "zh": "你知道？",
-      "pinyin": "Nǐ zhīdào?",
+      "pinyin": "Nǐ zhīdao?",
       "ko": "아십니까?",
       "note": ""
     },
@@ -1398,7 +1398,7 @@
       "start": 1225.48,
       "end": 1230.5,
       "zh": "我知道这样做是不负责任的，但别无选择。",
-      "pinyin": "Wǒ zhīdào zhèyàng zuò shì bú fù zérèn de, dàn biéwúxuǎnzé.",
+      "pinyin": "Wǒ zhīdao zhèyàng zuò shì bú fù zérèn de, dàn biéwúxuǎnzé.",
       "ko": "이렇게 하는 것이 무책임하다는 걸 알지만, 다른 선택의 여지가 없다.",
       "note": "단어: 무책임(bù fù zérèn, 무책임하다), 선택(xuǎnzé, 선택)"
     },
@@ -1430,7 +1430,7 @@
       "start": 1243.0,
       "end": 1245.83,
       "zh": "据我们目前掌握的情况来看，自杀的科学家当中，大部分人跟这个组织有关系。",
-      "pinyin": "Jù wǒmen mùqián zhǎngwò de qíngkuàng lái kàn, zìshā de kēxuéjiā dāngzhōng, dà bùfèn rén gēn zhège zǔzhī yǒu guānxì.",
+      "pinyin": "Jù wǒmen mùqián zhǎngwò de qíngkuàng lái kàn, zìshā de kēxuéjiā dāngzhōng, dà bùfèn rén gēn zhège zǔzhī yǒu guānxi.",
       "ko": "현재 파악된 상황에 따르면, 자살한 과학자들 중 대부분이 이 조직과 관련이 있습니다.",
       "note": "단어: 파악(zhǎngwò, 파악하다), 상황(qíngkuàng, 상황)"
     },
@@ -1606,7 +1606,7 @@
       "start": 1415.28,
       "end": 1422.5,
       "zh": "她现在在一家外资的公司工作，从事纳米方面的研究。我们是在一次技术研讨会上认识的。",
-      "pinyin": "Tā xiànzài zài yìjiā wàizī de gōngsī gōngzuò, cóngshì nàmǐ fāngmiàn de yánjiū. Wǒmen shì zài yícì jìshù yántǎohuì shàng rènshí de.",
+      "pinyin": "Tā xiànzài zài yìjiā wàizī de gōngsī gōngzuò, cóngshì nàmǐ fāngmiàn de yánjiū. Wǒmen shì zài yícì jìshù yántǎohuì shàng rènshi de.",
       "ko": "그녀는 현재 한 외자 기업에서 나노 분야 연구에 종사하고 있습니다. 우리는 한 기술 세미나에서 알게 되었습니다.",
       "note": "단어: 外资(wàizī, 외자), 纳米(nàmǐ, 나노)\n문법: 是~的: 과거에 일어난 일의 상황을 설명할 때"
     },
@@ -1838,7 +1838,7 @@
       "start": 1566.44,
       "end": 1571.5,
       "zh": "那些学者的死因还没有调查清楚，你不应该用这么轻蔑的口气去评判他们。",
-      "pinyin": "Nàxiē xuézhě de sǐyīn hái méiyǒu diàochá qīngchǔ, nǐ bù yīnggāi yòng zhème qīngmiè de kǒuqì qù píngpàn tāmen.",
+      "pinyin": "Nàxiē xuézhě de sǐyīn hái méiyǒu diàochá qīngchu, nǐ bù yīnggāi yòng zhème qīngmiè de kǒuqì qù píngpàn tāmen.",
       "ko": "그 학자들의 사인은 아직 명확히 조사되지 않았으니, 그런 경멸적인 말투로 그들을 평가해서는 안 됩니다.",
       "note": "단어: 死因(sǐyīn, 사인), 轻蔑(qīngmiè, 경멸하다), 评判(píngpàn, 평가하다)"
     },
@@ -1846,15 +1846,15 @@
       "start": 1572.36,
       "end": 1576.0,
       "zh": "他们有自己的智慧，为人类做出这么多贡献，比任何人都值得。",
-      "pinyin": "Tāmen yǒu zìjǐ de zhìhuì, wèi rénlèi zuòchū zhème duō gòngxiàn, bǐ rènhé rén dōu zhídé.",
+      "pinyin": "Tāmen yǒu zìjǐ de zhìhuì, wèi rénlèi zuòchū zhème duō gòngxiàn, bǐ rènhé rén dōu zhíde.",
       "ko": "그들은 자신만의 지혜가 있고 인류를 위해 많은 공헌을 했으니, 누구보다 가치 있는 분들입니다.",
-      "note": "단어: 智慧(zhìhuì, 지혜), 贡献(gòngxiàn, 공헌), 值得(zhídé, 가치 있다)"
+      "note": "단어: 智慧(zhìhuì, 지혜), 贡献(gòngxiàn, 공헌), 值得(zhíde, 가치 있다)"
     },
     {
       "start": 1577.08,
       "end": 1578.5,
       "zh": "什么意思？你觉得他们比我强？",
-      "pinyin": "Shénme yìsi? Nǐ juédé tāmen bǐ wǒ qiáng?",
+      "pinyin": "Shénme yìsi? Nǐ juéde tāmen bǐ wǒ qiáng?",
       "ko": "무슨 뜻이죠? 그들이 나보다 낫다는 겁니까?",
       "note": "문법: ~比~: ~보다 ~하다 (비교)"
     },
@@ -1942,7 +1942,7 @@
       "start": 1609.92,
       "end": 1614.5,
       "zh": "总之我告诉你，别去科学边界，千万不能再去科学边界了啊。",
-      "pinyin": "Zǒngzhī wǒ gàosù nǐ, bié qù Kēxué Biānjiè, qiānwàn bùnéng zài qù Kēxué Biānjiè le a.",
+      "pinyin": "Zǒngzhī wǒ gàosu nǐ, bié qù Kēxué Biānjiè, qiānwàn bùnéng zài qù Kēxué Biānjiè le a.",
       "ko": "어쨌든 말해두는데, '과학의 경계'에 가지 마세요. 절대로 다시는 가면 안 됩니다.",
       "note": "문법: 千万 + 부정: 절대로 ~하지 마라"
     },
@@ -2014,7 +2014,7 @@
       "start": 1662.0,
       "end": 1667.48,
       "zh": "常将军，刚才您说的那些事情，跟军方有什么关系？",
-      "pinyin": "Cháng jiāngjūn, gāngcái nín shuō de nàxiē shìqíng, gēn jūnfāng yǒu shénme guānxì?",
+      "pinyin": "Cháng jiāngjūn, gāngcái nín shuō de nàxiē shìqing, gēn jūnfāng yǒu shénme guānxi?",
       "ko": "창 장군님, 방금 말씀하신 그 일들이 군과 무슨 상관이 있습니까?",
       "note": "단어: 军方(jūnfāng, 군/군부), 관계(guānxì, 관계)"
     },
@@ -2022,7 +2022,7 @@
       "start": 1668.64,
       "end": 1671.04,
       "zh": "战争跟军方，当然有关系了。",
-      "pinyin": "Zhànzhēng gēn jūnfāng, dāngrán yǒu guānxì le.",
+      "pinyin": "Zhànzhēng gēn jūnfāng, dāngrán yǒu guānxi le.",
       "ko": "전쟁과 군은 당연히 관계가 있지요.",
       "note": "단어: 战争(zhànzhēng, 전쟁)"
     },
@@ -2030,7 +2030,7 @@
       "start": 1672.2,
       "end": 1677.72,
       "zh": "战争？在什么地方？现在全球一处热点都没有。",
-      "pinyin": "Zhànzhēng? Zài shénme dìfāng? Xiànzài quánqiú yí chù rèdiǎn dōu méiyǒu.",
+      "pinyin": "Zhànzhēng? Zài shénme dìfang? Xiànzài quánqiú yí chù rèdiǎn dōu méiyǒu.",
       "ko": "전쟁요? 어디서요? 지금 전 세계 어디에도 분쟁 지역은 없는데요.",
       "note": "단어: 全球(quánqiú, 전 세계), 热点(rèdiǎn, 핫이슈/분쟁지역)"
     },
@@ -2046,7 +2046,7 @@
       "start": 1682.96,
       "end": 1687.52,
       "zh": "快了。你和所有的人，将会明白一切。",
-      "pinyin": "Kuài le. Nǐ hé suǒyǒu de rén, jiānghuì míngbái yíqiè.",
+      "pinyin": "Kuài le. Nǐ hé suǒyǒu de rén, jiānghuì míngbai yíqiè.",
       "ko": "곧 알게 될 겁니다. 당신과 모든 사람이 전부 다 알게 될 거예요.",
       "note": "문법: 快了: 곧 ~할 것이다"
     },
@@ -2174,9 +2174,9 @@
       "start": 1776.04,
       "end": 1777.2,
       "zh": "我告诉你，已经结束了。",
-      "pinyin": "Wǒ gàosù nǐ, yǐjīng jiéshù le.",
+      "pinyin": "Wǒ gàosu nǐ, yǐjīng jiéshù le.",
       "ko": "말씀드리죠, 이미 끝났습니다.",
-      "note": "단어: 告诉(gàosù, 말하다), 已经(yǐjīng, 이미)\n문법: 동사 + 了: 동작의 완료를 나타내요.\n회화: '我告诉你'는 상대방에게 강조해서 말할 때 쓰는 표현이에요."
+      "note": "단어: 告诉(gàosu, 말하다), 已经(yǐjīng, 이미)\n문법: 동사 + 了: 동작의 완료를 나타내요.\n회화: '我告诉你'는 상대방에게 강조해서 말할 때 쓰는 표현이에요."
     },
     {
       "start": 1779.52,
@@ -2198,7 +2198,7 @@
       "start": 1816.84,
       "end": 1820.5,
       "zh": "总之我告诉你，别去科学边界。",
-      "pinyin": "Zǒngzhī wǒ gàosù nǐ, bié qù Kēxué Biānjiè.",
+      "pinyin": "Zǒngzhī wǒ gàosu nǐ, bié qù Kēxué Biānjiè.",
       "ko": "어쨌든 당신에게 경고하는데, '과학 경계'에는 가지 마세요.",
       "note": "단어: 总之(zǒngzhī, 어쨌든), 边界(biānjiè, 경계)\n문법: 别 + 동사: ~하지 마라 (금지)\n회화: '别去'는 '가지 마'라는 강한 금지 표현이에요."
     },
@@ -2214,9 +2214,9 @@
       "start": 1823.0,
       "end": 1825.5,
       "zh": "她的死跟她的科研成果有关系。",
-      "pinyin": "Tā de sǐ gēn tā de kēyán chéngguǒ yǒu guānxì.",
+      "pinyin": "Tā de sǐ gēn tā de kēyán chéngguǒ yǒu guānxi.",
       "ko": "그녀의 죽음은 그녀의 연구 성과와 관련이 있어.",
-      "note": "단어: 科研(kēyán, 과학 연구), 关系(guānxì, 관계)\n문법: 跟 A 有关系: A와 관련이 있다\n회화: '跟~有关系'는 일상에서 '무슨 상관이야?'라고 물을 때도 써요."
+      "note": "단어: 科研(kēyán, 과학 연구), 关系(guānxi, 관계)\n문법: 跟 A 有关系: A와 관련이 있다\n회화: '跟~有关系'는 일상에서 '무슨 상관이야?'라고 물을 때도 써요."
     },
     {
       "start": 1830.5,
@@ -2230,7 +2230,7 @@
       "start": 1836.0,
       "end": 1838.5,
       "zh": "我知道这样做是不负责任的，",
-      "pinyin": "Wǒ zhīdào zhèyàng zuò shì bú fù zérèn de,",
+      "pinyin": "Wǒ zhīdao zhèyàng zuò shì bú fù zérèn de,",
       "ko": "이렇게 하는 게 무책임하다는 건 알지만,",
       "note": "단어: 负责任(fùzérèn, 책임지다)\n문법: ~是不~的: ~하는 것은 ~하지 않은 것이다\n회화: '我知道~但~' 패턴은 변명할 때 아주 유용해요."
     },
@@ -2302,7 +2302,7 @@
       "start": 1897.88,
       "end": 1911.0,
       "zh": "你知道我的学生杨冬，良湘加速器基地，刚开始实验。还没做完，也没有测试结果。这不可能。你这些数据是从哪儿来的？",
-      "pinyin": "Nǐ zhīdào wǒ de xuésheng Yáng Dōng, Liángxiāng jiāsùqì jīdì, gāng kāishǐ shíyàn. Hái méi zuò wán, yě méiyǒu cèshì jiéguǒ. Zhè bù kěnéng. Nǐ zhèxiē shùjù shì cóng nǎr lái de?",
+      "pinyin": "Nǐ zhīdao wǒ de xuésheng Yáng Dōng, Liángxiāng jiāsùqì jīdì, gāng kāishǐ shíyàn. Hái méi zuò wán, yě méiyǒu cèshì jiéguǒ. Zhè bù kěnéng. Nǐ zhèxiē shùjù shì cóng nǎr lái de?",
       "ko": "제 제자인 양둥을 아시죠, 량샹 가속기 기지에서 이제 막 실험을 시작했어요. 아직 끝나지도 않았고 테스트 결과도 없는데, 이건 불가능해요. 이 데이터들은 어디서 난 거죠?",
       "note": "단어: 实验(shíyàn, 실험), 不可能(bù kěnéng, 불가능)\n문법: 还没 + 동사: 아직 ~하지 않았다\n회화: '从哪儿来的?'는 '어디서 난 거야?'라고 출처를 물을 때 써요."
     },
@@ -2502,9 +2502,9 @@
       "start": 2161.52,
       "end": 2162.5,
       "zh": "你知道汪淼吗？",
-      "pinyin": "Nǐ zhīdào Wāng Miǎo ma?",
+      "pinyin": "Nǐ zhīdao Wāng Miǎo ma?",
       "ko": "왕먀오를 아나?",
-      "note": "단어: 知道(zhīdào, 알다)\n문법: ~吗?: 의문문\n회화: '你知道~吗?'는 상대가 아는지 물을 때 써요."
+      "note": "단어: 知道(zhīdao, 알다)\n문법: ~吗?: 의문문\n회화: '你知道~吗?'는 상대가 아는지 물을 때 써요."
     },
     {
       "start": 2162.68,
@@ -2518,9 +2518,9 @@
       "start": 2165.32,
       "end": 2166.2,
       "zh": "知道。",
-      "pinyin": "Zhīdào.",
+      "pinyin": "Zhīdao.",
       "ko": "알죠.",
-      "note": "단어: 知道(zhīdào, 알다)\n문법: (대답)\n회화: '知道'는 '알아요'라는 뜻의 짧은 대답이에요."
+      "note": "단어: 知道(zhīdao, 알다)\n문법: (대답)\n회화: '知道'는 '알아요'라는 뜻의 짧은 대답이에요."
     },
     {
       "start": 2166.52,

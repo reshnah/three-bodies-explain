@@ -30,9 +30,9 @@
       "start": 111.92,
       "end": 113.44,
       "zh": "你闺女等了你一晚上。",
-      "pinyin": "Nǐ guīnǚ děng le nǐ yì wǎnshàng.",
+      "pinyin": "Nǐ guīnǚ děng le nǐ yì wǎnshang.",
       "ko": "네 딸이 너를 밤새 기다렸어.",
-      "note": "단어: 闺女(guīnǚ, 딸), 一晚上(yì wǎnshàng, 밤새)\n문법: 동사+了+시간(동작의 지속 시간)"
+      "note": "단어: 闺女(guīnǚ, 딸), 一晚上(yì wǎnshang, 밤새)\n문법: 동사+了+시간(동작의 지속 시간)"
     },
     {
       "start": 114.16,
@@ -86,7 +86,7 @@
       "start": 125.12,
       "end": 126.6,
       "zh": "我怎么知道？",
-      "pinyin": "Wǒ zěnme zhīdào?",
+      "pinyin": "Wǒ zěnme zhīdao?",
       "ko": "내가 어떻게 알아?",
       "note": "회화: 상대방의 질문에 답답하거나 모를 때 쓰는 반문"
     },
@@ -94,7 +94,7 @@
       "start": 126.6,
       "end": 127.6,
       "zh": "我也不知道。",
-      "pinyin": "Wǒ yě bù zhīdào.",
+      "pinyin": "Wǒ yě bù zhīdao.",
       "ko": "나도 몰라.",
       "note": "단어: 也(yě, ~도)\n문법: 也+부정(나 역시 ~하지 않다)"
     },
@@ -134,7 +134,7 @@
       "start": 668.4,
       "end": 671.36,
       "zh": "会有公共动乱、骚乱，天知道还有什么。",
-      "pinyin": "huì yǒu gōnggòng dòngluàn, sāoluàn, tiān zhīdào hái yǒu shénme.",
+      "pinyin": "huì yǒu gōnggòng dòngluàn, sāoluàn, tiān zhīdao hái yǒu shénme.",
       "ko": "공공 동란과 소란이 일어날 것이고, 무슨 일이 더 벌어질지 아무도 모릅니다.",
       "note": "단어: 公共(gōnggòng, 공공), 骚乱(sāoluàn, 소란)\n문법: 天知道: 하늘이 알다(아무도 모른다)\n회화: '天知道'는 '누가 알겠어'라는 강조 표현이에요."
     },
@@ -174,7 +174,7 @@
       "start": 680.8,
       "end": 684.52,
       "zh": "我不知道明天会不会也像你们一样。",
-      "pinyin": "Wǒ bù zhīdào míngtiān huì bú huì yě xiàng nǐmen yíyàng.",
+      "pinyin": "Wǒ bù zhīdao míngtiān huì bú huì yě xiàng nǐmen yíyàng.",
       "ko": "내일은 우리도 당신들과 같은 상황이 되지 않을지 모르겠습니다.",
       "note": "단어: 明天(míngtiān, 내일), 像(xiàng, ~와 같다)\n문법: 像 A 一样: A와 똑같다\n회화: '像你们一样'은 '당신들과 똑같이'라는 뜻이에요."
     },
@@ -190,7 +190,7 @@
       "start": 688.16,
       "end": 691.76,
       "zh": "而且我们永远不知道他们是谁。",
-      "pinyin": "Érqiě wǒmen yǒngyuǎn bù zhīdào tāmen shì shéi.",
+      "pinyin": "Érqiě wǒmen yǒngyuǎn bù zhīdao tāmen shì shéi.",
       "ko": "그리고 우리는 그들이 누구인지 영원히 알 수 없습니다.",
       "note": "단어: 而且(érqiě, 게다가), 永远(yǒngyuǎn, 영원히)\n문법: 永远 + 부정어: 영원히 ~하지 않다\n회화: '而且'는 문장을 이어줄 때 아주 유용해요."
     },
@@ -238,7 +238,7 @@
       "start": 1073.12,
       "end": 1075.68,
       "zh": "可是我不知道是谁给你的电话和邮件。",
-      "pinyin": "Kěshì wǒ bù zhīdào shì shéi gěi nǐ de diànhuà hé yóujiàn.",
+      "pinyin": "Kěshì wǒ bù zhīdao shì shéi gěi nǐ de diànhuà hé yóujiàn.",
       "ko": "하지만 누가 당신에게 전화와 이메일을 줬는지 모르겠네요.",
       "note": "문법: 是~的 강조 구문 (누가 ~했는지)"
     },
@@ -254,9 +254,9 @@
       "start": 1080.68,
       "end": 1085.76,
       "zh": "常将军，为什么你还是不明白？",
-      "pinyin": "Cháng jiāngjūn, wèishéme nǐ háishì bù míngbái?",
+      "pinyin": "Cháng jiāngjūn, wèishéme nǐ háishì bù míngbai?",
       "ko": "창 장군님, 왜 아직도 이해를 못 하시는 거죠?",
-      "note": "단어: 将军(jiāngjūn, 장군), 明白(míngbái, 이해하다)\n문법: 还是(háishì, 여전히/아직도)"
+      "note": "단어: 将军(jiāngjūn, 장군), 明白(míngbai, 이해하다)\n문법: 还是(háishì, 여전히/아직도)"
     },
     {
       "start": 1085.76,
@@ -294,7 +294,7 @@
       "start": 1105.52,
       "end": 1106.72,
       "zh": "我告诉你啊，给你讲个故事。",
-      "pinyin": "Wǒ gàosù nǐ a, gěi nǐ jiǎng gè gùshì.",
+      "pinyin": "Wǒ gàosu nǐ a, gěi nǐ jiǎng gè gùshì.",
       "ko": "말해줄게요. 이야기 하나 해드리죠.",
       "note": "단어: 故事(gùshì, 이야기)\n문법: 讲(jiǎng, 말하다/강의하다)"
     },
@@ -318,7 +318,7 @@
       "start": 1114.48,
       "end": 1116.28,
       "zh": "你是不是要告诉我",
-      "pinyin": "Nǐ shì búshì yào gàosù wǒ",
+      "pinyin": "Nǐ shì búshì yào gàosu wǒ",
       "ko": "당신 나한테 말하려는 거죠?",
       "note": "문법: 是不是(shì bú shì, ~인가요?)"
     },
@@ -342,7 +342,7 @@
       "start": 1119.88,
       "end": 1124.24,
       "zh": "那你告诉我，这个农场主是谁？",
-      "pinyin": "Nà nǐ gàosù wǒ, zhège nóngchǎngzhǔ shì shéi?",
+      "pinyin": "Nà nǐ gàosu wǒ, zhège nóngchǎngzhǔ shì shéi?",
       "ko": "그럼 말해봐요, 이 농장주가 누구인지.",
       "note": "단어: 农场主(nóngchǎngzhǔ, 농장주)"
     },
@@ -398,7 +398,7 @@
       "start": 1134.84,
       "end": 1136.16,
       "zh": "是说不出什么有用的东西了。",
-      "pinyin": "shì shuō bù chū shénme yǒuyòng de dōngxī le.",
+      "pinyin": "shì shuō bù chū shénme yǒuyòng de dōngxi le.",
       "ko": "유용한 정보를 말할 수 없겠군요.",
       "note": "문법: 说不出(shuō bù chū, 말해낼 수 없다)"
     },
@@ -518,7 +518,7 @@
       "start": 1157.6,
       "end": 1159.2,
       "zh": "当我拿到那份名单的时候，",
-      "pinyin": "Dāng wǒ nádào nà fèn míngdān de shíhòu,",
+      "pinyin": "Dāng wǒ nádào nà fèn míngdān de shíhou,",
       "ko": "내가 그 명단을 받았을 때,",
       "note": "문법: 当~的时候 (~할 때)"
     },
@@ -574,7 +574,7 @@
       "start": 1554.2,
       "end": 1556.28,
       "zh": "这是国家级机密，你怎么知道的？",
-      "pinyin": "Zhè shì guójiājí jīmì, nǐ zěnme zhīdào de?",
+      "pinyin": "Zhè shì guójiājí jīmì, nǐ zěnme zhīdao de?",
       "ko": "이건 국가 기밀인데, 어떻게 아셨죠?",
       "note": "단어: 国家级(guójiājí, 국가급), 机密(jīmì, 기밀)\n회화: ~de(강조)를 써서 '어떻게 알게 된 것인지' 이유를 묻습니다."
     },
@@ -664,7 +664,7 @@
       "zh": "你的问题，麻烦汪教授解释一下。",
       "pinyin": "Nǐ de wèntí, máfan Wāng jiàoshòu jiěshì yíxià.",
       "ko": "당신의 질문은 왕 교수님께 설명해 달라고 부탁하세요.",
-      "note": "단어: 麻烦(máfán, 번거롭게 하다/부탁하다), 解释(jiěshì, 설명하다)\n문법: 동사 + 一下(yíxià, 잠시/한번)로 부탁을 부드럽게 합니다."
+      "note": "단어: 麻烦(máfan, 번거롭게 하다/부탁하다), 解释(jiěshì, 설명하다)\n문법: 동사 + 一下(yíxià, 잠시/한번)로 부탁을 부드럽게 합니다."
     },
     {
       "start": 1794.76,
@@ -710,7 +710,7 @@
       "start": 1904.4,
       "end": 1906.0,
       "zh": "如果你调查，你就知道里面有什么。",
-      "pinyin": "Rúguǒ nǐ diàochá, nǐ jiù zhīdào lǐmiàn yǒu shénme.",
+      "pinyin": "Rúguǒ nǐ diàochá, nǐ jiù zhīdao lǐmiàn yǒu shénme.",
       "ko": "조사해보면 그 안에 뭐가 있는지 알게 될 거예요.",
       "note": "단어: 调查(diàochá, 조사하다), 里面(lǐmiàn, 안/내부)\n문법: 如果(rúguǒ, 만약) ~ 就(jiù, ~하면) 조건문입니다."
     },
@@ -750,15 +750,15 @@
       "start": 1955.2,
       "end": 1956.4,
       "zh": "我知道的全都告诉你。",
-      "pinyin": "Wǒ zhīdào de quándōu gàosù nǐ.",
+      "pinyin": "Wǒ zhīdao de quándōu gàosu nǐ.",
       "ko": "제가 아는 건 전부 말씀드릴게요.",
-      "note": "단어: 全都(quándōu, 전부/모두), 告诉(gàosù, 말하다/알리다)"
+      "note": "단어: 全都(quándōu, 전부/모두), 告诉(gàosu, 말하다/알리다)"
     },
     {
       "start": 1957.6,
       "end": 1959.6,
       "zh": "如果你想知道更多的话，我也可以把我理解的告诉你。",
-      "pinyin": "Rúguǒ nǐ xiǎng zhīdào gèng duō de huà, wǒ yě kěyǐ bǎ wǒ lǐjiě de gàosù nǐ.",
+      "pinyin": "Rúguǒ nǐ xiǎng zhīdao gèng duō de huà, wǒ yě kěyǐ bǎ wǒ lǐjiě de gàosu nǐ.",
       "ko": "더 알고 싶으시다면 제가 이해한 것도 말씀드릴 수 있어요.",
       "note": "문법: ~的话(de huà, ~라면)를 써서 가정문을 만듭니다."
     },
@@ -846,7 +846,7 @@
       "start": 3455.0,
       "end": 3458.0,
       "zh": "只可惜人们只关注和他们自己利益相关的事情。",
-      "pinyin": "Zhǐ kěxī rénmen zhǐ guānzhù hé tāmen zìjǐ lìyì xiāngguān de shìqíng.",
+      "pinyin": "Zhǐ kěxī rénmen zhǐ guānzhù hé tāmen zìjǐ lìyì xiāngguān de shìqing.",
       "ko": "안타깝게도 사람들은 자기 이익과 관련된 일에만 관심을 두죠.",
       "note": "단어: 只可惜(zhǐ kěxī, 안타깝게도), 关注(guānzhù, 관심을 가지다), 利益(lìyì, 이익)\n문법: 和~相关 ( ~와 관련이 있다)"
     },
@@ -990,7 +990,7 @@
       "start": 3556.0,
       "end": 3557.0,
       "zh": "你怎么会知道？",
-      "pinyin": "Nǐ zěnme huì zhīdào?",
+      "pinyin": "Nǐ zěnme huì zhīdao?",
       "ko": "어떻게 아시는 거죠?",
       "note": "문법: 怎么 + 동사 (어떻게 ~하는가?)\n회화: 놀라운 사실을 알게 되었을 때 쓰는 표현입니다."
     },
@@ -1174,9 +1174,9 @@
       "start": 3713.0,
       "end": 3715.0,
       "zh": "没告诉任何人，",
-      "pinyin": "méi gàosù rènhé rén,",
+      "pinyin": "méi gàosu rènhé rén,",
       "ko": "아무에게도 말하지 않았고,",
-      "note": "단어: 告诉(gàosù, 말하다), 任何人(rènhé rén, 누구든)\n문법: 没 + 동사 (과거 부정)"
+      "note": "단어: 告诉(gàosu, 말하다), 任何人(rènhé rén, 누구든)\n문법: 没 + 동사 (과거 부정)"
     },
     {
       "start": 3716.0,
@@ -1214,7 +1214,7 @@
       "start": 3727.0,
       "end": 3729.0,
       "zh": "所以，魏成肯定已经知道我了。",
-      "pinyin": "Suǒyǐ, Wèi Chéng kěndìng yǐjīng zhīdào wǒle.",
+      "pinyin": "Suǒyǐ, Wèi Chéng kěndìng yǐjīng zhīdao wǒle.",
       "ko": "그러니 웨이청은 분명히 저를 알고 있을 거예요.",
       "note": "단어: 肯定(kěndìng, 분명히), 已经(yǐjīng, 이미)\n문법: 已经 + 동사 + 了 (이미 ~했다)"
     },

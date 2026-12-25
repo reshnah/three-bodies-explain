@@ -62,7 +62,7 @@
       "start": 146.12,
       "end": 148.92,
       "zh": "你不会不知道我们都是科学边界的成员吧？",
-      "pinyin": "Nǐ bú huì bù zhīdào wǒmen dōu shì Kēxué Biānjiè de chéngyuán ba?",
+      "pinyin": "Nǐ bú huì bù zhīdao wǒmen dōu shì Kēxué Biānjiè de chéngyuán ba?",
       "ko": "우리 둘 다 '과학 경계' 멤버인 거 모르는 건 아니지?",
       "note": "단어: 成员(chéngyuán, 구성원/멤버)\n문법: ~吧(ba, ~지?/~이지?): 상대방에게 확인을 구할 때 사용"
     },
@@ -222,7 +222,7 @@
       "start": 917.12,
       "end": 920.04,
       "zh": "但这正是吸引我的地方。",
-      "pinyin": "dàn zhè zhèng shì xīyǐn wǒ de dìfāng.",
+      "pinyin": "dàn zhè zhèng shì xīyǐn wǒ de dìfang.",
       "ko": "하지만 바로 그 점이 저를 끌어당겼습니다.",
       "note": "단어: 吸引(xīyǐn, 끌어당기다/매혹하다)\n문법: 正是(바로 ~이다)를 사용하여 강조합니다."
     },
@@ -270,7 +270,7 @@
       "start": 943.84,
       "end": 949.28,
       "zh": "这就是它壮观、迷人的地方。",
-      "pinyin": "zhè jiùshì tā zhuàngguān, mírén de dìfāng.",
+      "pinyin": "zhè jiùshì tā zhuàngguān, mírén de dìfang.",
       "ko": "그게 바로 그것이 웅장하고 매혹적인 이유입니다.",
       "note": "단어: 壮观(zhuàngguān, 웅장하다), 迷人(mírén, 매혹적이다)\n회화: '迷人'은 사람이나 풍경이 매력적일 때 씁니다."
     },
@@ -286,7 +286,7 @@
       "start": 955.72,
       "end": 958.84,
       "zh": "我喜欢三体的文学性。",
-      "pinyin": "wǒ xǐhuān sāntǐ de wénxuéxìng.",
+      "pinyin": "wǒ xǐhuan sāntǐ de wénxuéxìng.",
       "ko": "저는 삼체의 문학성을 좋아합니다.",
       "note": "단어: 文学性(wénxuéxìng, 문학성)\n문법: ~性(~성, 성질을 나타내는 접미사)"
     },
@@ -350,7 +350,7 @@
       "start": 1003.16,
       "end": 1005.0,
       "zh": "我有一个问题，我想大家也想知道答案。",
-      "pinyin": "wǒ yǒu yíge wèntí, wǒ xiǎng dàjiā yě xiǎng zhīdào dá'àn.",
+      "pinyin": "wǒ yǒu yíge wèntí, wǒ xiǎng dàjiā yě xiǎng zhīdao dá'àn.",
       "ko": "질문이 하나 있는데, 다들 답을 알고 싶어 하실 것 같습니다.",
       "note": "단어: 问题(wèntí, 문제/질문), 答案(dá'àn, 답)\n회화: '我有一个问题'는 질문하기 전 정중한 시작 멘트입니다."
     },
@@ -830,7 +830,7 @@
       "start": 1322.64,
       "end": 1325.36,
       "zh": "我也有过同样的想法，但我不知道怎么表达。",
-      "pinyin": "wǒ yě yǒuguò tóngyàng de xiǎngfǎ, dàn wǒ bù zhīdào zěnme biǎodá.",
+      "pinyin": "wǒ yě yǒuguò tóngyàng de xiǎngfǎ, dàn wǒ bù zhīdao zěnme biǎodá.",
       "ko": "저도 같은 생각을 했었는데, 어떻게 표현해야 할지 몰랐어요.",
       "note": "단어: 同样(tóngyàng, 똑같은), 表达(biǎodá, 표현하다)\n문법: ~过 (경험을 나타냄)\n회화: 怎么 + 동사 (어떻게 ~할지)"
     },
@@ -878,9 +878,9 @@
       "start": 1338.88,
       "end": 1341.36,
       "zh": "看看吧，看看这些年发生的事情。",
-      "pinyin": "kànkan ba, kànkan zhèxiē nián fāshēng de shìqíng.",
+      "pinyin": "kànkan ba, kànkan zhèxiē nián fāshēng de shìqing.",
       "ko": "보세요, 지난 몇 년간 일어난 일들을 보세요.",
-      "note": "단어: 发生(fāshēng, 발생하다), 事情(shìqíng, 일)\n문법: 동사 + 看 (한번 ~해보다)\n회화: 看看吧 (한번 봐봐)"
+      "note": "단어: 发生(fāshēng, 발생하다), 事情(shìqing, 일)\n문법: 동사 + 看 (한번 ~해보다)\n회화: 看看吧 (한번 봐봐)"
     },
     {
       "start": 1341.36,
@@ -910,7 +910,7 @@
       "start": 1353.08,
       "end": 1356.04,
       "zh": "在这个时候，我们需要外部力量来改造我们。",
-      "pinyin": "zài zhège shíhòu, wǒmen xūyào wàibù lìliàng lái gǎizào wǒmen.",
+      "pinyin": "zài zhège shíhou, wǒmen xūyào wàibù lìliàng lái gǎizào wǒmen.",
       "ko": "이런 때에 우리는 우리를 개조해 줄 외부의 힘이 필요합니다.",
       "note": "단어: 外部(wàibù, 외부), 改造(gǎizào, 개조하다)\n문법: 需要 + 명사 (명사가 필요하다)\n회화: 在这个时候 (이런 때에)"
     },
@@ -934,9 +934,9 @@
       "start": 1376.52,
       "end": 1379.6,
       "zh": "多么丑恶的东西！",
-      "pinyin": "duōme chǒu'è de dōngxī!",
+      "pinyin": "duōme chǒu'è de dōngxi!",
       "ko": "얼마나 추악한 것인가!",
-      "note": "단어: 丑恶(chǒu'è, 추악하다), 东西(dōngxī, 물건/것)\n문법: 多么 + 형용사 (얼마나 ~한지!)\n회화: 丑恶 (추악한)"
+      "note": "단어: 丑恶(chǒu'è, 추악하다), 东西(dōngxi, 물건/것)\n문법: 多么 + 형용사 (얼마나 ~한지!)\n회화: 丑恶 (추악한)"
     },
     {
       "start": 1379.6,
@@ -1182,7 +1182,7 @@
       "start": 1908.72,
       "end": 1910.48,
       "zh": "还有其他乱七八糟的事情都是为我们设计的。",
-      "pinyin": "háiyǒu qítā luànqībāzāo de shìqíng dōu shì wèi wǒmen shèjì de.",
+      "pinyin": "háiyǒu qítā luànqībāzāo de shìqing dōu shì wèi wǒmen shèjì de.",
       "ko": "그리고 다른 잡다한 일들은 다 우리를 위해 설계된 거예요.",
       "note": "단어: 乱七八糟(luànqībāzāo, 엉망진창/잡다한), 设计(shèjì, 설계하다)"
     },
@@ -1190,7 +1190,7 @@
       "start": 1910.64,
       "end": 1912.0,
       "zh": "我们终于知道对手是谁了。",
-      "pinyin": "Wǒmen zhōngyú zhīdào duìshǒu shì shéi le.",
+      "pinyin": "Wǒmen zhōngyú zhīdao duìshǒu shì shéi le.",
       "ko": "우리는 드디어 상대가 누군지 알게 됐네요.",
       "note": "단어: 终于(zhōngyú, 드디어), 对手(duìshǒu, 상대/적수)"
     },
@@ -1198,7 +1198,7 @@
       "start": 1912.2,
       "end": 1913.16,
       "zh": "最好不知道。",
-      "pinyin": "Zuì hǎo bù zhīdào.",
+      "pinyin": "Zuì hǎo bù zhīdao.",
       "ko": "모르는 게 낫죠.",
       "note": "문법: 最好 + 동사 (가장 ~하는 것이 좋다)"
     },
@@ -1246,7 +1246,7 @@
       "start": 1920.24,
       "end": 1921.48,
       "zh": "但他们一秒钟就知道了。",
-      "pinyin": "dàn tāmen yì miǎo zhōng jiù zhīdào le.",
+      "pinyin": "dàn tāmen yì miǎo zhōng jiù zhīdao le.",
       "ko": "그들은 1초 만에 알아냈어요.",
       "note": "단어: 一秒钟(yì miǎo zhōng, 1초)"
     },
@@ -1286,7 +1286,7 @@
       "start": 1927.6,
       "end": 1928.24,
       "zh": "知道吗？",
-      "pinyin": "Zhīdào ma?",
+      "pinyin": "Zhīdao ma?",
       "ko": "알겠어요?",
       "note": "회화: 상대방의 이해 여부를 확인할 때 씁니다."
     },
@@ -1390,9 +1390,9 @@
       "start": 2023.68,
       "end": 2025.2,
       "zh": "我们不知道他们什么时候来，",
-      "pinyin": "Wǒmen bù zhīdào tāmen shénme shíhòu lái,",
+      "pinyin": "Wǒmen bù zhīdao tāmen shénme shíhou lái,",
       "ko": "우리는 그들이 언제 올지,",
-      "note": "문법: 什么时候(shénme shíhòu, 언제)"
+      "note": "문법: 什么时候(shénme shíhou, 언제)"
     },
     {
       "start": 2025.8,
@@ -1422,9 +1422,9 @@
       "start": 2030.8,
       "end": 2032.64,
       "zh": "或许ETO还知道",
-      "pinyin": "huòxǔ ETO hái zhīdào",
+      "pinyin": "huòxǔ ETO hái zhīdao",
       "ko": "어쩌면 ETO는 알고 있을지도 모릅니다.",
-      "note": "단어: 知道(zhīdào, 알다)"
+      "note": "단어: 知道(zhīdao, 알다)"
     },
     {
       "start": 2032.64,
@@ -1678,7 +1678,7 @@
       "start": 2165.6,
       "end": 2168.4,
       "zh": "我记得你说你自己是解密高手来着是吧？",
-      "pinyin": "wǒ jìdé nǐ shuō nǐ zìjǐ shì jiěmì gāoshǒu láizhe shì ba?",
+      "pinyin": "wǒ jìde nǐ shuō nǐ zìjǐ shì jiěmì gāoshǒu láizhe shì ba?",
       "ko": "당신 스스로 해독 고수라고 했던 거 기억하는데, 맞죠?",
       "note": "단어: 解密(jiěmì, 해독하다), 高手(gāoshǒu, 고수)"
     },
@@ -1910,9 +1910,9 @@
       "start": 2259.6,
       "end": 2261.2,
       "zh": "如果我告诉你，",
-      "pinyin": "Rúguǒ wǒ gàosù nǐ,",
+      "pinyin": "Rúguǒ wǒ gàosu nǐ,",
       "ko": "만약 제가 말한다면,",
-      "note": "단어:告诉(gàosù, 말하다)"
+      "note": "단어:告诉(gàosu, 말하다)"
     },
     {
       "start": 2261.6,
@@ -2070,7 +2070,7 @@
       "start": 2311.6,
       "end": 2312.4,
       "zh": "我知道。",
-      "pinyin": "Wǒ zhīdào.",
+      "pinyin": "Wǒ zhīdao.",
       "ko": "알아요.",
       "note": "단어: 알다(zhīdào, 알다)"
     },
@@ -2102,7 +2102,7 @@
       "start": 2317.6,
       "end": 2318.4,
       "zh": "你知道，",
-      "pinyin": "Nǐ zhīdào,",
+      "pinyin": "Nǐ zhīdao,",
       "ko": "당신도 알죠,",
       "note": "단어: 알다(zhīdào, 알다)"
     },
@@ -2190,9 +2190,9 @@
       "start": 2334.2,
       "end": 2335.0,
       "zh": "我知道。",
-      "pinyin": "Wǒ zhīdào.",
+      "pinyin": "Wǒ zhīdao.",
       "ko": "알아요.",
-      "note": "단어: 知道(zhīdào, 알다)\n회화: 我知道 (알고 있어요)"
+      "note": "단어: 知道(zhīdao, 알다)\n회화: 我知道 (알고 있어요)"
     },
     {
       "start": 2335.6,
@@ -2222,9 +2222,9 @@
       "start": 2339.8,
       "end": 2340.4,
       "zh": "你知道？",
-      "pinyin": "Nǐ zhīdào?",
+      "pinyin": "Nǐ zhīdao?",
       "ko": "알아요?",
-      "note": "단어: 知道(zhīdào, 알다)\n회화: 你知道吗? (알고 있나요?)"
+      "note": "단어: 知道(zhīdao, 알다)\n회화: 你知道吗? (알고 있나요?)"
     },
     {
       "start": 2340.4,
@@ -2614,9 +2614,9 @@
       "start": 2710.4,
       "end": 2712.0,
       "zh": "在这些事情没有发生之前，",
-      "pinyin": "Zài zhèxiē shìqíng méiyǒu fāshēng zhīqián,",
+      "pinyin": "Zài zhèxiē shìqing méiyǒu fāshēng zhīqián,",
       "ko": "이런 일들이 일어나기 전에는,",
-      "note": "단어: 事情(shìqíng, 일), 发生(fāshēng, 발생하다), 之前(zhīqián, ~전)\n문법: ~之前 (~하기 전에)\n회화: 发生之前 (일어나기 전에)"
+      "note": "단어: 事情(shìqing, 일), 发生(fāshēng, 발생하다), 之前(zhīqián, ~전)\n문법: ~之前 (~하기 전에)\n회화: 发生之前 (일어나기 전에)"
     },
     {
       "start": 2712.8,
@@ -2638,7 +2638,7 @@
       "start": 2725.2,
       "end": 2726.4,
       "zh": "没有人告诉我原因。",
-      "pinyin": "Méiyǒu rén gàosù wǒ yuányīn.",
+      "pinyin": "Méiyǒu rén gàosu wǒ yuányīn.",
       "ko": "아무도 저에게 이유를 말해주지 않았어요.",
       "note": "단어: 原因(yuányīn, 이유)\n문법: 没有人 + 동사 (아무도 ~하지 않다)\n회화: 没有人告诉我 (아무도 말해주지 않았다)"
     },
@@ -2662,9 +2662,9 @@
       "start": 2736.8,
       "end": 2738.4,
       "zh": "而就在这个时候，有人告诉我，",
-      "pinyin": "Ér jiù zài zhège shíhòu, yǒurén gàosù wǒ,",
+      "pinyin": "Ér jiù zài zhège shíhou, yǒurén gàosu wǒ,",
       "ko": "그런데 바로 이때, 누군가 저에게 말했죠,",
-      "note": "단어: 这个时候(zhège shíhòu, 이때), 告诉(gàosù, 말하다)\n문법: 就在~ (바로 ~할 때)\n회화: 就在这个时候 (바로 이때)"
+      "note": "단어: 这个时候(zhège shíhou, 이때), 告诉(gàosu, 말하다)\n문법: 就在~ (바로 ~할 때)\n회화: 就在这个时候 (바로 이때)"
     },
     {
       "start": 2740.0,

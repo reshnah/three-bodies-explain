@@ -86,7 +86,7 @@
       "start": 60.9,
       "end": 62.2,
       "zh": "所以什么时候开始拍的？",
-      "pinyin": "suǒyǐ shénme shíhòu kāishǐ pāi de?",
+      "pinyin": "suǒyǐ shénme shíhou kāishǐ pāi de?",
       "ko": "그래서 언제부터 찍기 시작한 거야?",
       "note": "단어: 开始(kāishǐ, 시작하다)\n문법: 什么时候 (언제)"
     },
@@ -126,9 +126,9 @@
       "start": 71.5,
       "end": 75.3,
       "zh": "就眼睛里看到的东西，都有倒计时。",
-      "pinyin": "jiù yǎnjīng lǐ kàndào de dōngxī, dōu yǒu dàojìshí.",
+      "pinyin": "jiù yǎnjing lǐ kàndào de dōngxi, dōu yǒu dàojìshí.",
       "ko": "눈에 보이는 것마다 다 카운트다운이 있어.",
-      "note": "단어: 眼睛(yǎnjīng, 눈), 东西(dōngxī, 물건/것)\n문법: ~里 (안에)"
+      "note": "단어: 眼睛(yǎnjing, 눈), 东西(dōngxi, 물건/것)\n문법: ~里 (안에)"
     },
     {
       "start": 76.6,
@@ -222,7 +222,7 @@
       "start": 543.16,
       "end": 544.56,
       "zh": "你看我来什么地方了？",
-      "pinyin": "Nǐ kàn wǒ lái shénme dìfāng le?",
+      "pinyin": "Nǐ kàn wǒ lái shénme dìfang le?",
       "ko": "내가 어디에 왔는지 봐요.",
       "note": "문법: ~了 (상태의 변화나 동작의 완료)\n회화: 어디야? (在哪儿？)"
     },
@@ -374,9 +374,9 @@
       "start": 571.92,
       "end": 573.44,
       "zh": "你知道点他的，是谁吗？",
-      "pinyin": "Nǐ zhīdào diǎn tā de, shì shuí ma?",
+      "pinyin": "Nǐ zhīdao diǎn tā de, shì shuí ma?",
       "ko": "그에 대해 좀 아는 게 있나요, 누구인지?",
-      "note": "단어: 知道(zhīdào, 알다)\n회화: 그 사람 알아? (认识他吗？)"
+      "note": "단어: 知道(zhīdao, 알다)\n회화: 그 사람 알아? (认识他吗？)"
     },
     {
       "start": 573.44,
@@ -422,7 +422,7 @@
       "start": 581.04,
       "end": 582.56,
       "zh": "真正，让他完蛋的，知道是谁吗？",
-      "pinyin": "Zhēnzhèng, ràng tā wándàn de, zhīdào shì shuí ma?",
+      "pinyin": "Zhēnzhèng, ràng tā wándàn de, zhīdao shì shuí ma?",
       "ko": "진짜로, 그를 망하게 한 사람이 누군지 아나요?",
       "note": "단어: 完蛋(wándàn, 망하다/끝장나다)\n회화: 끝장났어. (完蛋了。)"
     },
@@ -542,9 +542,9 @@
       "start": 938.0,
       "end": 940.36,
       "zh": "毕竟有十几个人呢，得有足够的地方。",
-      "pinyin": "Bìjìng yǒu shí jǐ ge rén ne, děi yǒu zúgòu de dìfāng.",
+      "pinyin": "Bìjìng yǒu shí jǐ ge rén ne, děi yǒu zúgòu de dìfang.",
       "ko": "어쨌든 십여 명이나 되니까, 충분한 공간이 있어야죠.",
-      "note": "단어: 毕竟(bìjìng, 어쨌든/결국), 足够(zúgòu, 충분하다)\n문법: 得(děi, ~해야 한다)\n회화: 地方(dìfāng)은 '장소/공간'이라는 뜻으로 많이 써요."
+      "note": "단어: 毕竟(bìjìng, 어쨌든/결국), 足够(zúgòu, 충분하다)\n문법: 得(děi, ~해야 한다)\n회화: 地方(dìfang)은 '장소/공간'이라는 뜻으로 많이 써요."
     },
     {
       "start": 955.32,
@@ -638,7 +638,7 @@
       "start": 1015.6,
       "end": 1016.76,
       "zh": "怎么知道她顶十个人？",
-      "pinyin": "Zěnme zhīdào tā dǐng shí gè rén?",
+      "pinyin": "Zěnme zhīdao tā dǐng shí gè rén?",
       "ko": "그녀가 열 명 몫을 한다는 걸 어떻게 알죠?",
       "note": "문법: 怎么(zěnme, 어떻게) + 동사\n회화: 근거를 물어볼 때 아주 유용해요."
     },
@@ -726,7 +726,7 @@
       "start": 1052.68,
       "end": 1056.0,
       "zh": "我给你四个小时，你把这两个人所有资料给我查清楚了。",
-      "pinyin": "Wǒ gěi nǐ sì gè xiǎoshí, nǐ bǎ zhè liǎng gè rén suǒyǒu zīliào gěi wǒ chá qīngchǔ le.",
+      "pinyin": "Wǒ gěi nǐ sì gè xiǎoshí, nǐ bǎ zhè liǎng gè rén suǒyǒu zīliào gěi wǒ chá qīngchu le.",
       "ko": "4시간 줄 테니, 이 두 사람의 모든 자료를 조사해 오세요.",
       "note": "문법: 把 + 목적어 + 동사 + 결과보어(清楚)\n회화: 일을 시킬 때 '查清楚(조사해서 명확히 하다)'를 써보세요."
     },
@@ -814,7 +814,7 @@
       "start": 1071.52,
       "end": 1072.12,
       "zh": "明白。",
-      "pinyin": "Míngbái.",
+      "pinyin": "Míngbai.",
       "ko": "알겠습니다.",
       "note": "회화: '이해했다', '알겠다'는 뜻으로 아주 많이 써요."
     },
@@ -982,9 +982,9 @@
       "start": 1508.72,
       "end": 1509.52,
       "zh": "我知道。",
-      "pinyin": "wǒ zhīdào.",
+      "pinyin": "wǒ zhīdao.",
       "ko": "알아요.",
-      "note": "단어: 知道(zhīdào, 알다)\n문법: 긍정 대답\n회화: 我知道: 알아요"
+      "note": "단어: 知道(zhīdao, 알다)\n문법: 긍정 대답\n회화: 我知道: 알아요"
     },
     {
       "start": 1509.52,
@@ -1030,9 +1030,9 @@
       "start": 1519.28,
       "end": 1520.2,
       "zh": "有什么事情，",
-      "pinyin": "yǒu shéme shìqíng,",
+      "pinyin": "yǒu shéme shìqing,",
       "ko": "무슨 일이 있으면,",
-      "note": "단어: 事情(shìqíng, 일)\n문법: 有什么: 무슨 ~가 있다\n회화: 有什么事情: 무슨 일 있으면"
+      "note": "단어: 事情(shìqing, 일)\n문법: 有什么: 무슨 ~가 있다\n회화: 有什么事情: 무슨 일 있으면"
     },
     {
       "start": 1520.2,
@@ -1070,9 +1070,9 @@
       "start": 1548.08,
       "end": 1548.96,
       "zh": "你怎么知道的？",
-      "pinyin": "nǐ zěnme zhīdào de?",
+      "pinyin": "nǐ zěnme zhīdao de?",
       "ko": "어떻게 알았어요?",
-      "note": "단어: 怎么(zěnme, 어떻게), 知道(zhīdào, 알다)\n문법: 어떻게 ~했나요?\n회화: 你怎么知道的: 어떻게 알았어요?"
+      "note": "단어: 怎么(zěnme, 어떻게), 知道(zhīdao, 알다)\n문법: 어떻게 ~했나요?\n회화: 你怎么知道的: 어떻게 알았어요?"
     },
     {
       "start": 1549.24,
@@ -1278,9 +1278,9 @@
       "start": 1732.44,
       "end": 1736.0,
       "zh": "我给你四个小时，你把这两个人所有资料给我查清楚了。",
-      "pinyin": "wǒ gěi nǐ sì gè xiǎoshí, nǐ bǎ zhè liǎng gè rén suǒyǒu zīliào gěi wǒ chá qīngchǔ le.",
+      "pinyin": "wǒ gěi nǐ sì gè xiǎoshí, nǐ bǎ zhè liǎng gè rén suǒyǒu zīliào gěi wǒ chá qīngchu le.",
       "ko": "4시간 줄 테니까, 이 두 사람의 모든 자료를 확실히 조사해 와요.",
-      "note": "단어: 四个小时(sì gè xiǎoshí, 4시간), 查清楚(chá qīngchǔ, 확실히 조사하다)\n문법: 把 + 목적어 + 동사\n회화: 查清楚: 확실히 조사하다"
+      "note": "단어: 四个小时(sì gè xiǎoshí, 4시간), 查清楚(chá qīngchu, 확실히 조사하다)\n문법: 把 + 목적어 + 동사\n회화: 查清楚: 확실히 조사하다"
     },
     {
       "start": 1736.0,
@@ -1350,9 +1350,9 @@
       "start": 1758.2,
       "end": 1758.84,
       "zh": "明白。",
-      "pinyin": "míngbái.",
+      "pinyin": "míngbai.",
       "ko": "알겠습니다.",
-      "note": "단어: 明白(míngbái, 알다/이해하다)\n문법: 긍정 대답\n회화: 明白: 알겠습니다"
+      "note": "단어: 明白(míngbai, 알다/이해하다)\n문법: 긍정 대답\n회화: 明白: 알겠습니다"
     },
     {
       "start": 1759.6,
@@ -1478,7 +1478,7 @@
       "start": 1893.72,
       "end": 1896.36,
       "zh": "你知道是谁告发他的吗？",
-      "pinyin": "Nǐ zhīdào shì shéi gàofā tā de ma?",
+      "pinyin": "Nǐ zhīdao shì shéi gàofā tā de ma?",
       "ko": "누가 그를 밀고했는지 알아?",
       "note": "단어: 告发(gàofā, 밀고하다/고발하다)\n문법: 是~的: 과거의 사실을 강조할 때 사용"
     },
@@ -1534,7 +1534,7 @@
       "start": 1908.2,
       "end": 1912.84,
       "zh": "你知道是谁给了他致命一击吗？",
-      "pinyin": "Nǐ zhīdào shì shéi gěile tā zhìmìng yì jī ma?",
+      "pinyin": "Nǐ zhīdao shì shéi gěile tā zhìmìng yì jī ma?",
       "ko": "누가 그에게 치명타를 날렸는지 알아?",
       "note": "단어: 致命(zhìmìng, 치명적인), 一击(yì jī, 일격/한 방)"
     },
@@ -1582,7 +1582,7 @@
       "start": 1924.52,
       "end": 1929.68,
       "zh": "我真想知道，叶文洁当时是什么心情。",
-      "pinyin": "Wǒ zhēn xiǎng zhīdào, Yè Wénjié dāngshí shì shénme xīnqíng.",
+      "pinyin": "Wǒ zhēn xiǎng zhīdao, Yè Wénjié dāngshí shì shénme xīnqíng.",
       "ko": "정말 알고 싶어, 예원제가 당시 어떤 심정이었을지.",
       "note": "단어: 心情(xīnqíng, 심정/기분)\n문법: 真想 + 동사: 정말 ~하고 싶다"
     }

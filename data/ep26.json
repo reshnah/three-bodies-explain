@@ -14,7 +14,7 @@
       "start": 130.44,
       "end": 135.68,
       "zh": "文洁，你一定要相信我，我跟为宁是多年的战友，有很深的私交，这件事情我必须得帮他。",
-      "pinyin": "Wénjié, nǐ yídìng yào xiāngxìn wǒ, wǒ gēn Wèiníng shì duōnián de zhànyǒu, yǒu hěn shēn de sījiāo, zhè jiàn shìqíng wǒ bìxū děi bāng tā.",
+      "pinyin": "Wénjié, nǐ yídìng yào xiāngxìn wǒ, wǒ gēn Wèiníng shì duōnián de zhànyǒu, yǒu hěn shēn de sījiāo, zhè jiàn shìqing wǒ bìxū děi bāng tā.",
       "ko": "원지에, 꼭 나를 믿어줘. 나랑 웨이닝은 오랜 전우이고 아주 깊은 사적인 친분이 있어서, 이 일은 내가 꼭 도와줘야 해.",
       "note": "단어: 战友(zhànyǒu, 전우), 私交(sījiāo, 사적인 친분)\n문법: 必须(bìxū, 반드시 ~해야 한다)\n회화: 必须得帮他 (꼭 도와줘야 해)"
     },
@@ -280,7 +280,7 @@
       "zh": "he'll find a place and cry by himself.",
       "pinyin": "tā huì zhǎo ge dìfāng zìjǐ kū.",
       "ko": "그는 어딘가 찾아가서 혼자 울 거예요.",
-      "note": "단어: 地方(dìfāng, 장소), 自己(zìjǐ, 스스로/혼자), 哭(kū, 울다)\n문법: 会(huì, ~할 것이다/예상)\n회화: '혼자 울다'는 '自己哭'라고 해요."
+      "note": "단어: 地方(dìfang, 장소), 自己(zìjǐ, 스스로/혼자), 哭(kū, 울다)\n문법: 会(huì, ~할 것이다/예상)\n회화: '혼자 울다'는 '自己哭'라고 해요."
     },
     {
       "start": 1238.44,
@@ -368,7 +368,7 @@
       "zh": "(Everybody at the base knew)",
       "pinyin": "(Jīdì lǐ de rén dōu zhīdào)",
       "ko": "(기지 사람들은 모두 알았죠)",
-      "note": "단어: 基地(jīdì, 기지), 知道(zhīdào, 알다)\n문법: 都(dōu, 모두)\n회화: '모두 알아요'는 '都知道'라고 해요."
+      "note": "단어: 基地(jīdì, 기지), 知道(zhīdao, 알다)\n문법: 都(dōu, 모두)\n회화: '모두 알아요'는 '都知道'라고 해요."
     },
     {
       "start": 1367.88,
@@ -432,7 +432,7 @@
       "zh": "Zhang told me",
       "pinyin": "Zhāng gàosù wǒ",
       "ko": "장이 제게 말했어요",
-      "note": "단어: 告诉(gàosù, 말하다/알리다)\n문법: 주어 + 告诉 + 사람 + 내용\n회화: '말해줘'는 '告诉我'라고 해요."
+      "note": "단어: 告诉(gàosu, 말하다/알리다)\n문법: 주어 + 告诉 + 사람 + 내용\n회화: '말해줘'는 '告诉我'라고 해요."
     },
     {
       "start": 1392.92,
@@ -576,7 +576,7 @@
       "zh": "We've been trying to figure out why for several nights.",
       "pinyin": "Wǒmen xiǎng le hǎojǐ ge wǎnshàng,",
       "ko": "저희가 며칠 밤을 고민해 봤는데,",
-      "note": "단어: 想(xiǎng, 생각하다/고민하다), 好几个(hǎojǐ ge, 꽤 여러 개의), 晚上(wǎnshàng, 밤)\n문법: ~了 (동작의 완료/지속)\n회화: '며칠 밤을 고민했다'는 '想了好几个晚上'라고 해요."
+      "note": "단어: 想(xiǎng, 생각하다/고민하다), 好几个(hǎojǐ ge, 꽤 여러 개의), 晚上(wǎnshang, 밤)\n문법: ~了 (동작의 완료/지속)\n회화: '며칠 밤을 고민했다'는 '想了好几个晚上'라고 해요."
     },
     {
       "start": 1439.8,
@@ -656,7 +656,7 @@
       "zh": "You didn't know?",
       "pinyin": "Nín hái bù zhīdào?",
       "ko": "아직 모르셨나요?",
-      "note": "단어: 还(hái, 아직), 知道(zhīdào, 알다)\n문법: ~吗? (의문문)\n회화: '아직 몰라?'는 '还不知道吗?'라고 해요."
+      "note": "단어: 还(hái, 아직), 知道(zhīdao, 알다)\n문법: ~吗? (의문문)\n회화: '아직 몰라?'는 '还不知道吗?'라고 해요."
     },
     {
       "start": 1460.48,
@@ -990,15 +990,15 @@
       "start": 1916.08,
       "end": 1917.8,
       "zh": "村里人都说我闺女聪明。",
-      "pinyin": "Cūnlǐ rén dōu shuō wǒ guīnǚ cōngmíng.",
+      "pinyin": "Cūnlǐ rén dōu shuō wǒ guīnǚ cōngming.",
       "ko": "마을 사람들이 다 내 딸이 똑똑하다고 했어.",
-      "note": "단어: 村里(cūnlǐ, 마을 안), 闺女(guīnü, 딸), 聪明(cōngmíng, 똑똑하다)"
+      "note": "단어: 村里(cūnlǐ, 마을 안), 闺女(guīnü, 딸), 聪明(cōngming, 똑똑하다)"
     },
     {
       "start": 1919.28,
       "end": 1923.64,
       "zh": "慢慢地，这房子成了全村人聚集的地方。",
-      "pinyin": "Mànman de, zhè fángzi chéng le quáncūn rén jùjí de dìfāng.",
+      "pinyin": "Mànman de, zhè fángzi chéng le quáncūn rén jùjí de dìfang.",
       "ko": "점점 이 집은 온마을 사람들이 모이는 장소가 되었다.",
       "note": "단어: 慢慢地(mànmande, 천천히, 점점), 全村(quáncūn, 온 마을), 聚集(jùjí, 모이다)"
     },
@@ -1502,7 +1502,7 @@
       "start": 2244.32,
       "end": 2249.76,
       "zh": "那时候，我经常地问自己，",
-      "pinyin": "Nà shíhòu, wǒ jīngcháng de wèn zìjǐ,",
+      "pinyin": "Nà shíhou, wǒ jīngcháng de wèn zìjǐ,",
       "ko": "그때, 나는 자주 내 자신에게 물었어요.",
       "note": "단어: 那时候(nàshíhòu, 그때), 经常(jīngcháng, 자주), 自己(zìjǐ, 자신)"
     },
@@ -1670,7 +1670,7 @@
       "start": 2405.88,
       "end": 2415.76,
       "zh": "还有那几个在询问我父亲的时候，领头的人。",
-      "pinyin": "háiyǒu nà jǐ ge zài xúnwèn wǒ fùqīn de shíhòu, lǐngtóu de rén.",
+      "pinyin": "háiyǒu nà jǐ ge zài xúnwèn wǒ fùqīn de shíhou, lǐngtóu de rén.",
       "ko": "그리고 제 아버지를 심문할 때 앞장섰던 그 사람들도요.",
       "note": "단어: 询问(xúnwèn, 심문하다/묻다), 父亲(fùqīn, 아버지), 领头(lǐngtóu, 앞장서다/우두머리)\n문법: ~的时候 (~할 때)"
     },

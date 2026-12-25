@@ -142,9 +142,9 @@
       "start": 177.08,
       "end": 178.76,
       "zh": "你没有答应他们吧？",
-      "pinyin": "Nǐ méiyǒu dāyìng tāmen ba?",
+      "pinyin": "Nǐ méiyǒu dāying tāmen ba?",
       "ko": "너 그들에게 대답 안 했지?",
-      "note": "단어: 答应(dāyìng, 대답하다/승낙하다)\n문법: 没 + 동사 (하지 않았다)"
+      "note": "단어: 答应(dāying, 대답하다/승낙하다)\n문법: 没 + 동사 (하지 않았다)"
     },
     {
       "start": 179.84,
@@ -206,9 +206,9 @@
       "start": 198.4,
       "end": 200.64,
       "zh": "所以他们应该知道，有两个人跟科学边界没有关系的。",
-      "pinyin": "Suǒyǐ tāmen yīnggāi zhīdào, yǒu liǎng gè rén gēn Kēxué Biānjiè méiyǒu guānxì de.",
+      "pinyin": "Suǒyǐ tāmen yīnggāi zhīdao, yǒu liǎng gè rén gēn Kēxué Biānjiè méiyǒu guānxi de.",
       "ko": "그러니 그들은 '과학경계'와 아무 상관 없는 두 사람이 있다는 걸 알아야 해.",
-      "note": "단어: 应该(yīnggāi, ~해야 한다/~일 것이다), 关系(guānxì, 관계)\n문법: 跟~没有关系 (와 아무 상관 없다)"
+      "note": "단어: 应该(yīnggāi, ~해야 한다/~일 것이다), 关系(guānxi, 관계)\n문법: 跟~没有关系 (와 아무 상관 없다)"
     },
     {
       "start": 204.92,
@@ -294,7 +294,7 @@
       "start": 665.08,
       "end": 675.0,
       "zh": "你和杨冬都喜欢打台球，因为这让你们想起了粒子对撞机里的碰撞。",
-      "pinyin": "Nǐ hé Yáng Dōng dōu xǐhuān dǎ táiqiú, yīnwèi zhè ràng nǐmen xiǎngqǐle lìzǐ duìzhuàngjī lǐ de pèngzhuàng.",
+      "pinyin": "Nǐ hé Yáng Dōng dōu xǐhuan dǎ táiqiú, yīnwèi zhè ràng nǐmen xiǎngqǐle lìzǐ duìzhuàngjī lǐ de pèngzhuàng.",
       "ko": "당신과 양동은 모두 당구 치는 걸 좋아했죠, 왜냐하면 그게 입자 가속기 안의 충돌을 떠올리게 했으니까요.",
       "note": "단어: 台球(táiqiú, 당구), 粒子(lìzǐ, 입자), 碰撞(pèngzhuàng, 충돌)\n문법: 让(ràng, ~하게 하다) + 사람 + 동사"
     },
@@ -302,7 +302,7 @@
       "start": 679.04,
       "end": 681.0,
       "zh": "所以这种事情真的发生了？在杨冬的实验室？",
-      "pinyin": "Suǒyǐ zhè zhǒng shìqíng zhēnde fāshēngle? Zài Yáng Dōng de shíyànshì?",
+      "pinyin": "Suǒyǐ zhè zhǒng shìqing zhēnde fāshēngle? Zài Yáng Dōng de shíyànshì?",
       "ko": "그럼 그런 일이 정말 일어난 건가요? 양동의 실험실에서요?",
       "note": "단어: 发生(fāshēng, 발생하다), 实验室(shíyànshì, 실험실)"
     },
@@ -440,7 +440,7 @@
       "zh": "是你的女朋友吗？",
       "pinyin": "Shì nǐ de nǚpéngyǒu ma?",
       "ko": "당신의 여자친구인가요?",
-      "note": "단어: 女朋友(nǚ péngyǒu, 여자친구)"
+      "note": "단어: 女朋友(nǚ péngyou, 여자친구)"
     },
     {
       "start": 752.64,
@@ -598,15 +598,15 @@
       "start": 795.72,
       "end": 796.5,
       "zh": "我不知道。",
-      "pinyin": "Wǒ bù zhīdào.",
+      "pinyin": "Wǒ bù zhīdao.",
       "ko": "저도 모르겠어요.",
-      "note": "단어: 不知道(bù zhīdào, 모르다)"
+      "note": "단어: 不知道(bù zhīdao, 모르다)"
     },
     {
       "start": 798.92,
       "end": 800.0,
       "zh": "我也想知道。",
-      "pinyin": "Wǒ yě xiǎng zhīdào.",
+      "pinyin": "Wǒ yě xiǎng zhīdao.",
       "ko": "저도 알고 싶어요.",
       "note": "문법: 想(xiǎng, ~하고 싶다)"
     },
@@ -766,9 +766,9 @@
       "start": 873.64,
       "end": 875.5,
       "zh": "或许你答应我求婚的话，",
-      "pinyin": "Huòxǔ nǐ dāyìng wǒ qiúhūn dehuà,",
+      "pinyin": "Huòxǔ nǐ dāying wǒ qiúhūn dehuà,",
       "ko": "혹시 당신이 제 청혼을 받아준다면,",
-      "note": "단어: 或许(huòxǔ, 혹시), 答应(dāyìng, 승낙하다), 求婚(qiúhūn, 청혼)"
+      "note": "단어: 或许(huòxǔ, 혹시), 答应(dāying, 승낙하다), 求婚(qiúhūn, 청혼)"
     },
     {
       "start": 876.32,
@@ -1014,7 +1014,7 @@
       "start": 1138.96,
       "end": 1202.16,
       "zh": "在你开始怀疑，并且想突破它的时候，是最吸引人的阶段。",
-      "pinyin": "zài nǐ kāishǐ huáiyí, bìngqiě xiǎng tūpò tā de shíhòu, shì zuì xīyǐn rén de jiēduàn.",
+      "pinyin": "zài nǐ kāishǐ huáiyí, bìngqiě xiǎng tūpò tā de shíhou, shì zuì xīyǐn rén de jiēduàn.",
       "ko": "당신이 의심하기 시작하고 그것을 돌파하고 싶을 때가 가장 매력적인 단계예요.",
       "note": "단어: 怀疑(huáiyí, 의심하다), 突破(tūpò, 돌파하다), 阶段(jiēduàn, 단계)\n문법: 最 + 형용사: 가장 ~하다"
     },
@@ -1022,17 +1022,17 @@
       "start": 1202.44,
       "end": 1203.6,
       "zh": "所以我们的名字叫科学边界。",
-      "pinyin": "Suǒyǐ wǒmen de míngzì jiào Kēxué Biānjiè.",
+      "pinyin": "Suǒyǐ wǒmen de míngzi jiào Kēxué Biānjiè.",
       "ko": "그래서 우리 이름이 과학 경계예요.",
-      "note": "단어: 名字(míngzì, 이름), 边界(biānjiè, 경계)\n문법: 叫: ~라고 부르다/이름하다"
+      "note": "단어: 名字(míngzi, 이름), 边界(biānjiè, 경계)\n문법: 叫: ~라고 부르다/이름하다"
     },
     {
       "start": 1207.44,
       "end": 1209.2,
       "zh": "在这个地方，能有这么大一个院子，",
-      "pinyin": "Zài zhège dìfāng, néng yǒu zhème dà yíge yuànzi,",
+      "pinyin": "Zài zhège dìfang, néng yǒu zhème dà yíge yuànzi,",
       "ko": "이런 곳에 이렇게 큰 마당이 있다니,",
-      "note": "단어: 地方(dìfāng, 곳/장소), 院子(yuànzi, 마당/뜰)\n문법: 这么 + 형용사: 이렇게 ~하다"
+      "note": "단어: 地方(dìfang, 곳/장소), 院子(yuànzi, 마당/뜰)\n문법: 这么 + 형용사: 이렇게 ~하다"
     },
     {
       "start": 1210.04,
@@ -1086,9 +1086,9 @@
       "start": 1303.44,
       "end": 1304.6,
       "zh": "欢迎第一次来到科学边界的朋友。",
-      "pinyin": "Huānyíng dì yī cì láidào Kēxué Biānjiè de péngyǒu.",
+      "pinyin": "Huānyíng dì yī cì láidào Kēxué Biānjiè de péngyou.",
       "ko": "과학 경계에 처음 오신 친구분들을 환영합니다.",
-      "note": "단어: 第一次(dì yī cì, 첫 번째/처음), 朋友(péngyǒu, 친구)"
+      "note": "단어: 第一次(dì yī cì, 첫 번째/처음), 朋友(péngyou, 친구)"
     },
     {
       "start": 1311.64,
@@ -1110,7 +1110,7 @@
       "start": 1323.24,
       "end": 1328.2,
       "zh": "所以接下来，我想请你告诉大家，我们探讨的究竟是什么？",
-      "pinyin": "suǒyǐ jiēxiàlái, wǒ xiǎng qǐng nǐ gàosù dàjiā, wǒmen tàntǎo de jiùjìng shì shénme?",
+      "pinyin": "suǒyǐ jiēxiàlái, wǒ xiǎng qǐng nǐ gàosu dàjiā, wǒmen tàntǎo de jiùjìng shì shénme?",
       "ko": "그래서 다음으로, 우리가 탐구하는 것이 도대체 무엇인지 모두에게 말해주셨으면 해요.",
       "note": "단어: 接下来(jiēxiàlái, 다음으로), 探讨(tàntǎo, 탐구하다), 究竟(jiùjìng, 도대체/결국)\n문법: 想请 + 대상 + 동사: ~가 ~해주길 바란다"
     },
@@ -1166,7 +1166,7 @@
       "start": 1410.72,
       "end": 1412.0,
       "zh": "那射手和农场主知道吗？",
-      "pinyin": "nà shèshǒu hé nóngchǎngzhǔ zhīdào ma?",
+      "pinyin": "nà shèshǒu hé nóngchǎngzhǔ zhīdao ma?",
       "ko": "그 사수와 농장주가 알고 있을까요?",
       "note": "단어: 射手(shèshǒu, 사수), 农场主(nóngchǎngzhǔ, 농장주)\n문법: ~吗: 의문문을 만드는 조사"
     },
@@ -1374,7 +1374,7 @@
       "start": 1810.16,
       "end": 1812.52,
       "zh": "这就是我们实验室正在研究的东西。",
-      "pinyin": "Zhè jiùshì wǒmen shíyànshì zhèngzài yánjiū de dōngxī.",
+      "pinyin": "Zhè jiùshì wǒmen shíyànshì zhèngzài yánjiū de dōngxi.",
       "ko": "이것이 바로 우리 연구실에서 연구 중인 것입니다.",
       "note": "단어: 实验室(shíyànshì, 실험실), 研究(yánjiū, 연구하다)\n문법: 正在(zhèngzài, ~하고 있다) 진행 중인 동작 강조"
     },
@@ -1422,7 +1422,7 @@
       "start": 1847.6,
       "end": 1848.96,
       "zh": "刚才洗印的时候出了点技术故障。",
-      "pinyin": "Gāngcái xǐyìn de shíhòu chūle diǎn jìshù gùzhàng.",
+      "pinyin": "Gāngcái xǐyìn de shíhou chūle diǎn jìshù gùzhàng.",
       "ko": "방금 인화할 때 기술적인 문제가 좀 생겼어요.",
       "note": "단어: 故障(gùzhàng, 고장/문제)\n문법: ~的时候 (~할 때)"
     },
@@ -1446,7 +1446,7 @@
       "start": 1858.0,
       "end": 1858.88,
       "zh": "不客气。",
-      "pinyin": "Bú kèqì.",
+      "pinyin": "Bú kèqi.",
       "ko": "천만에요.",
       "note": "회화: '감사합니다'에 대한 대답으로 씁니다."
     },
@@ -1662,7 +1662,7 @@
       "start": 2038.0,
       "end": 2039.0,
       "zh": "那我就不知道了。",
-      "pinyin": "Nà wǒ jiù bù zhīdào le.",
+      "pinyin": "Nà wǒ jiù bù zhīdao le.",
       "ko": "그럼 나도 모르겠네.",
       "note": "회화: 모를 때 쓰는 표현입니다."
     },

@@ -222,7 +222,7 @@
       "start": 538.68,
       "end": 540.12,
       "zh": "我不知道，但我感觉你可能有大麻烦了。",
-      "pinyin": "Wǒ bù zhīdào, dàn wǒ gǎnjué nǐ kěnéng yǒu dà máfan le.",
+      "pinyin": "Wǒ bù zhīdao, dàn wǒ gǎnjué nǐ kěnéng yǒu dà máfan le.",
       "ko": "나도 몰라, 근데 너 큰일 난 것 같은 느낌이 들어.",
       "note": "단어: 感觉(gǎnjué, 느낌/생각하다), 麻烦(máfan, 귀찮은 일/문제)\n문법: 可能(kěnéng, ~일지도 모른다/가능성이 있다)"
     },
@@ -262,9 +262,9 @@
       "start": 647.08,
       "end": 648.64,
       "zh": "别害怕，就说你知道的。",
-      "pinyin": "Bié hàipà, jiù shuō nǐ zhīdào de.",
+      "pinyin": "Bié hàipà, jiù shuō nǐ zhīdao de.",
       "ko": "무서워하지 말고, 아는 대로 말해.",
-      "note": "단어: 害怕(hàipà, 무섭다), 知道(zhīdào, 알다)\n문법: 别 + 동사(하지 마라)"
+      "note": "단어: 害怕(hàipà, 무섭다), 知道(zhīdao, 알다)\n문법: 别 + 동사(하지 마라)"
     },
     {
       "start": 648.8,
@@ -374,7 +374,7 @@
       "start": 840.44,
       "end": 846.8,
       "zh": "我们对白沐霖同志进行了调查，他只是帮你寄了封信，根本不知道信里写了什么。",
-      "pinyin": "wǒmen duì bái mùlín tóngzhì jìnxíngle diàochá, tā zhǐshì bāng nǐ jìle fēng xìn, gēnběn bù zhīdào xìnlǐ xiěle shénme.",
+      "pinyin": "wǒmen duì bái mùlín tóngzhì jìnxíngle diàochá, tā zhǐshì bāng nǐ jìle fēng xìn, gēnběn bù zhīdao xìnlǐ xiěle shénme.",
       "ko": "저희가 백목림 동지를 조사했는데, 그는 단지 편지를 부쳐준 것뿐이고 편지에 뭐가 쓰여 있는지 전혀 몰랐습니다.",
       "note": "단어: 调查(diàochá, 조사하다), 根本(gēnběn, 근본적으로/전혀)\n문법: 对 + 대상 + 进行 + 동작: ~에 대해 ~을 진행하다\n회화: 根本不知道: 전혀 모른다 (강조할 때 사용)"
     },
@@ -462,7 +462,7 @@
       "start": 1009.64,
       "end": 1014.2,
       "zh": "但我没想到她会在我工作的时候把书偷走了。",
-      "pinyin": "dàn wǒ méi xiǎngdào tā huì zài wǒ gōngzuò de shíhòu bǎ shū tōuzǒule.",
+      "pinyin": "dàn wǒ méi xiǎngdào tā huì zài wǒ gōngzuò de shíhou bǎ shū tōuzǒule.",
       "ko": "하지만 그녀가 제가 일하는 동안 책을 훔쳐 갈 줄은 몰랐습니다.",
       "note": "단어: 没想到(méi xiǎngdào, 생각지 못했다)\n문법: 在~的时候: ~할 때"
     },
@@ -694,9 +694,9 @@
       "start": 1339.92,
       "end": 1341.44,
       "zh": "认识到错误，改正它，",
-      "pinyin": "Rènshí dào cuòwù, gǎizhèng tā,",
+      "pinyin": "Rènshi dào cuòwù, gǎizhèng tā,",
       "ko": "잘못을 깨닫고 고치면,",
-      "note": "단어: 认识(rènshí, 인식하다), 改正(gǎizhèng, 고치다)"
+      "note": "단어: 认识(rènshi, 인식하다), 改正(gǎizhèng, 고치다)"
     },
     {
       "start": 1341.44,
@@ -830,7 +830,7 @@
       "start": 1706.36,
       "end": 1710.8,
       "zh": "我是那知道员，我了解你那脾气性格，你肯定就是怕说出来就是连累人家，是不是？",
-      "pinyin": "Wǒ shì nà zhīdào yuán, wǒ liǎojiě nǐ nà píqì xìnggé, nǐ kěndìng jiùshì pà shuō chūlái jiùshì liánlěi rénjiā, shì búshì?",
+      "pinyin": "Wǒ shì nà zhīdao yuán, wǒ liǎojiě nǐ nà píqì xìnggé, nǐ kěndìng jiùshì pà shuō chūlái jiùshì liánlěi rénjiā, shì búshì?",
       "ko": "나는 지도원이야. 네 성격 알지. 말하면 다른 사람에게 피해가 갈까 봐 그러는 거지, 그렇지?",
       "note": "단어: 性格(xìnggé, 성격), 连累(liánlěi, 연루시키다/피해를 주다)"
     },
@@ -838,9 +838,9 @@
       "start": 1710.8,
       "end": 1715.08,
       "zh": "咱这次来，咱就跟真张主任咱就实事求是的说，是不是？咱把这事说明白了，他就没事了，对吧？",
-      "pinyin": "Zán zhè cì lái, zán jiù gēn zhēn Zhāng zhǔrèn zán jiù shíshìqiúshì de shuō, shì búshì? Zán bǎ zhè shì shuō míngbái le, tā jiù méishì le, duì ba?",
+      "pinyin": "Zán zhè cì lái, zán jiù gēn zhēn Zhāng zhǔrèn zán jiù shíshìqiúshì de shuō, shì búshì? Zán bǎ zhè shì shuō míngbai le, tā jiù méishì le, duì ba?",
       "ko": "이번에 와서 장 주임님께 사실대로 말하자. 이 일을 확실히 말하면 아무 일도 없을 거야, 그렇지?",
-      "note": "단어: 实事求是(shíshìqiúshì, 사실대로/실사구시), 明白(míngbái, 확실히 알다)"
+      "note": "단어: 实事求是(shíshìqiúshì, 사실대로/실사구시), 明白(míngbai, 확실히 알다)"
     },
     {
       "start": 1715.08,
@@ -862,7 +862,7 @@
       "start": 1720.56,
       "end": 1724.2,
       "zh": "我叶文杰同志，你知道这事这情况，和那性质，都不一样。",
-      "pinyin": "Wǒ Yè Wénjié tóngzhì, nǐ zhīdào zhè shì zhè qíngkuàng, hé nà xìngzhì, dōu bù yíyàng.",
+      "pinyin": "Wǒ Yè Wénjié tóngzhì, nǐ zhīdao zhè shì zhè qíngkuàng, hé nà xìngzhì, dōu bù yíyàng.",
       "ko": "예원제 동지, 당신도 알다시피 이 일의 상황과 성질은 완전히 달라요.",
       "note": "단어: 同志(tóngzhì, 동지), 情况(qíngkuàng, 상황), 性质(xìngzhì, 성질)"
     },
@@ -902,7 +902,7 @@
       "start": 1737.2,
       "end": 1740.2,
       "zh": "叶文杰，你知不知道诬蔑是罪加一等的？",
-      "pinyin": "Yè Wénjié, nǐ zhī bù zhīdào wūmiè shì zuì jiā yì děng de?",
+      "pinyin": "Yè Wénjié, nǐ zhī bù zhīdao wūmiè shì zuì jiā yì děng de?",
       "ko": "예원제, 무고하는 것은 죄가 더 무겁다는 거 알고 있나요?",
       "note": "단어: 诬蔑(wūmiè, 무고하다/비방하다), 罪(zuì, 죄)"
     },
@@ -910,15 +910,15 @@
       "start": 1740.2,
       "end": 1743.2,
       "zh": "白沐霖同志我们之前已经调查的非常清楚了。",
-      "pinyin": "Bái Mùlín tóngzhì wǒmen zhīqián yǐjīng diàochá de fēicháng qīngchǔ le.",
+      "pinyin": "Bái Mùlín tóngzhì wǒmen zhīqián yǐjīng diàochá de fēicháng qīngchu le.",
       "ko": "백목림 동지에 대해서는 우리가 이미 매우 명확하게 조사했습니다.",
-      "note": "단어: 调查(diàochá, 조사하다), 清楚(qīngchǔ, 명확하다)"
+      "note": "단어: 调查(diàochá, 조사하다), 清楚(qīngchu, 명확하다)"
     },
     {
       "start": 1743.2,
       "end": 1747.2,
       "zh": "他只是受你之托把信从城里寄出去，至于信的内容是什么，他完全不知道。",
-      "pinyin": "Tā zhǐshì shòu nǐ zhī tuō bǎ xìn cóng chéng lǐ jì chūqù, zhìyú xìn de nèiróng shì shénme, tā wánquán bù zhīdào.",
+      "pinyin": "Tā zhǐshì shòu nǐ zhī tuō bǎ xìn cóng chéng lǐ jì chūqù, zhìyú xìn de nèiróng shì shénme, tā wánquán bù zhīdao.",
       "ko": "그는 단지 당신의 부탁을 받고 편지를 시내에서 부친 것뿐이고, 편지 내용이 무엇인지는 전혀 몰랐습니다.",
       "note": "단어: 寄(jì, 부치다), 内容(nèiróng, 내용)\n문법: 把 + 목적어 + 동사: ~을 ~하다"
     },
@@ -1070,7 +1070,7 @@
       "start": 1800.2,
       "end": 1803.2,
       "zh": "我这责任，我理应口上报告好他，可是我怎么会知道，他在我劳动的时候把书偷走了。",
-      "pinyin": "Wǒ zhè zérèn, wǒ lǐyīng kǒu shàng bàogào hǎo tā, kěshì wǒ zěnme huì zhīdào, tā zài wǒ láodòng de shíhòu bǎ shū tōu zǒu le.",
+      "pinyin": "Wǒ zhè zérèn, wǒ lǐyīng kǒu shàng bàogào hǎo tā, kěshì wǒ zěnme huì zhīdao, tā zài wǒ láodòng de shíhou bǎ shū tōu zǒu le.",
       "ko": "내 책임이야. 당연히 보고했어야 했는데, 그가 내가 일하는 동안 책을 훔쳐 갈 줄 어떻게 알았겠어.",
       "note": "단어: 责任(zérèn, 책임), 劳动(láodòng, 노동)"
     },
@@ -1110,7 +1110,7 @@
       "start": 1815.2,
       "end": 1818.2,
       "zh": "你也别太激动了，这个事情的真相，我们心里大概是有数的，啊？",
-      "pinyin": "Nǐ yě bié tài jīdòng le, zhège shìqíng de zhēnxiàng, wǒmen xīnlǐ dàgài shì yǒu shù de, a?",
+      "pinyin": "Nǐ yě bié tài jīdòng le, zhège shìqing de zhēnxiàng, wǒmen xīnlǐ dàgài shì yǒu shù de, a?",
       "ko": "너무 흥분하지 마세요. 이 사건의 진상은 우리 마음속에 대략 짐작이 가니까요, 응?",
       "note": "단어: 激动(jīdòng, 흥분하다), 真相(zhēnxiàng, 진상), 大概(dàgài, 대략)"
     },
@@ -1126,7 +1126,7 @@
       "start": 1821.2,
       "end": 1824.2,
       "zh": "我知道，你出身和家庭背景都不好。",
-      "pinyin": "Wǒ zhīdào, nǐ chūshēn hé jiātíng bèijǐng dōu bù hǎo.",
+      "pinyin": "Wǒ zhīdao, nǐ chūshēn hé jiātíng bèijǐng dōu bù hǎo.",
       "ko": "알아, 네 출신과 가정 배경이 좋지 않다는 거.",
       "note": "단어: 出身(chūshēn, 출신), 家庭背景(jiātíng bèijǐng, 가정 배경)"
     },
@@ -1174,7 +1174,7 @@
       "start": 1839.2,
       "end": 1842.2,
       "zh": "认真查，仔细查，知道他认罪为止。",
-      "pinyin": "Rènzhēn chá, zǐxì chá, zhīdào tā rènzuì wéizhǐ.",
+      "pinyin": "Rènzhēn chá, zǐxì chá, zhīdao tā rènzuì wéizhǐ.",
       "ko": "철저히 조사해. 그가 죄를 인정할 때까지.",
       "note": "단어: 认真(rènzhēn, 진지하게), 仔细(zǐxì, 꼼꼼히), 认罪(rènzuì, 죄를 인정하다)"
     }
