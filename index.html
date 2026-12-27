@@ -324,8 +324,9 @@
 
     body.dict-on .zh-word {
       cursor: pointer;
-      border-radius: 5px;
-      padding: 1px 1px;
+      border-radius: 3px;
+      padding: 0;
+      margin: 0;
       transition: background 0.14s, color 0.14s;
     }
     body.dict-on .zh-word:hover,
@@ -590,12 +591,64 @@
       ? new Intl.Segmenter('zh-CN', { granularity: 'word' })
       : null;
 
+    let dictMaxLen = 4;
+
     function isCjk(str) {
       return /[\u4e00-\u9fff]/.test(str);
     }
 
+    function segmentWithDict(zh) {
+      // Forward Maximum Matching (longest word in dict.json first)
+      // Works identically on ALL browsers (Samsung Internet, Safari, Chrome)
+      const chars = [...zh];
+      const out = [];
+      let i = 0;
+      while (i < chars.length) {
+        if (!isCjk(chars[i])) {
+          out.push({ text: chars[i], isWord: false });
+          i++;
+          continue;
+        }
+        let matched = null;
+        if (dictData) {
+          const maxL = Math.min(dictMaxLen, chars.length - i);
+          for (let l = maxL; l >= 2; l--) {
+            const cand = chars.slice(i, i + l).join('');
+            if (Object.prototype.hasOwnProperty.call(dictData, cand)) {
+              matched = cand;
+              break;
+            }
+          }
+        }
+        if (matched) {
+          out.push({ text: matched, isWord: true });
+          i += [...matched].length;
+        } else {
+          out.push({ text: chars[i], isWord: true });
+          i++;
+        }
+      }
+      return out;
+    }
+
     function renderZhInteractive(zh) {
       if (!zh) return '';
+      if (dictData) {
+        // Group consecutive non-CJK chars so HTML stays tiny and fast
+        const segs = segmentWithDict(zh);
+        let html = '';
+        let plainBuf = '';
+        for (const s of segs) {
+          if (s.isWord) {
+            if (plainBuf) { html += escapeHtml(plainBuf); plainBuf = ''; }
+            html += `<span class="zh-word" data-word="${escapeHtml(s.text)}">${escapeHtml(s.text)}</span>`;
+          } else {
+            plainBuf += s.text;
+          }
+        }
+        if (plainBuf) html += escapeHtml(plainBuf);
+        return html;
+      }
       if (zhSegmenter) {
         let out = '';
         for (const seg of zhSegmenter.segment(zh)) {
@@ -608,16 +661,23 @@
         }
         return out;
       }
-      // Fallback for older browsers without Intl.Segmenter
-      return [...zh].map((ch) =>
-        isCjk(ch) ? `<span class="zh-word" data-word="${escapeHtml(ch)}">${escapeHtml(ch)}</span>` : escapeHtml(ch)
-      ).join('');
+      return escapeHtml(zh);
     }
 
     async function loadDict() {
       try {
         const res = await fetch('dict.json', { cache: 'force-cache' });
-        if (res.ok) dictData = await res.json();
+        if (res.ok) {
+          dictData = await res.json();
+          let m = 2;
+          for (const k of Object.keys(dictData)) {
+            const len = [...k].length;
+            if (len > m && len <= 6) m = len;
+          }
+          dictMaxLen = m;
+          // Re-render cards with accurate dictionary-based word segmentation
+          if (notes && notes.length) renderList();
+        }
       } catch (_) {
         dictData = {};
       }
