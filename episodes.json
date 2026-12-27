@@ -7,7 +7,7 @@
       "title": "제1화: 자살자 명단에 충격받은 왕먀오",
       "duration": 2623,
       "notes": "data/ep01.json",
-      "total_lines": 343
+      "total_lines": 344
     },
     {
       "ep": 2,
@@ -135,7 +135,7 @@
       "title": "제17화: 폐쇄된 홍안 기지를 찾은 예원제와 왕먀오",
       "duration": 2761,
       "notes": "data/ep17.json",
-      "total_lines": 226
+      "total_lines": 227
     },
     {
       "ep": 18,

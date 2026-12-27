@@ -6,7 +6,7 @@
     "short_title": "제17화: 폐쇄된 홍안 기지를 찾은 예원제와 왕먀오",
     "duration": 2761,
     "level": "TSC 3급 초급",
-    "total_lines": 226,
+    "total_lines": 227,
     "generated_at": "2026-12-21 14:51:35"
   },
   "items": [
@@ -491,11 +491,19 @@
       "note": "단어: 随时(suíshí, 언제든지), 休息(xiūxí, 쉬다)"
     },
     {
+      "start": 1160.68,
+      "end": 1161.4,
+      "zh": "叶教授，",
+      "pinyin": "Yè jiàoshòu,",
+      "ko": "예 교수님,",
+      "note": "단어: 教授(jiàoshòu, 교수)"
+    },
+    {
       "start": 1163.36,
       "end": 1165.2,
-      "zh": "叶教授，红岸基地是在齐家屯，对吧？",
-      "pinyin": "Yè jiàoshòu, Hóng'àn jīdì shì zài Qíjiātún, duì ba?",
-      "ko": "예 교수님, 홍안 기지가 치자툰에 있는 거 맞죠?",
+      "zh": "红岸基地是在齐家屯，对吧？",
+      "pinyin": "Hóng'àn jīdì shì zài Qíjiātún, duì ba?",
+      "ko": "홍안 기지가 치자툰에 있는 거 맞죠?",
       "note": "단어: 基地(jīdì, 기지)\n문법: ~对吧?: ~맞죠?(확인)"
     },
     {

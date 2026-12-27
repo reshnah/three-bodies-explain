@@ -3,7 +3,7 @@
     "video_id": "CzHJK4Qsrow",
     "title": "《三体》 제1화: 자살자 명단에 충격받은 왕먀오",
     "model": "gemini-3.1-flash-lite-preview",
-    "total_lines": 343,
+    "total_lines": 344,
     "generated_at": "2026-12-21 13:26:20",
     "ep": 1,
     "level": "TSC 3급 초급",
@@ -347,11 +347,19 @@
       "note": "단어: 检查(jiǎnchá, 검사), 自杀(zìshā, 자살), 证物(zhèngwù, 증거물)\n문법: ~是~: ~는 ~이다\n회화: '证物'은 수사 현장에서 쓰는 '증거물'이에요."
     },
     {
+      "start": 486.52,
+      "end": 487.0,
+      "zh": "史队，",
+      "pinyin": "Shǐ duì,",
+      "ko": "스 대장님,",
+      "note": "단어: 队(duì, 대장/팀장)"
+    },
+    {
       "start": 489.64,
       "end": 493.0,
-      "zh": "史队，总指挥说了，明天的会照旧。",
-      "pinyin": "Shǐ duì, zǒngzhǐhuī shuō le, míngtiān de huì zhàojiù.",
-      "ko": "대장님, 총지휘관님께서 내일 회의는 예정대로 진행한다고 하십니다.",
+      "zh": "总指挥说了，明天的会照旧。",
+      "pinyin": "Zǒngzhǐhuī shuō le, míngtiān de huì zhàojiù.",
+      "ko": "총지휘관님이 내일 회의는 예정대로 진행한다고 하십니다.",
       "note": "단어: 总指挥(zǒngzhǐhuī, 총지휘관), 照旧(zhàojiù, 예정대로)\n문법: ~说了: ~가 말했다\n회화: '照旧'는 '변함없이 그대로'라는 뜻이에요."
     },
     {
