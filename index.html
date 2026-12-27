@@ -322,6 +322,109 @@
       word-break: break-word;
     }
 
+    body.dict-on .zh-word {
+      cursor: pointer;
+      border-radius: 5px;
+      padding: 1px 1px;
+      transition: background 0.14s, color 0.14s;
+    }
+    body.dict-on .zh-word:hover,
+    body.dict-on .zh-word:active {
+      background: rgba(126, 200, 255, 0.22);
+      color: #dbeafe;
+    }
+    body.dict-on .zh-word.dict-selected {
+      background: rgba(79, 156, 255, 0.35);
+      color: #fff;
+      box-shadow: 0 0 0 1px rgba(79, 156, 255, 0.7);
+    }
+
+    /* Dictionary Popup (compact bottom sheet on mobile, floating card on desktop) */
+    .dict-popup {
+      position: fixed;
+      left: 10px;
+      right: 10px;
+      bottom: calc(10px + var(--safe-bottom));
+      z-index: 250;
+      max-width: 440px;
+      margin: 0 auto;
+      background: #1b212c;
+      border: 1px solid rgba(79, 156, 255, 0.55);
+      border-radius: 16px;
+      padding: 13px 14px 12px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.6);
+      display: none;
+      animation: dictSlideUp 0.16s ease-out;
+    }
+    .dict-popup.open { display: block; }
+    @keyframes dictSlideUp {
+      from { transform: translateY(14px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    .dict-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .dict-word {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.25;
+    }
+    .dict-pinyin {
+      font-size: 0.94rem;
+      color: var(--pinyin);
+      margin-top: 2px;
+      font-weight: 600;
+    }
+    .dict-meaning {
+      margin-top: 7px;
+      font-size: 0.96rem;
+      color: var(--text);
+      line-height: 1.45;
+    }
+    .dict-breakdown {
+      margin-top: 7px;
+      padding-top: 7px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .dict-actions {
+      margin-top: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .dict-link {
+      text-decoration: none;
+      color: #08111f;
+      background: #22c55e;
+      border: 1px solid #22c55e;
+    }
+    .dict-close {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.25rem;
+      line-height: 1;
+      padding: 2px 6px;
+      cursor: pointer;
+    }
+    @media (min-width: 1024px) {
+      .dict-popup {
+        left: auto;
+        right: 22px;
+        bottom: 22px;
+        margin: 0;
+        width: 340px;
+      }
+    }
+
     .pinyin {
       margin-top: 4px;
       font-size: 0.9rem;
@@ -423,6 +526,7 @@
         <button class="btn sm toggled" id="toggleNote">해설</button>
         <button class="btn sm" id="toggleBlur">번역 가림</button>
         <button class="btn sm toggled" id="toggleAutoScroll">자동 스크롤</button>
+        <button class="btn sm toggled" id="toggleDict">사전</button>
         <button class="btn sm" id="toggleBookmarkedOnly">⭐ 북마크</button>
       </div>
     </div>
@@ -439,6 +543,22 @@
     </main>
   </div>
 
+  <aside class="dict-popup" id="dictPopup" aria-live="polite">
+    <div class="dict-top">
+      <div>
+        <div class="dict-word" id="dictWord"></div>
+        <div class="dict-pinyin" id="dictPinyin"></div>
+      </div>
+      <button class="dict-close" id="dictCloseBtn" title="닫기">×</button>
+    </div>
+    <div class="dict-meaning" id="dictMeaning"></div>
+    <div class="dict-breakdown" id="dictBreakdown" style="display:none;"></div>
+    <div class="dict-actions">
+      <button class="btn sm" id="dictSpeakBtn">🔊 발음 듣기</button>
+      <a class="btn sm dict-link" id="dictNaverLink" target="_blank" rel="noopener noreferrer">네이버 사전 ↗</a>
+    </div>
+  </aside>
+
   <script>
     const DEFAULT_VIDEO_ID = 'CzHJK4Qsrow';
     const params = new URLSearchParams(location.search);
@@ -454,11 +574,110 @@
     let activeIdx = -1;
     let loopLine = false;
     let autoScroll = true;
+    let dictMode = true;
     let bookmarkedOnly = false;
+    let dictData = null;
+    let currentDictWord = '';
+    let selectedWordEl = null;
     let player = null;
     let playerReady = false;
     let syncTimer = null;
     let lastScrolledIdx = -1;
+
+    document.body.classList.add('dict-on');
+
+    const zhSegmenter = (typeof Intl !== 'undefined' && Intl.Segmenter)
+      ? new Intl.Segmenter('zh-CN', { granularity: 'word' })
+      : null;
+
+    function isCjk(str) {
+      return /[\u4e00-\u9fff]/.test(str);
+    }
+
+    function renderZhInteractive(zh) {
+      if (!zh) return '';
+      if (zhSegmenter) {
+        let out = '';
+        for (const seg of zhSegmenter.segment(zh)) {
+          const t = seg.segment;
+          if (seg.isWordLike && isCjk(t)) {
+            out += `<span class="zh-word" data-word="${escapeHtml(t)}">${escapeHtml(t)}</span>`;
+          } else {
+            out += escapeHtml(t);
+          }
+        }
+        return out;
+      }
+      // Fallback for older browsers without Intl.Segmenter
+      return [...zh].map((ch) =>
+        isCjk(ch) ? `<span class="zh-word" data-word="${escapeHtml(ch)}">${escapeHtml(ch)}</span>` : escapeHtml(ch)
+      ).join('');
+    }
+
+    async function loadDict() {
+      try {
+        const res = await fetch('dict.json', { cache: 'force-cache' });
+        if (res.ok) dictData = await res.json();
+      } catch (_) {
+        dictData = {};
+      }
+    }
+
+    function speakZh(text) {
+      if (!text || !('speechSynthesis' in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = 'zh-CN';
+        u.rate = 0.85;
+        window.speechSynthesis.speak(u);
+      } catch (_) {}
+    }
+
+    function openDictPopup(word, wordEl) {
+      if (!word) return;
+      if (selectedWordEl) selectedWordEl.classList.remove('dict-selected');
+      selectedWordEl = wordEl || null;
+      if (selectedWordEl) selectedWordEl.classList.add('dict-selected');
+
+      currentDictWord = word;
+      el('dictWord').textContent = word;
+      el('dictNaverLink').href = `https://zh.dict.naver.com/#/search?query=${encodeURIComponent(word)}`;
+
+      const entry = dictData && dictData[word];
+      const breakdownEl = el('dictBreakdown');
+      if (entry) {
+        el('dictPinyin').textContent = entry[0] || '';
+        el('dictMeaning').textContent = entry[1] || '';
+        breakdownEl.style.display = 'none';
+      } else {
+        el('dictPinyin').textContent = '';
+        el('dictMeaning').textContent = '내장 사전에 없는 단어예요. 네이버 사전에서 바로 확인해 보세요.';
+        // Show char-by-char fallback breakdown if available
+        if (dictData && [...word].length > 1) {
+          const parts = [...word]
+            .filter((ch) => isCjk(ch) && dictData[ch])
+            .map((ch) => `${ch}(${dictData[ch][0]}, ${dictData[ch][1]})`);
+          if (parts.length) {
+            breakdownEl.textContent = '글자별 풀이: ' + parts.join(' · ');
+            breakdownEl.style.display = 'block';
+          } else {
+            breakdownEl.style.display = 'none';
+          }
+        } else {
+          breakdownEl.style.display = 'none';
+        }
+      }
+      el('dictPopup').classList.add('open');
+    }
+
+    function closeDictPopup() {
+      el('dictPopup').classList.remove('open');
+      if (selectedWordEl) {
+        selectedWordEl.classList.remove('dict-selected');
+        selectedWordEl = null;
+      }
+    }
 
     function getBookmarkKey() { return `tb_bookmarks_${notesUrl}`; }
     function getLastTimeKey() { return `tb_last_time_${notesUrl}`; }
@@ -618,7 +837,7 @@
               </button>
             </div>
           </div>
-          <div class="zh">${escapeHtml(item.zh)}</div>
+          <div class="zh">${renderZhInteractive(item.zh)}</div>
           <div class="pinyin">${escapeHtml(item.pinyin)}</div>
           <div class="ko">${escapeHtml(item.ko)}</div>
           <div class="note">${escapeHtml(item.note || '')}</div>
@@ -644,6 +863,13 @@
         }
         localStorage.setItem(getBookmarkKey(), JSON.stringify([...bookmarks]));
         if (bookmarkedOnly) renderList();
+        return;
+      }
+
+      const wordSpan = e.target.closest('.zh-word');
+      if (wordSpan && dictMode) {
+        e.stopPropagation();
+        openDictPopup(wordSpan.dataset.word || wordSpan.textContent, wordSpan);
         return;
       }
 
@@ -824,6 +1050,16 @@
       e.currentTarget.classList.toggle('toggled', autoScroll);
     });
 
+    el('toggleDict').addEventListener('click', (e) => {
+      dictMode = !dictMode;
+      document.body.classList.toggle('dict-on', dictMode);
+      e.currentTarget.classList.toggle('toggled', dictMode);
+      if (!dictMode) closeDictPopup();
+    });
+
+    el('dictCloseBtn').addEventListener('click', () => closeDictPopup());
+    el('dictSpeakBtn').addEventListener('click', () => speakZh(currentDictWord));
+
     el('toggleBookmarkedOnly').addEventListener('click', (e) => {
       bookmarkedOnly = !bookmarkedOnly;
       e.currentTarget.classList.toggle('toggled', bookmarkedOnly);
@@ -841,6 +1077,7 @@
       else if (e.code === 'ArrowDown') { e.preventDefault(); el('nextBtn').click(); }
       else if (e.key === 'r' || e.key === 'R') { el('replayBtn').click(); }
       else if (e.key === 'l' || e.key === 'L') { el('loopBtn').click(); }
+      else if (e.key === 'Escape') { closeDictPopup(); }
     });
 
     // Episode controls
@@ -858,6 +1095,7 @@
 
     // Boot
     (async () => {
+      loadDict();
       await loadEpisodesManifest();
       const tag = document.createElement('script');
       tag.src = 'https://www.youtube.com/iframe_api';
