@@ -3,7 +3,7 @@
     "video_id": "CzHJK4Qsrow",
     "title": "《三体》 제1화: 자살자 명단에 충격받은 왕먀오",
     "model": "gemini-3.1-flash-lite-preview",
-    "total_lines": 344,
+    "total_lines": 345,
     "generated_at": "2026-12-21 13:26:20",
     "ep": 1,
     "level": "TSC 3급 초급",
@@ -1804,15 +1804,23 @@
     },
     {
       "start": 1549.64,
-      "end": 1551.5,
-      "zh": "这样挺好，我压根就不同意这个方案。",
-      "pinyin": "Zhèyàng tǐng hǎo, wǒ yàgēn jiù bù tóngyì zhège fāng'àn.",
-      "ko": "이게 낫네요, 전 애초에 이 방안에 동의하지 않았거든요.",
-      "note": "단어: 压根(yàgēn, 애초에/전혀), 方案(fāng'àn, 방안)"
+      "end": 1550.48,
+      "zh": "这样挺好，",
+      "pinyin": "Zhèyàng tǐng hǎo,",
+      "ko": "이렇게 된 게 차라리 잘됐어,",
+      "note": "단어: 挺(tǐng, 꽤/아주)\n회화: '挺好'는 '아주 좋다'라는 뜻으로 구어에서 정말 자주 써요."
     },
     {
       "start": 1551.92,
-      "end": 1559.5,
+      "end": 1553.28,
+      "zh": "我压根就不同意这个方案。",
+      "pinyin": "Wǒ yāgēn jiù bù tóngyì zhège fāng'àn.",
+      "ko": "난 애초에 이 방안에 반대했어.",
+      "note": "단어: 压根(yàgēn, 애초에/전혀), 方案(fāng'àn, 방안)"
+    },
+    {
+      "start": 1554.0,
+      "end": 1558.72,
       "zh": "已经有那么多书呆子自寻短见了，你再派这样的去，那不是肉包子打狗吗？",
       "pinyin": "Yǐjīng yǒu nàme duō shūdāizi zìxún duǎnjiàn le, nǐ zài pài zhèyàng de qù, nà búshì ròubāozi dǎ gǒu ma?",
       "ko": "이미 그렇게 많은 책벌레들이 자살했는데, 이런 사람을 또 보내는 건 헛수고하는 거 아닙니까?",
@@ -1820,31 +1828,31 @@
     },
     {
       "start": 1560.24,
-      "end": 1563.5,
+      "end": 1562.32,
       "zh": "你说话确实不像一名合格的警官。",
       "pinyin": "Nǐ shuōhuà quèshí bú xiàng yì míng hégé de jǐngguān.",
       "ko": "당신 말투는 확실히 자격 있는 경찰관 같지 않군요.",
       "note": "단어: 合格(hégé, 자격 있는/합격의), 警官(jǐngguān, 경찰관)"
     },
     {
-      "start": 1565.48,
-      "end": 1566.39,
+      "start": 1562.48,
+      "end": 1563.48,
       "zh": "我本来就不是。",
       "pinyin": "Wǒ běnlái jiù búshì.",
       "ko": "원래 아니었습니다.",
       "note": "문법: 本来: 원래"
     },
     {
-      "start": 1566.44,
-      "end": 1571.5,
+      "start": 1565.48,
+      "end": 1570.52,
       "zh": "那些学者的死因还没有调查清楚，你不应该用这么轻蔑的口气去评判他们。",
       "pinyin": "Nàxiē xuézhě de sǐyīn hái méiyǒu diàochá qīngchu, nǐ bù yīnggāi yòng zhème qīngmiè de kǒuqì qù píngpàn tāmen.",
       "ko": "그 학자들의 사인은 아직 명확히 조사되지 않았으니, 그런 경멸적인 말투로 그들을 평가해서는 안 됩니다.",
       "note": "단어: 死因(sǐyīn, 사인), 轻蔑(qīngmiè, 경멸하다), 评判(píngpàn, 평가하다)"
     },
     {
-      "start": 1572.36,
-      "end": 1576.0,
+      "start": 1570.88,
+      "end": 1575.64,
       "zh": "他们有自己的智慧，为人类做出这么多贡献，比任何人都值得。",
       "pinyin": "Tāmen yǒu zìjǐ de zhìhuì, wèi rénlèi zuòchū zhème duō gòngxiàn, bǐ rènhé rén dōu zhíde.",
       "ko": "그들은 자신만의 지혜가 있고 인류를 위해 많은 공헌을 했으니, 누구보다 가치 있는 분들입니다.",
