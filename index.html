@@ -666,7 +666,7 @@
 
     async function loadDict() {
       try {
-        const res = await fetch('dict.json?v=2', { cache: 'force-cache' });
+        const res = await fetch('dict.json?v=3', { cache: 'force-cache' });
         if (res.ok) {
           dictData = await res.json();
           let m = 2;

@@ -8,6 +8,7 @@ batches/
 batches_v2/
 cues_cache/
 dict_expand_cache.json
+dict_expand_v2_cache.json
 hsk_raw.json
 gemini_file.json
 playlist.json
