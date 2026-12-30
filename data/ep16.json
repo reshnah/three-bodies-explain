@@ -1694,9 +1694,9 @@
       "start": 2446.2,
       "end": 2447.64,
       "zh": "可不知道为什么，",
-      "pinyin": "kě bù zhīdao wèishéme,",
+      "pinyin": "kě bù zhīdao wèishénme,",
       "ko": "어찌 된 일인지,",
-      "note": "단어: 不知道(bù zhīdao, 알 수 없다), 为什么(wèishéme, 왜)\n회화: 이해할 수 없는 상황을 말합니다."
+      "note": "단어: 不知道(bù zhīdao, 알 수 없다), 为什么(wèishénme, 왜)\n회화: 이해할 수 없는 상황을 말합니다."
     },
     {
       "start": 2448.2,
@@ -1816,7 +1816,7 @@
       "zh": "停止你们那些所谓的拯救，",
       "pinyin": "tíngzhǐ nǐmen nàxiē suǒwèi de jiùshú,",
       "ko": "당신들의 그 소위 구원이라는 것을 멈추세요,",
-      "note": "단어: 停止(tíngzhǐ, 멈추다), 所谓(suǒwèi, 소위), 拯救(jiùshú, 구원)\n문법: ~那些(~nàxiē, 그 ~들) 지시 대명사입니다."
+      "note": "단어: 停止(tíngzhǐ, 멈추다), 所谓(suǒwèi, 소위), 拯救(zhěngjiù, 구원)\n문법: ~那些(~nàxiē, 그 ~들) 지시 대명사입니다."
     },
     {
       "start": 2478.2,
@@ -1864,7 +1864,7 @@
       "zh": "拯救这个世界的惨不忍睹。",
       "pinyin": "jiùshú zhège shìjiè de cǎnbùrěndǔ.",
       "ko": "이 세상의 참혹함을 구원할 거예요.",
-      "note": "단어: 拯救(jiùshú, 구원하다), 惨不忍睹(cǎnbùrěndǔ, 참혹함)\n문법: ~这个(~zhège, 이 ~) 지시 대명사입니다."
+      "note": "단어: 拯救(zhěngjiù, 구원하다), 惨不忍睹(cǎnbùrěndǔ, 참혹함)\n문법: ~这个(~zhège, 이 ~) 지시 대명사입니다."
     },
     {
       "start": 2490.2,
@@ -2008,7 +2008,7 @@
       "zh": "So why would she choose a side?",
       "pinyin": "So why would she choose a side?",
       "ko": "그럼 왜 그녀가 편을 선택하죠?",
-      "note": "단어: 为什么(wèishéme, 왜), 选择(xuǎnzé, 선택하다)\n문법: ~为什么(~wèishéme, 왜 ~하는가?) 의문문입니다."
+      "note": "단어: 为什么(wèishénme, 왜), 选择(xuǎnzé, 선택하다)\n문법: ~为什么(~wèishénme, 왜 ~하는가?) 의문문입니다."
     },
     {
       "start": 2526.2,
@@ -2016,7 +2016,7 @@
       "zh": "Why haven't they sent the email?",
       "pinyin": "Why haven't they sent the email?",
       "ko": "왜 그들은 이메일을 보내지 않았죠?",
-      "note": "단어: 为什么(wèishéme, 왜), 发(fā, 보내다), 邮件(yóujiàn, 이메일)\n문법: ~为什么(~wèishéme, 왜 ~하지 않았는가?) 의문문입니다."
+      "note": "단어: 为什么(wèishénme, 왜), 发(fā, 보내다), 邮件(yóujiàn, 이메일)\n문법: ~为什么(~wèishénme, 왜 ~하지 않았는가?) 의문문입니다."
     },
     {
       "start": 2528.2,

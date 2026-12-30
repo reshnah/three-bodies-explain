@@ -238,9 +238,9 @@
       "start": 591.6,
       "end": 595.04,
       "zh": "你为什么那么激动？",
-      "pinyin": "nǐ wèishéme nàme jīdòng?",
+      "pinyin": "nǐ wèishénme nàme jīdòng?",
       "ko": "왜 그렇게 흥분하세요?",
-      "note": "단어: 激动(jīdòng, 흥분하다/격앙되다)\n문법: 为什么(wèishéme, 왜)"
+      "note": "단어: 激动(jīdòng, 흥분하다/격앙되다)\n문법: 为什么(wèishénme, 왜)"
     },
     {
       "start": 595.04,
@@ -262,7 +262,7 @@
       "start": 597.56,
       "end": 599.44,
       "zh": "为什么提到申玉菲的名字，",
-      "pinyin": "wèishéme tídào Shēn Yùfēi de míngzi,",
+      "pinyin": "wèishénme tídào Shēn Yùfēi de míngzi,",
       "ko": "왜 선위페이의 이름을 언급하면",
       "note": "단어: 名字(míngzi, 이름)"
     },
@@ -366,7 +366,7 @@
       "start": 625.24,
       "end": 626.8,
       "zh": "为什么会自杀？",
-      "pinyin": "wèishéme huì zìshā?",
+      "pinyin": "wèishénme huì zìshā?",
       "ko": "왜 자살을 했을까요?",
       "note": "단어: 自杀(zìshā, 자살하다)"
     },
@@ -870,7 +870,7 @@
       "start": 876.36,
       "end": 877.68,
       "zh": "不知道她是为什么。",
-      "pinyin": "bù zhīdao tā shì wèishéme.",
+      "pinyin": "bù zhīdao tā shì wèishénme.",
       "ko": "이유를 알지 못했습니다.",
       "note": "문법: 不知道(bù zhīdao, 모른다)"
     },
